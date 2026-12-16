@@ -1,0 +1,19 @@
+<template>
+<style>
+#legendas { position:absolute; inset:0; pointer-events:none; }
+#legendas .lg { position:absolute; left:160px; width:1600px; height:240px; display:flex; align-items:center; justify-content:center; }
+#legendas .lg-in { font-family:"Montserrat"; font-weight:900; font-size:84px; line-height:1.0; color:#fff; text-align:center;
+  -webkit-text-stroke:13px #2B2340; paint-order:stroke fill; text-shadow:0 6px 0 rgba(0,0,0,.55); letter-spacing:-0.01em; }
+</style>
+<div id="legendas" data-composition-id="legendas" data-width="1920" data-height="1080">
+
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+
+window.__timelines = window.__timelines || {};
+window.__timelines["legendas"] = tl;
+})();
+</script>
+</template>

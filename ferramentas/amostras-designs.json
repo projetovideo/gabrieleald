@@ -1,0 +1,515 @@
+{
+ "pov-epoca": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Você acorda em Londres, em 1890.",
+    {
+     "fundo": "foto",
+     "busca": "St James's Street London 1890",
+     "busca2": "London street 1890",
+     "movimento": "aproxima",
+     "ficha_rotulo": "LONDRES",
+     "ficha_texto": "1890",
+     "destaque": 3
+    }
+   ],
+   [
+    "A fumaça de carvão chega antes da luz do sol.",
+    {
+     "fundo": "foto",
+     "busca": "Gustave Dore Over London by Rail",
+     "busca2": "Gustave Dore London Pilgrimage",
+     "movimento": "esquerda",
+     "destaque": 3
+    }
+   ],
+   [
+    "Na rua, cavalos dividem espaço com vendedores gritando.",
+    {
+     "fundo": "foto",
+     "busca": "London horse bus 1890",
+     "busca2": "Marble Arch c1890",
+     "movimento": "direita",
+     "destaque": 2
+    }
+   ],
+   [
+    "O café da manhã é pão, chá e torcer para o leite não estar aguado.",
+    {
+     "fundo": "foto",
+     "busca": "Victorian kitchen",
+     "busca2": "Victorian breakfast",
+     "movimento": "aproxima",
+     "destaque": 9
+    }
+   ],
+   [
+    "E você ainda deu sorte.",
+    {
+     "fundo": "foto",
+     "busca": "Gustave Dore London Pilgrimage",
+     "busca2": "Gustave Dore Over London by Rail",
+     "movimento": "afasta",
+     "texto_tela": "E VOCÊ DEU SORTE",
+     "destaque": 3
+    }
+   ]
+  ]
+ },
+ "entrevista-impossivel": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Com licença, o senhor é ferreiro?",
+    {
+     "fundo": "3d",
+     "cenario": "castelo",
+     "camera": "close",
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "roupa": "#7a4a2a",
+     "chapeu": "lenco",
+     "expressao": "neutro",
+     "microfone": true,
+     "etiqueta": "FERREIRO, 1540",
+     "destaque": 4
+    }
+   ],
+   [
+    "Sou, desde os oito anos de idade.",
+    {
+     "fundo": "3d",
+     "cenario": "castelo",
+     "camera": "close",
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "roupa": "#7a4a2a",
+     "chapeu": "lenco",
+     "expressao": "feliz",
+     "acao": "falar",
+     "objeto": "espada",
+     "microfone": true,
+     "destaque": 3
+    }
+   ],
+   [
+    "E o senhor tira férias?",
+    {
+     "fundo": "3d",
+     "cenario": "castelo",
+     "camera": "plano",
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "roupa": "#7a4a2a",
+     "chapeu": "lenco",
+     "expressao": "neutro",
+     "microfone": true,
+     "destaque": 4
+    }
+   ],
+   [
+    "Férias? Isso é alguma doença nova?",
+    {
+     "fundo": "3d",
+     "cenario": "castelo",
+     "camera": "close",
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "roupa": "#7a4a2a",
+     "chapeu": "lenco",
+     "expressao": "surpreso",
+     "microfone": true,
+     "texto_tela": "FÉRIAS?",
+     "destaque": 0
+    }
+   ],
+   [
+    "Agora, uma pergunta para o dinossauro.",
+    {
+     "fundo": "3d",
+     "cenario": "floresta",
+     "camera": "close",
+     "personagem": true,
+     "tipo": "dino",
+     "cor": "#5aa04a",
+     "roupa": "#5aa04a",
+     "expressao": "surpreso",
+     "microfone": true,
+     "etiqueta": "T-REX, 66 MILHÕES DE ANOS",
+     "destaque": 5
+    }
+   ]
+  ]
+ },
+ "vlog-criatura": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Fala, galera! Bem-vindos ao Monstro Cozinha.",
+    {
+     "fundo": "3d",
+     "cenario": "floresta",
+     "camera": "selfie",
+     "personagem": true,
+     "tipo": "peludo",
+     "cor": "#6b4426",
+     "roupa": "#6b4426",
+     "expressao": "feliz",
+     "acao": "acenar",
+     "destaque": 5
+    }
+   ],
+   [
+    "Hoje a gente vai fazer panqueca.",
+    {
+     "fundo": "3d",
+     "cenario": "cozinha",
+     "camera": "selfie",
+     "personagem": true,
+     "tipo": "peludo",
+     "cor": "#6b4426",
+     "roupa": "#6b4426",
+     "chapeu": "chef",
+     "expressao": "feliz",
+     "acao": "falar",
+     "objeto": "nenhum",
+     "destaque": 5
+    }
+   ],
+   [
+    "Primeiro, três ovos. Eu achei dois.",
+    {
+     "fundo": "3d",
+     "cenario": "cozinha",
+     "camera": "close",
+     "personagem": true,
+     "tipo": "peludo",
+     "cor": "#6b4426",
+     "roupa": "#6b4426",
+     "chapeu": "chef",
+     "expressao": "triste",
+     "acao": "apontar",
+     "texto_tela": "3 OVOS?",
+     "destaque": 2
+    }
+   ],
+   [
+    "Dica de monstro: a frigideira tem que estar bem quente.",
+    {
+     "fundo": "3d",
+     "cenario": "cozinha",
+     "camera": "plano",
+     "personagem": true,
+     "tipo": "peludo",
+     "cor": "#6b4426",
+     "roupa": "#6b4426",
+     "chapeu": "chef",
+     "expressao": "neutro",
+     "acao": "cozinhar",
+     "objeto": "panela",
+     "destaque": 7
+    }
+   ],
+   [
+    "Ficou perfeita! Comenta PANQUECA se você comeria.",
+    {
+     "fundo": "3d",
+     "cenario": "floresta",
+     "camera": "selfie",
+     "personagem": true,
+     "tipo": "peludo",
+     "cor": "#6b4426",
+     "roupa": "#6b4426",
+     "chapeu": "chef",
+     "expressao": "feliz",
+     "acao": "pular",
+     "objeto": "nenhum",
+     "destaque": 3
+    }
+   ]
+  ]
+ },
+ "evolucao-linha-tempo": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Em 1876, falar com alguém longe era assim.",
+    {
+     "fundo": "foto",
+     "busca": "Bell telephone 1876",
+     "busca2": "Alexander Graham Bell telephone",
+     "enquadra": "retrato",
+     "movimento": "aproxima",
+     "ficha_rotulo": "TELEFONE",
+     "ficha_texto": "1876",
+     "destaque": 1
+    }
+   ],
+   [
+    "Em 1900, uma telefonista ligava os fios na mão.",
+    {
+     "fundo": "foto",
+     "busca": "telephone switchboard operators 1900",
+     "busca2": "telephone switchboard operators",
+     "movimento": "esquerda",
+     "ficha_rotulo": "TELEFONE",
+     "ficha_texto": "1900",
+     "destaque": 3
+    }
+   ],
+   [
+    "Em 1960, o disco de discar era o rei da sala.",
+    {
+     "fundo": "foto",
+     "busca": "rotary dial telephone",
+     "busca2": "rotary telephone",
+     "enquadra": "retrato",
+     "movimento": "aproxima",
+     "ficha_rotulo": "TELEFONE",
+     "ficha_texto": "1960",
+     "destaque": 4
+    }
+   ],
+   [
+    "Em 1983, o primeiro celular à venda pesava quase um quilo.",
+    {
+     "fundo": "foto",
+     "busca": "Motorola DynaTAC 8000X",
+     "busca2": "Motorola DynaTAC",
+     "enquadra": "retrato",
+     "movimento": "aproxima",
+     "ficha_rotulo": "TELEFONE",
+     "ficha_texto": "1983",
+     "destaque": 8
+    }
+   ],
+   [
+    "Hoje ele cabe no bolso, e quase ninguém usa para ligar.",
+    {
+     "fundo": "foto",
+     "busca": "smartphone in hand",
+     "busca2": "smartphone",
+     "movimento": "afasta",
+     "ficha_rotulo": "TELEFONE",
+     "ficha_texto": "HOJE",
+     "texto_tela": "E PARA LIGAR?",
+     "destaque": 7
+    }
+   ]
+  ]
+ },
+ "explica-60s": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Por que o céu é azul, se a luz do sol é branca?",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "cartoon",
+     "cenario": "praia",
+     "roupa": "#3a6fd8",
+     "expressao": "surpreso",
+     "destaque": 4
+    }
+   ],
+   [
+    "A luz branca é uma mistura de todas as cores.",
+    {
+     "fundo": "foto",
+     "busca": "Dispersion of light prism",
+     "busca2": "prism rainbow light",
+     "movimento": "aproxima",
+     "texto_tela": "PASSO 1",
+     "destaque": 5
+    }
+   ],
+   [
+    "Quando ela bate no ar, as cores azuladas se espalham muito mais.",
+    {
+     "fundo": "foto",
+     "busca": "clear blue sky",
+     "busca2": "blue sky clouds",
+     "movimento": "esquerda",
+     "texto_tela": "PASSO 2",
+     "destaque": 5
+    }
+   ],
+   [
+    "Por isso, o azul chega ao seu olho vindo de todo lado.",
+    {
+     "fundo": "foto",
+     "busca": "blue sky over field",
+     "busca2": "blue sky",
+     "movimento": "afasta",
+     "texto_tela": "PASSO 3",
+     "destaque": 3
+    }
+   ],
+   [
+    "E no fim da tarde, quando a luz atravessa mais ar, sobra o laranja.",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "cartoon",
+     "cenario": "praia",
+     "roupa": "#3a6fd8",
+     "expressao": "feliz",
+     "acao": "apontar",
+     "destaque": 12
+    }
+   ]
+  ]
+ },
+ "mito-ou-verdade": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "Mito ou verdade: um raio nunca cai duas vezes no mesmo lugar?",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "cartoon",
+     "cenario": "cidade",
+     "roupa": "#ff4f7b",
+     "expressao": "surpreso",
+     "texto_tela": "MITO OU VERDADE?",
+     "ficha_rotulo": "RODADA",
+     "ficha_texto": "1",
+     "destaque": 7
+    }
+   ],
+   [
+    "Mito! O Empire State é atingido cerca de vinte vezes por ano.",
+    {
+     "fundo": "foto",
+     "busca": "Empire State Building lightning",
+     "busca2": "lightning strike building",
+     "enquadra": "retrato",
+     "movimento": "aproxima",
+     "texto_tela": "MITO!",
+     "destaque": 7
+    }
+   ],
+   [
+    "Mito ou verdade: peixinho dourado só lembra das coisas por três segundos?",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "cartoon",
+     "cenario": "casa",
+     "roupa": "#ff4f7b",
+     "expressao": "surpreso",
+     "texto_tela": "MITO OU VERDADE?",
+     "ficha_rotulo": "RODADA",
+     "ficha_texto": "2",
+     "destaque": 10
+    }
+   ],
+   [
+    "Mito! Em testes, eles lembram de truques por meses.",
+    {
+     "fundo": "foto",
+     "busca": "goldfish",
+     "busca2": "goldfish aquarium",
+     "enquadra": "retrato",
+     "movimento": "aproxima",
+     "texto_tela": "MITO!",
+     "destaque": 7
+    }
+   ],
+   [
+    "E a próxima, quase todo mundo erra.",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "cartoon",
+     "cenario": "cidade",
+     "roupa": "#ff4f7b",
+     "expressao": "feliz",
+     "acao": "apontar",
+     "ficha_rotulo": "RODADA",
+     "ficha_texto": "3",
+     "destaque": 5
+    }
+   ]
+  ]
+ },
+ "e-se-ciencia": {
+  "voz": "pm_alex",
+  "frases": [
+   [
+    "E se a Lua sumisse agora?",
+    {
+     "fundo": "foto",
+     "busca": "Full moon photograph",
+     "busca2": "Moon NASA",
+     "movimento": "aproxima",
+     "texto_tela": "E SE A LUA SUMISSE?",
+     "destaque": 3
+    }
+   ],
+   [
+    "Um segundo depois, as noites ficam muito mais escuras.",
+    {
+     "fundo": "foto",
+     "busca": "Milky Way night sky",
+     "busca2": "night sky stars",
+     "movimento": "esquerda",
+     "ficha_rotulo": "DEPOIS DE",
+     "ficha_texto": "1 SEG",
+     "destaque": 6
+    }
+   ],
+   [
+    "Um dia depois, as marés ficam bem menores.",
+    {
+     "fundo": "foto",
+     "busca": "low tide beach",
+     "busca2": "ocean tide",
+     "movimento": "direita",
+     "ficha_rotulo": "DEPOIS DE",
+     "ficha_texto": "1 DIA",
+     "destaque": 5
+    }
+   ],
+   [
+    "Com o tempo, o eixo da Terra pode começar a balançar.",
+    {
+     "fundo": "foto",
+     "busca": "The Blue Marble",
+     "busca2": "Earth from space",
+     "movimento": "aproxima",
+     "ficha_rotulo": "DEPOIS DE",
+     "ficha_texto": "MILHÕES DE ANOS",
+     "destaque": 6
+    }
+   ],
+   [
+    "E você ia ver invernos e verões bem mais estranhos.",
+    {
+     "personagem": true,
+     "tipo": "humano",
+     "cor": "#e9b98f",
+     "fundo": "3d",
+     "cenario": "neve",
+     "camera": "close",
+     "roupa": "#2c8fd8",
+     "chapeu": "bone",
+     "expressao": "surpreso",
+     "destaque": 5
+    }
+   ]
+  ]
+ }
+}

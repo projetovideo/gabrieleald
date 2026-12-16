@@ -1,0 +1,8 @@
+file '../../rebobinar-ep01/roteiro/vozes/l032.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l033.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l072.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l077.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l083.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l150.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l151.wav'
+file '../../rebobinar-ep01/roteiro/vozes/l152.wav'

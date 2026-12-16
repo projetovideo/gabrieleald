@@ -1,0 +1,7 @@
+{
+ "planos": 300,
+ "cortes_min": 32.1,
+ "plano_mediano_s": 1.83,
+ "corte_na_palavra_pct": 100,
+ "avisos": []
+}

@@ -1,0 +1,165 @@
+[
+ {
+  "id": "l01",
+  "papel": "narrador",
+  "texto": "What if every FLOOR you climbed in Roblox… made the LAVA faster?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l02",
+  "papel": "mom",
+  "texto": "Rewind. Dinner in sixty seconds. Then the phone is MINE.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l03",
+  "papel": "rewind",
+  "texto": "Sixty seconds? I only need thirty.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l04",
+  "papel": "narrador",
+  "texto": "Twenty floors. One elevator. Out of order.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l05",
+  "papel": "oops",
+  "texto": "I'll fix it! I'm GREAT with buttons!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l06",
+  "papel": "narrador",
+  "texto": "Floor one. The lava woke up.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l07",
+  "papel": "narrador",
+  "texto": "Floor five. The lava got faster.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l08",
+  "papel": "mia",
+  "texto": "Rewind! It's catching UP!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l09",
+  "papel": "narrador",
+  "texto": "Then Inverted climbed like a rocket.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l10",
+  "papel": "inverted",
+  "texto": "Floor ten! Eleven! Twelve! Too EASY!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l11",
+  "papel": "narrador",
+  "texto": "Every floor he climbed… the lava went faster.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l12",
+  "papel": "narrador",
+  "texto": "Vroooom.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l13",
+  "papel": "inverted",
+  "texto": "Wait… no… NOOO!",
+  "pausa": 0.4
+ },
+ {
+  "id": "l14",
+  "papel": "mom",
+  "texto": "Thirty seconds, Rewind.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l15",
+  "papel": "narrador",
+  "texto": "Rewind froze. If he climbed, the lava got faster.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l16",
+  "papel": "rewind",
+  "texto": "So… we can't climb.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l17",
+  "papel": "narrador",
+  "texto": "Then… ding.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l18",
+  "papel": "oops",
+  "texto": "I fixed it! The elevator WORKS!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l19",
+  "papel": "rewind",
+  "texto": "An elevator isn't CLIMBING!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l20",
+  "papel": "narrador",
+  "texto": "Everybody jumped in. Floor fifteen. Eighteen. TWENTY!",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l21",
+  "papel": "narrador",
+  "texto": "And the lava? Slow as a snail.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l22",
+  "papel": "narrador",
+  "texto": "Ding! YOU WIN.",
+  "pausa": 0.34
+ },
+ {
+  "id": "l23",
+  "papel": "mom",
+  "texto": "Ten seconds… Huh. Dinner's ready.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l24",
+  "papel": "oops",
+  "texto": "So… I'm the hero?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l25",
+  "papel": "rewind",
+  "texto": "Today? Yes. Today you're the hero.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l26",
+  "papel": "narrador",
+  "texto": "Comment ELEVATOR if you'd take it too!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l27",
+  "papel": "oops",
+  "texto": "Uh… guys? Which button is DOWN?",
+  "pausa": 0.3
+ }
+]

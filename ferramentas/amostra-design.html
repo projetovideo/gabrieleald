@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Gera a amostra em vídeo de um design do motor de cenas (designs/amostras/<id>.mp4) com o próprio motor do site.
+     1. narração: ferramentas/amostras-designs.json → Kokoro (ver README) → ferramentas/amostras-tmp/<id>.wav e .json
+     2. abra pelo servidor local, num Chrome ou Edge: http://localhost:3000/ferramentas/amostra-design.html?d=vlog-criatura
+     O servidor local grava o MP4 (rota /__amostra, só existe no computador). -->
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#111;color:#eee;font:16px Figtree,sans-serif;padding:16px}canvas{display:none}</style>
+<p id="msg">Preparando…</p>
+<script>
+var NARR = null, S = { formats: { "9:16": 1 } }, DES = null, AUD = null;
+function cnv(w, h) { var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
+function save() {}
+function retica() {}
+function actx() { if (!AUD) AUD = new AudioContext(); return AUD; }
+function designAtual() { return DES; }
+function formatoVideo() { return "9:16"; }
+</script>
+<script src="../colagem.js"></script>
+<script src="../cenas.js"></script>
+<script>
+var base = { busca: "", busca2: "", enquadra: "paisagem", movimento: "aproxima", cenario: "cidade", camera: "close", personagem: false, tipo: "humano", cor: "#f2c9a0", roupa: "#3a6fd8", chapeu: "nenhum", expressao: "neutro", acao: "falar", objeto: "nenhum", grupo: 0, microfone: false, etiqueta: "", ficha_rotulo: "", ficha_texto: "", texto_tela: "", destaque: -1, palavra: 0 };
+var msg = function (t) { document.getElementById("msg").textContent = t; };
+(async function () {
+  try {
+    var id = new URLSearchParams(location.search).get("d");
+    DES = (await (await fetch("../designs.json")).json()).filter(function (x) { return x.id === id; })[0];
+    var a = await (await fetch("amostras-tmp/" + id + ".json")).json();
+    NARR = { blob: await (await fetch("amostras-tmp/" + id + ".wav")).blob(), dur: a.dur, frases: a.frases };
+    await Promise.all(["900 40px Montserrat", "800 40px Figtree", "700 40px Figtree"].map(function (f) { return document.fonts.load(f); }));
+    var v = await renderizarCenas({ cenas: a.cenas.map(function (c) { return Object.assign({}, base, c); }) }, msg);
+    msg("Gravando " + (v.size / 1048576).toFixed(1) + " MB…");
+    var r = await fetch("/__amostra/" + id, { method: "PUT", body: v.blob });
+    msg(r.ok ? "pronto " + id : "erro ao gravar");
+    document.title = r.ok ? "pronto" : "erro";
+  } catch (e) { msg("erro: " + e.message); document.title = "erro"; console.error(e); }
+})();
+</script>

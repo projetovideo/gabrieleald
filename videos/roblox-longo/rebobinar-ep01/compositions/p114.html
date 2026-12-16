@@ -1,0 +1,21 @@
+<template>
+<style>
+#p114 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p114" data-composition-id="p114" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p114-palco"><div class="pulo" id="p114-pulo"><div class="mov" id="p114-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#3A2F6E"/><rect x="200" y="40" width="1520" height="1000" rx="70" fill="#9A9AB0" stroke="#2B2340" stroke-width="6" /><rect x="290" y="110" width="1180" height="860" rx="60" fill="#11142E" stroke="#2B2340" stroke-width="6" /><path d="M330 160 Q 600 120 900 150" fill="none" stroke="#FFFFFF" stroke-width="14" opacity=".12" stroke-linecap="round"/><circle cx="1590" cy="260" r="44" fill="#C9C9D9" stroke="#2B2340" stroke-width="6"/><circle cx="1590" cy="420" r="44" fill="#C9C9D9" stroke="#2B2340" stroke-width="6"/><rect x="1540" y="600" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="640" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="680" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="720" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="760" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="800" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="840" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/><rect x="1540" y="880" width="100" height="14" rx="7" fill="#2B2340" opacity=".5"/></svg></div>
+<div id="p114-sfx1" class="clip peca" data-start="0.0" data-duration="0.6" data-track-index="1" style="z-index:55;left:660px;top:420px;width:600px;height:240px;"><div id="p114-sfx1-in" class="in"><div class="sfx" style="color:#FF3B3B;font-size:240px;transform:rotate(-10deg)"><span class="sfx-estrela"></span>1</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p114-mov",{scale:1,x:0},{scale:1.05,x:0,duration:1.091,ease:"none"},0);
+tl.fromTo("#p114-sfx1-in",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.15,ease:"back.out(3)"},0.0);
+tl.to("#p114-sfx1-in",{opacity:0,duration:0.1},0.5);
+window.__timelines = window.__timelines || {};
+window.__timelines["p114"] = tl;
+})();
+</script>
+</template>

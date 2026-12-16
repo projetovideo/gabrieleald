@@ -1,0 +1,8 @@
+{
+  "name": "estudio-guiado",
+  "private": true,
+  "description": "Estúdio Guiado de Vídeo: site estático e funções da Vercel em api/",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}

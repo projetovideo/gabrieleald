@@ -1,0 +1,87 @@
+<template>
+<style>
+#ponte { position:absolute; inset:0; overflow:hidden; }
+#ponte .palco { position:absolute; inset:0; }
+#ponte .peca { position:absolute; }
+#ponte .in { width:100%; height:100%; }
+#ponte .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#ponte .cartao img { display:block; width:100%; height:auto; }
+#ponte .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#ponte .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#ponte .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#ponte .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#ponte svg { width:100%; height:100%; overflow:visible; }
+#ponte .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#ponte .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#ponte .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#ponte .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#ponte .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#ponte .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#ponte .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#ponte .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#ponte .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#ponte .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#ponte .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="ponte" data-composition-id="ponte" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="ponte-palco">
+<div id="ponte-lin1" class="clip peca" data-start="0" data-duration="3.594" data-track-index="1" style="z-index:6;left:240.0px;top:400.0px;width:600px;height:600px;--cor:#8F8273;--larg:5;" ><div id="ponte-lin1-in" class="in"><svg viewBox="0 0 400 400">
+<circle class="ln" pathLength="1" cx="200" cy="200" r="150"/><ellipse class="ln" pathLength="1" cx="200" cy="200" rx="70" ry="150"/><line class="ln" pathLength="1" x1="200" y1="50" x2="200" y2="350"/>
+<line class="ln" pathLength="1" x1="50" y1="200" x2="350" y2="200"/><path class="ln" pathLength="1" d="M70 130 Q 200 160, 330 130"/><path class="ln" pathLength="1" d="M70 270 Q 200 240, 330 270"/>
+</svg></div></div>
+<div id="ponte-lin2" class="clip peca" data-start="0.8" data-duration="2.794" data-track-index="2" style="z-index:6;left:150.0px;top:384.0px;width:300px;height:172px;--cor:#F3EBDD;--larg:8;" ><div id="ponte-lin2-in" class="in"><svg viewBox="0 0 700 400">
+<path class="ln" pathLength="1" d="M110 380 L150 120 L190 380"/><line class="ln" pathLength="1" x1="124" y1="300" x2="176" y2="300"/><circle class="ln" pathLength="1" cx="150" cy="110" r="10"/>
+<path class="ln" pathLength="1" d="M510 380 L550 120 L590 380"/><line class="ln" pathLength="1" x1="524" y1="300" x2="576" y2="300"/><circle class="ln" pathLength="1" cx="550" cy="110" r="10"/>
+<path class="ln" pathLength="1" d="M190 164.0 Q 210.0 200, 190 236.0"/><path class="ln" pathLength="1" d="M230 128.0 Q 270.0 200, 230 272.0"/><path class="ln" pathLength="1" d="M270 92.0 Q 330.0 200, 270 308.0"/><path class="ln" pathLength="1" d="M510 164.0 Q 490.0 200, 510 236.0"/><path class="ln" pathLength="1" d="M470 128.0 Q 430.0 200, 470 272.0"/><path class="ln" pathLength="1" d="M430 92.0 Q 370.0 200, 430 308.0"/>
+</svg></div></div>
+<div id="ponte-lin3" class="clip peca" data-start="1.02" data-duration="2.574" data-track-index="3" style="z-index:6;left:660.0px;top:402.5px;width:260px;height:195px;--cor:#F3EBDD;--larg:8;" ><div id="ponte-lin3-in" class="in"><svg viewBox="0 0 400 300">
+<rect class="ln" pathLength="1" x="30" y="40" width="340" height="220" rx="16"/><rect class="ln" pathLength="1" x="80" y="80" width="240" height="90" rx="10"/>
+<circle class="ln" pathLength="1" cx="140" cy="125" r="28"/><circle class="ln" pathLength="1" cx="260" cy="125" r="28"/>
+<circle class="ln" pathLength="1" cx="140" cy="125" r="10"/><circle class="ln" pathLength="1" cx="260" cy="125" r="10"/>
+<path class="ln" pathLength="1" d="M100 260 L120 205 L280 205 L300 260"/>
+</svg></div></div>
+<div id="ponte-lin4" class="clip peca" data-start="1.24" data-duration="2.354" data-track-index="4" style="z-index:6;left:160.0px;top:820.0px;width:220px;height:220px;--cor:#F3EBDD;--larg:8;" ><div id="ponte-lin4-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M170 40 L230 40 L230 70 L220 70 L220 130 L280 330 C 290 370, 110 370, 120 330 L180 130 L180 70 L170 70 Z"/>
+<path class="ln" pathLength="1" d="M140 270 L260 270"/><line class="ln" pathLength="1" x1="200" y1="292" x2="200" y2="340"/><line class="ln" pathLength="1" x1="176" y1="316" x2="224" y2="316"/>
+</svg></div></div>
+<div id="ponte-lin5" class="clip peca" data-start="1.46" data-duration="2.134" data-track-index="5" style="z-index:6;left:670.0px;top:865.0px;width:260px;height:130px;--cor:#F3EBDD;--larg:8;" ><div id="ponte-lin5-in" class="in"><svg viewBox="0 0 400 200"><rect class="ln" pathLength="1" x="40" y="50" width="320" height="100" rx="50"/><line class="ln" pathLength="1" x1="200" y1="50" x2="200" y2="150"/></svg></div></div>
+<div id="ponte-lin6" class="clip peca" data-start="1.68" data-duration="1.914" data-track-index="6" style="z-index:6;left:380.0px;top:300.0px;width:320px;height:160px;--cor:#F3EBDD;--larg:8;" ><div id="ponte-lin6-in" class="in"><svg viewBox="0 0 400 200">
+<line class="ln" pathLength="1" x1="60" y1="70" x2="340" y2="70"/><line class="ln" pathLength="1" x1="60" y1="130" x2="340" y2="130"/>
+<line class="ln" pathLength="1" x1="110" y1="70" x2="110" y2="130"/><line class="ln" pathLength="1" x1="200" y1="70" x2="200" y2="130"/><line class="ln" pathLength="1" x1="290" y1="70" x2="290" y2="130"/>
+<path class="ln" pathLength="1" d="M340 100 L390 100"/><rect class="ln" pathLength="1" x="370" y="86" width="16" height="28"/>
+<path class="ln" pathLength="1" d="M60 100 L10 100"/><rect class="ln" pathLength="1" x="8" y="80" width="10" height="40"/>
+<line class="ln" pathLength="1" x1="150" y1="130" x2="150" y2="160"/><line class="ln" pathLength="1" x1="250" y1="130" x2="250" y2="160"/><line class="ln" pathLength="1" x1="140" y1="160" x2="260" y2="160"/>
+</svg></div></div>
+<div id="ponte-cin7" class="clip peca" data-start="1.96" data-duration="1.914" data-track-index="7" style="z-index:12;left:150px;width:780px;top:1040px;" ><div id="ponte-cin7-in" class="in"><div class="cin" style="font-size:74px"><span class="kn" id="ponte-cin7-w0">Invenções</span> <br><span class="kw" id="ponte-cin7-w1">brasileiras</span> <br><span class="kn" id="ponte-cin7-w2">que o mundo usa</span> </div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#ponte-palco",{scale:1},{scale:1.035,duration:3.874,ease:"none"},0);
+tl.fromTo("#ponte-lin1-in",{opacity:0},{opacity:1,duration:0.05},0);
+tl.fromTo("#ponte-lin1 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.0,stagger:0.04,ease:"power2.out"},0);
+tl.fromTo("#ponte-lin1",{scale:1,x:0},{scale:1.03,x:0,duration:3.594,ease:"none"},0);
+tl.fromTo("#ponte-lin2-in",{opacity:0},{opacity:1,duration:0.05},0.8);
+tl.fromTo("#ponte-lin2 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},0.8);
+tl.fromTo("#ponte-lin2",{scale:1,x:0},{scale:1.03,x:0,duration:2.794,ease:"none"},0.8);
+tl.fromTo("#ponte-lin3-in",{opacity:0},{opacity:1,duration:0.05},1.02);
+tl.fromTo("#ponte-lin3 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},1.02);
+tl.fromTo("#ponte-lin3",{scale:1,x:0},{scale:1.03,x:0,duration:2.574,ease:"none"},1.02);
+tl.fromTo("#ponte-lin4-in",{opacity:0},{opacity:1,duration:0.05},1.24);
+tl.fromTo("#ponte-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},1.24);
+tl.fromTo("#ponte-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:2.354,ease:"none"},1.24);
+tl.fromTo("#ponte-lin5-in",{opacity:0},{opacity:1,duration:0.05},1.46);
+tl.fromTo("#ponte-lin5 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},1.46);
+tl.fromTo("#ponte-lin5",{scale:1,x:0},{scale:1.03,x:0,duration:2.134,ease:"none"},1.46);
+tl.fromTo("#ponte-lin6-in",{opacity:0},{opacity:1,duration:0.05},1.68);
+tl.fromTo("#ponte-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},1.68);
+tl.fromTo("#ponte-lin6",{scale:1,x:0},{scale:1.03,x:0,duration:1.914,ease:"none"},1.68);
+tl.fromTo("#ponte-cin7-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},1.94);
+tl.fromTo("#ponte-cin7-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},2.09);
+tl.fromTo("#ponte-cin7-w2",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},2.2);
+tl.fromTo("#ponte-cin7",{scale:1,x:0},{scale:1.03,x:0,duration:1.914,ease:"none"},1.96);
+window.__timelines["ponte"] = tl;
+})();
+</script>
+</template>

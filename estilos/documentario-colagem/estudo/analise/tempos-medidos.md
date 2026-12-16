@@ -1,0 +1,12 @@
+# Tempos medidos (tiras a 12 qps)
+- Troca de legenda: CORTE SECO (0 quadros de transição), a cada bloco de 1-5 palavras (~0,4-1,2 s por bloco).
+- Entrada de objeto (ovo dourado, Df44 ~20,1 s): cai do canto superior direito com desfoque de movimento, 0,4 s (≈10 quadros), ease-out forte, sem quique; ao mesmo tempo o objeto já presente desliza para o lado para abrir espaço (mesma duração).
+- Contador "$33,000,000": dígitos surgem da esquerda para a direita, cada um com fade+desfoque vertical, total ≈0,5 s; começa NA palavra do número ("a $33 million").
+- Texto cinético no apresentador: monta palavra por palavra exatamente na fala (karaokê): cada palavra entra com fade de ≈0,1-0,15 s (cinza → branco); a palavra-chave em serifa itálica entra na linha de baixo; o texto fica até o corte. Durante o texto cinético NÃO há legenda amarela.
+- Etiquetas datilografadas (Dfa ~36,2 s): entram deslizando de fora do quadro (esq. ou dir.) com desfoque de movimento e leve rotação, ≈0,25 s, assentam com micro-ajuste de rotação ≈0,1 s; aterrissam junto com a palavra (nome) na legenda.
+- Cartões de foto (DfU ~6 s): entram girados ~8° e ~110% de escala e assentam em ≈0,25 s (ease-out, sem quique); trocas de cartão ocorrem 0-0,15 s depois do início da palavra correspondente.
+- Push-in contínuo: todo plano estático tem zoom lento constante ≈2-4% por segundo (nunca imagem parada).
+- Rótulo/ficha que some: fade-out ≈0,15-0,2 s.
+- Troca de cor por palavra (Dfv ~60 s): dissolve de ≈0,25-0,33 s começando ≈0,1-0,2 s depois que a palavra da cor aparece na legenda.
+- Planos (de corte a corte): mediana 2,3-3,9 s; média 2,9-5,0 s; 32-53 cortes por vídeo de ~2:40-3:00. Dentro de um plano há 1-4 eventos de animação (entradas, rótulos, trocas), então algo muda a cada ~1-1,5 s.
+- 61-84% do tempo há movimento perceptível na tela.

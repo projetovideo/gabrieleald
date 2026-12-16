@@ -1,0 +1,24 @@
+# vHrdtKED6uA
+
+- ` 0.00– 1.78` What if you hacked Roblox?
+- ` 2.30– 3.96` Just one line of code.
+- ` 4.18– 5.18` I'm in!
+- ` 5.78– 9.84` Day one, you type slash fly and soar over the whole server.
+- `10.32–12.30` Day two, slash giant.
+- `12.68–13.96` Now you're bigger than the map.
+- `14.76–18.06` Day three, slash robux 900 trillion.
+- `18.30–19.46` The counter explodes.
+- `20.10–23.58` Day four, you build a whole castle with one command.
+- `24.08–25.88` Everyone who subscribes gets admin.
+- `26.73–30.12` Day five, Mom says it's bedtime.
+- `30.40–32.00` Tablet off now.
+- `32.32–34.80` Slash freeze, Mom.
+- `35.44–37.46` Mom froze mid -sentence.
+- `38.00–39.44` Then the screen turned red.
+- `39.96–40.94` Hacker detected?
+- `41.48–44.40` Your avatar turns into a noob.
+- `44.76–46.32` Your robux, zero.
+- `46.84–47.52` Unfrozen.
+- `48.06–49.12` Bedtime, sweetie.
+- `49.46–51.70` Comment hack if you'd rewind it too.
+- `52.00–53.74` Slash rewind.

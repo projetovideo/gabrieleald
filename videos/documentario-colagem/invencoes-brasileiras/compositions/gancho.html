@@ -1,0 +1,184 @@
+<template>
+<style>
+#gancho { position:absolute; inset:0; overflow:hidden; }
+#gancho .palco { position:absolute; inset:0; }
+#gancho .peca { position:absolute; }
+#gancho .in { width:100%; height:100%; }
+#gancho .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#gancho .cartao img { display:block; width:100%; height:auto; }
+#gancho .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#gancho .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#gancho .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#gancho .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#gancho svg { width:100%; height:100%; overflow:visible; }
+#gancho .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#gancho .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#gancho .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#gancho .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#gancho .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#gancho .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#gancho .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#gancho .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#gancho .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#gancho .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#gancho .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="gancho" data-composition-id="gancho" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="gancho-palco">
+<div id="gancho-lin1" class="clip peca" data-start="0" data-duration="5.169" data-track-index="1" style="z-index:6;left:220.0px;top:400.0px;width:640px;height:640px;--cor:#F3EBDD;--larg:7;" ><div id="gancho-lin1-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-etq2" class="clip peca" data-start="1.49" data-duration="2.02" data-track-index="2" style="z-index:8;left:590px;top:420px;" ><div id="gancho-etq2-in" class="in"><div class="etq" style="font-size:40px">pulseira de couro</div></div></div>
+<div id="gancho-etq3" class="clip peca" data-start="2.63" data-duration="0.88" data-track-index="3" style="z-index:8;left:130px;top:1010px;" ><div id="gancho-etq3-in" class="in"><div class="etq" style="font-size:40px">caixa quadrada</div></div></div>
+<div id="gancho-cin4" class="clip peca" data-start="3.51" data-duration="1.659" data-track-index="4" style="z-index:12;left:150px;width:780px;top:1050px;" ><div id="gancho-cin4-in" class="in"><div class="cin" style="font-size:84px"><span class="kn" id="gancho-cin4-w0">nada de</span> <br><span class="kw" id="gancho-cin4-w1">especial.</span> </div></div></div>
+<div id="gancho-lin5" class="clip peca" data-start="5.219" data-duration="1.18" data-track-index="5" style="z-index:6;left:135.0px;top:395.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin5-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin6" class="clip peca" data-start="5.299" data-duration="1.1" data-track-index="6" style="z-index:6;left:415.0px;top:395.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin6-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin7" class="clip peca" data-start="5.379" data-duration="1.02" data-track-index="7" style="z-index:6;left:695.0px;top:395.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin7-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin8" class="clip peca" data-start="5.459" data-duration="0.94" data-track-index="8" style="z-index:6;left:135.0px;top:675.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin8-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin9" class="clip peca" data-start="5.539" data-duration="0.86" data-track-index="1" style="z-index:6;left:415.0px;top:675.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin9-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin10" class="clip peca" data-start="5.619" data-duration="0.78" data-track-index="2" style="z-index:6;left:695.0px;top:675.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin10-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin11" class="clip peca" data-start="5.699" data-duration="0.7" data-track-index="3" style="z-index:6;left:135.0px;top:955.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin11-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin12" class="clip peca" data-start="5.779" data-duration="0.62" data-track-index="4" style="z-index:6;left:415.0px;top:955.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin12-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-lin13" class="clip peca" data-start="5.859" data-duration="0.54" data-track-index="5" style="z-index:6;left:695.0px;top:955.0px;width:250px;height:250px;--cor:#F3EBDD;--larg:9;" ><div id="gancho-lin13-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M160 108 L166 10 L234 10 L240 108"/>
+<path class="ln" pathLength="1" d="M160 292 L166 390 L234 390 L240 292"/>
+<line class="ln" pathLength="1" x1="172" y1="40" x2="228" y2="40"/><line class="ln" pathLength="1" x1="172" y1="360" x2="228" y2="360"/>
+<rect class="ln" pathLength="1" x="108" y="108" width="184" height="184" rx="34"/>
+<rect class="ln" pathLength="1" x="132" y="132" width="136" height="136" rx="18"/>
+<circle class="ln" pathLength="1" cx="150" cy="132" r="5"/><circle class="ln" pathLength="1" cx="200" cy="124" r="5"/><circle class="ln" pathLength="1" cx="250" cy="132" r="5"/><circle class="ln" pathLength="1" cx="276" cy="200" r="5"/><circle class="ln" pathLength="1" cx="250" cy="268" r="5"/><circle class="ln" pathLength="1" cx="200" cy="276" r="5"/><circle class="ln" pathLength="1" cx="150" cy="268" r="5"/><circle class="ln" pathLength="1" cx="124" cy="200" r="5"/><line class="ln" pathLength="1" x1="252" y1="200" x2="262" y2="200"/><line class="ln" pathLength="1" x1="200" y1="252" x2="200" y2="262"/><line class="ln" pathLength="1" x1="148" y1="200" x2="138" y2="200"/><line class="ln" pathLength="1" x1="200" y1="148" x2="200" y2="138"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="236.92000000000002" x2="244.01999999999998" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="236.92000000000002" x2="155.98000000000002" y2="244.01999999999998"/><line class="ln" pathLength="1" x1="236.92000000000002" y1="163.07999999999998" x2="244.01999999999998" y2="155.98000000000002"/><line class="ln" pathLength="1" x1="163.07999999999998" y1="163.07999999999998" x2="155.98000000000002" y2="155.98000000000002"/>
+<line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="152"/><line class="ln" pathLength="1" x1="200" y1="200" x2="236" y2="214"/>
+<path class="ln" pathLength="1" d="M292 186 L306 186 L306 214 L292 214"/>
+</svg></div></div>
+<div id="gancho-ades14" class="clip peca" data-start="7.049" data-duration="2.17" data-track-index="6" style="z-index:6;left:280.0px;top:460.0px;width:520px;height:520px;" ><div id="gancho-ades14-in" class="in"><div class="disco" style="width:520px;height:520px"><img src="assets/img/santos_retrato.jpg"></div></div></div>
+<div id="gancho-etq15" class="clip peca" data-start="8.499" data-duration="0.72" data-track-index="7" style="z-index:8;left:360px;top:1010px;" ><div id="gancho-etq15-in" class="in"><div class="etq" style="font-size:40px">um brasileiro</div></div></div>
+<div id="gancho-foto16" class="clip peca" data-start="9.179" data-duration="1.216" data-track-index="8" style="z-index:5;left:110.0px;top:400px;width:860px;" ><div id="gancho-foto16-in" class="in"><div class="cartao"><img src="assets/img/balao_caricatura.jpg"></div><div class="foto-leg">CARICATURA, PARIS, 1901</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#gancho-palco",{scale:1},{scale:1.035,duration:10.395,ease:"none"},0);
+tl.fromTo("#gancho-lin1",{scale:1,x:0},{scale:1.08,x:0,duration:5.169,ease:"none"},0);
+tl.fromTo("#gancho-etq2-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(17)"},1.49);
+tl.fromTo("#gancho-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},1.74);
+tl.fromTo("#gancho-etq3-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(14)"},2.63);
+tl.fromTo("#gancho-etq3-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.88);
+tl.fromTo("#gancho-cin4-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},3.47);
+tl.fromTo("#gancho-cin4-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},3.85);
+tl.fromTo("#gancho-cin4",{scale:1,x:0},{scale:1.03,x:0,duration:1.659,ease:"none"},3.51);
+tl.fromTo("#gancho-lin5-in",{opacity:0},{opacity:1,duration:0.05},5.219);
+tl.fromTo("#gancho-lin5 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.219);
+tl.fromTo("#gancho-lin5",{scale:1,x:0},{scale:1.02,x:0,duration:1.18,ease:"none"},5.219);
+tl.fromTo("#gancho-lin6-in",{opacity:0},{opacity:1,duration:0.05},5.299);
+tl.fromTo("#gancho-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.299);
+tl.fromTo("#gancho-lin6",{scale:1,x:0},{scale:1.02,x:0,duration:1.1,ease:"none"},5.299);
+tl.fromTo("#gancho-lin7-in",{opacity:0},{opacity:1,duration:0.05},5.379);
+tl.fromTo("#gancho-lin7 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.379);
+tl.fromTo("#gancho-lin7",{scale:1,x:0},{scale:1.02,x:0,duration:1.02,ease:"none"},5.379);
+tl.fromTo("#gancho-lin8-in",{opacity:0},{opacity:1,duration:0.05},5.459);
+tl.fromTo("#gancho-lin8 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.459);
+tl.fromTo("#gancho-lin8",{scale:1,x:0},{scale:1.02,x:0,duration:0.94,ease:"none"},5.459);
+tl.fromTo("#gancho-lin9-in",{opacity:0},{opacity:1,duration:0.05},5.539);
+tl.fromTo("#gancho-lin9 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.539);
+tl.fromTo("#gancho-lin9",{scale:1,x:0},{scale:1.02,x:0,duration:0.86,ease:"none"},5.539);
+tl.fromTo("#gancho-lin10-in",{opacity:0},{opacity:1,duration:0.05},5.619);
+tl.fromTo("#gancho-lin10 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.619);
+tl.fromTo("#gancho-lin10",{scale:1,x:0},{scale:1.02,x:0,duration:0.78,ease:"none"},5.619);
+tl.fromTo("#gancho-lin11-in",{opacity:0},{opacity:1,duration:0.05},5.699);
+tl.fromTo("#gancho-lin11 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.699);
+tl.fromTo("#gancho-lin11",{scale:1,x:0},{scale:1.02,x:0,duration:0.7,ease:"none"},5.699);
+tl.fromTo("#gancho-lin12-in",{opacity:0},{opacity:1,duration:0.05},5.779);
+tl.fromTo("#gancho-lin12 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.779);
+tl.fromTo("#gancho-lin12",{scale:1,x:0},{scale:1.02,x:0,duration:0.62,ease:"none"},5.779);
+tl.fromTo("#gancho-lin13-in",{opacity:0},{opacity:1,duration:0.05},5.859);
+tl.fromTo("#gancho-lin13 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.45,stagger:0.04,ease:"power2.out"},5.859);
+tl.fromTo("#gancho-lin13",{scale:1,x:0},{scale:1.02,x:0,duration:0.54,ease:"none"},5.859);
+tl.fromTo("#gancho-ades14-in",{opacity:0,scale:0.86,y:40,rotation:0,filter:"blur(10px)"},{opacity:1,scale:1,y:0,rotation:0,filter:"blur(0px)",duration:0.4,ease:"expo.out"},7.049);
+tl.fromTo("#gancho-ades14",{scale:1,x:0},{scale:1.05,x:0,duration:2.17,ease:"none"},7.049);
+tl.fromTo("#gancho-etq15-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(13)"},8.499);
+tl.fromTo("#gancho-etq15-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},8.749);
+tl.fromTo("#gancho-foto16-in",{opacity:0,scale:1.1,rotation:10},{opacity:1,scale:1,rotation:2,duration:0.25,ease:"power3.out"},9.179);
+tl.fromTo("#gancho-foto16",{scale:1,x:0},{scale:1.04,x:0,duration:1.216,ease:"none"},9.179);
+window.__timelines["gancho"] = tl;
+})();
+</script>
+</template>

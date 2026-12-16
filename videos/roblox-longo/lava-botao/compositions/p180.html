@@ -1,0 +1,20 @@
+<template>
+<style>
+#p180 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p180" data-composition-id="p180" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p180-palco"><div class="pulo" id="p180-pulo"><div class="mov" id="p180-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0E0A1E"/><ellipse cx="960" cy="1080" rx="1200" ry="380" fill="#FF6A1A" opacity=".35"/><ellipse cx="960" cy="1080" rx="800" ry="200" fill="#FF8A1F" opacity=".5"/></svg></div>
+<div id="p180-spt1" class="clip peca" data-start="0.05" data-duration="1.683" data-track-index="1" style="z-index:45;left:0;top:0;width:1920px;height:1080px;"><div id="p180-spt1-in" class="in"><div class="spot" style="background:radial-gradient(circle at 960px 520px, rgba(0,0,0,0) 0 260px, rgba(10,8,30,.82) 520px)"></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p180-mov",{scale:1,x:0},{scale:1.1,x:0,duration:1.733,ease:"none"},0);
+tl.fromTo("#p180-spt1-in",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},0.05);
+window.__timelines = window.__timelines || {};
+window.__timelines["p180"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,48 @@
+{
+ "video": "batalha-mia.mp4",
+ "duracao": 50.67,
+ "eventos_10s": 17.2,
+ "eventos_por_janela_10s": [
+  15,
+  16,
+  18,
+  15,
+  20
+ ],
+ "cortes_10s": 8.1,
+ "plano_medio_s": 1.21,
+ "palavras": 149,
+ "ppm": 176,
+ "queda_mediana_db": 6.5,
+ "queda_p90_db": 11.0,
+ "quedas_acima_10db_pct": 17,
+ "piores_quedas": [
+  [
+   32.41,
+   0.27,
+   13.4
+  ],
+  [
+   27.97,
+   0.32,
+   11.8
+  ],
+  [
+   31.17,
+   0.47,
+   11.4
+  ],
+  [
+   44.41,
+   0.69,
+   10.2
+  ],
+  [
+   7.24,
+   0.37,
+   9.2
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -3.1
+}

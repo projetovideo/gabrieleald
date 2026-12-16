@@ -1,0 +1,33 @@
+# Nu4hDVaHdow
+
+- ` 0.00– 2.04` What if your teacher played Roblox?
+- ` 2.50– 4.08` No Roblox in my class.
+- ` 4.44– 4.96` Hand it over.
+- ` 5.30– 5.66` No!
+- ` 6.14– 8.04` I'm one jump from the end!
+- ` 8.50– 9.00` Day 1.
+- ` 9.34–12.68` She checks your tablet and beats your obby in one try.
+- `13.08–13.46` Day 2.
+- `13.84–15.34` The homework is...
+- `15.34–16.14` finish 10 obbies.
+- `16.48–16.94` Do tomorrow.
+- `17.40–17.92` Day 3.
+- `18.24–20.30` The field trip is inside Roblox.
+- `20.54–22.52` 30 kids, 30 oofs.
+- `22.64–23.40` Day 4.
+- `23.74–25.76` She's number one on the world leaderboard.
+- `26.10–27.58` Pro gamers are scared of her.
+- `27.58–30.62` Everyone who subscribes gets an A+.
+- `30.62–31.98` Day 5.
+- `32.48–33.42` The final exam.
+- `33.74–35.12` You versus the teacher.
+- `35.46–37.74` If I win, double homework.
+- `38.18–40.20` If I win, no homework!
+- `40.40–40.88` Forever!
+- `41.34–42.04` Last jump.
+- `42.52–43.02` Neck and neck.
+- `43.38–44.28` So you raise your hand.
+- `44.48–45.18` Yes, sweetie?
+- `45.34–47.00` And she walks right into the lava.
+- `48.08–50.46` Comment GG if you'd beat your teacher too!
+- `51.62–53.22` Rematch from the top.

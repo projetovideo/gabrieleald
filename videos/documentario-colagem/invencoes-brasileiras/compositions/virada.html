@@ -1,0 +1,46 @@
+<template>
+<style>
+#virada { position:absolute; inset:0; overflow:hidden; }
+#virada .palco { position:absolute; inset:0; }
+#virada .peca { position:absolute; }
+#virada .in { width:100%; height:100%; }
+#virada .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#virada .cartao img { display:block; width:100%; height:auto; }
+#virada .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#virada .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#virada .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#virada .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#virada svg { width:100%; height:100%; overflow:visible; }
+#virada .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#virada .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#virada .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#virada .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#virada .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#virada .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#virada .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#virada .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#virada .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#virada .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#virada .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="virada" data-composition-id="virada" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="virada-palco">
+<div id="virada-cin1" class="clip peca" data-start="0" data-duration="1.62" data-track-index="1" style="z-index:12;left:150px;width:780px;top:760px;" ><div id="virada-cin1-in" class="in"><div class="cin" style="font-size:92px"><span class="kw" id="virada-cin1-w0">Inventar</span> <br><span class="kn" id="virada-cin1-w1">é uma coisa.</span> </div></div></div>
+<div id="virada-cin2" class="clip peca" data-start="1.62" data-duration="1.696" data-track-index="2" style="z-index:12;left:150px;width:780px;top:700px;" ><div id="virada-cin2-in" class="in"><div class="cin" style="font-size:92px"><span class="kn" id="virada-cin2-w0">Levar o</span> <br><span class="kw" id="virada-cin2-w1">crédito</span> <br><span class="kn" id="virada-cin2-w2">é outra.</span> </div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#virada-palco",{scale:1},{scale:1.035,duration:3.316,ease:"none"},0);
+tl.fromTo("#virada-cin1-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},0.22);
+tl.fromTo("#virada-cin1-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},0.72);
+tl.fromTo("#virada-cin1",{scale:1,x:0},{scale:1.03,x:0,duration:1.62,ease:"none"},0);
+tl.fromTo("#virada-cin2-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},1.6);
+tl.fromTo("#virada-cin2-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},2.1);
+tl.fromTo("#virada-cin2-w2",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},2.58);
+tl.fromTo("#virada-cin2",{scale:1,x:0},{scale:1.03,x:0,duration:1.696,ease:"none"},1.62);
+window.__timelines["virada"] = tl;
+})();
+</script>
+</template>

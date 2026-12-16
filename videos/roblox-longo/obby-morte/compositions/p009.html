@@ -1,0 +1,20 @@
+<template>
+<style>
+#p009 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p009" data-composition-id="p009" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p009-palco"><div class="pulo" id="p009-pulo"><div class="mov" id="p009-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#2A1E5C"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#4B37A0" opacity=".8"/></svg></div>
+<div id="p009-spt1" class="clip peca" data-start="0.1" data-duration="0.78" data-track-index="1" style="z-index:45;left:0;top:0;width:1920px;height:1080px;"><div id="p009-spt1-in" class="in"><div class="spot" style="background:radial-gradient(circle at 960px 520px, rgba(0,0,0,0) 0 260px, rgba(10,8,30,.82) 520px)"></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p009-mov",{scale:1,x:0},{scale:1.08,x:0,duration:0.88,ease:"none"},0);
+tl.fromTo("#p009-spt1-in",{opacity:0},{opacity:1,duration:0.25,ease:"power2.out"},0.1);
+window.__timelines = window.__timelines || {};
+window.__timelines["p009"] = tl;
+})();
+</script>
+</template>

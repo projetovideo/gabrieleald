@@ -1,0 +1,60 @@
+<template>
+<style>
+#gancho { position:absolute; inset:0; overflow:hidden; }
+#gancho .palco { position:absolute; inset:0; }
+#gancho .peca { position:absolute; }
+#gancho .in { width:100%; height:100%; }
+#gancho .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#gancho .cartao img { display:block; width:100%; height:auto; }
+#gancho .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#gancho .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#gancho .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#gancho .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#gancho svg { width:100%; height:100%; overflow:visible; }
+#gancho .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#gancho .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#gancho .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#gancho .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#gancho .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#gancho .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#gancho .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#gancho .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#gancho .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#gancho .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#gancho .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="gancho" data-composition-id="gancho" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="gancho-palco">
+<div id="gancho-foto1" class="clip peca" data-start="0" data-duration="8.663" data-track-index="1" style="z-index:5;left:50.0px;top:500px;width:980px;" ><div id="gancho-foto1-in" class="in"><div class="cartao"><img src="assets/img/mapa1818.jpg"><img class="cinza" id="gancho-foto1-cz" src="assets/img/mapa1818_azul.jpg"></div></div></div>
+<div id="gancho-etq2" class="clip peca" data-start="2.51" data-duration="2.073" data-track-index="2" style="z-index:8;left:160px;top:600px;" ><div id="gancho-etq2-in" class="in"><div class="etq" style="font-size:38px">montanha</div></div></div>
+<div id="gancho-etq3" class="clip peca" data-start="3.27" data-duration="1.313" data-track-index="3" style="z-index:8;left:640px;top:690px;" ><div id="gancho-etq3-in" class="in"><div class="etq" style="font-size:38px">rio</div></div></div>
+<div id="gancho-etq4" class="clip peca" data-start="3.79" data-duration="0.793" data-track-index="4" style="z-index:8;left:360px;top:890px;" ><div id="gancho-etq4-in" class="in"><div class="etq" style="font-size:38px">cidade</div></div></div>
+<div id="gancho-dado5" class="clip peca" data-start="6.023" data-duration="2.64" data-track-index="5" style="z-index:9;left:140px;top:330px;" ><div id="gancho-dado5-in" class="in"><div class="dado-p">DO PLANETA</div><div class="dado-g" id="gancho-dado5-n">0%</div></div></div>
+<div id="gancho-lin6" class="clip peca" data-start="8.663" data-duration="2.778" data-track-index="6" style="z-index:6;left:90.0px;top:567.0px;width:900px;height:386px;--cor:#F3EBDD;--larg:7;" ><div id="gancho-lin6-in" class="in"><svg viewBox="0 0 700 300"><path class="ln" pathLength="1" d="M0 120 C 80 130, 120 220, 200 210 C 260 200, 280 90, 350 100 C 420 110, 440 260, 520 250 C 580 240, 620 150, 700 160"/><path class="ln" pathLength="1" d="M0 280 L700 280"/></svg></div></div>
+<div id="gancho-etq7" class="clip peca" data-start="9.663" data-duration="1.778" data-track-index="7" style="z-index:8;left:170px;top:1000px;" ><div id="gancho-etq7-in" class="in"><div class="etq" style="font-size:34px">fundo: nunca visto de perto</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#gancho-palco",{scale:1},{scale:1.035,duration:11.441,ease:"none"},0);
+tl.fromTo("#gancho-foto1-in",{opacity:1,rotation:-1},{opacity:1,rotation:-1,duration:0.01},0);
+tl.fromTo("#gancho-foto1",{scale:1,x:0},{scale:1.07,x:0,duration:8.663,ease:"none"},0);
+tl.fromTo("#gancho-etq2-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(8)"},2.51);
+tl.fromTo("#gancho-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.76);
+tl.fromTo("#gancho-etq3-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(3)"},3.27);
+tl.fromTo("#gancho-etq3-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},3.52);
+tl.fromTo("#gancho-etq4-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(6)"},3.79);
+tl.fromTo("#gancho-etq4-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.04);
+tl.fromTo("#gancho-foto1-cz",{opacity:0},{opacity:1,duration:0.3,ease:"none"},5.343);
+tl.fromTo("#gancho-dado5-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},6.023);
+(function(){var o={v:0};var e=document.querySelector("#gancho-dado5-n");tl.fromTo(o,{v:0},{v:71,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||71==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+"%"}},6.483);})();
+tl.fromTo("#gancho-lin6-in",{opacity:0},{opacity:1,duration:0.05},8.663);
+tl.fromTo("#gancho-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.0,stagger:0.04,ease:"power2.out"},8.663);
+tl.fromTo("#gancho-lin6",{scale:1,x:0},{scale:1.03,x:0,duration:2.778,ease:"none"},8.663);
+tl.fromTo("#gancho-etq7-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(27)"},9.663);
+tl.fromTo("#gancho-etq7-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},9.913);
+window.__timelines["gancho"] = tl;
+})();
+</script>
+</template>

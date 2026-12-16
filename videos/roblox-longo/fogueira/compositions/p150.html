@@ -1,0 +1,22 @@
+<template>
+<style>
+#p150 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p150" data-composition-id="p150" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p150-palco"><div class="pulo" id="p150-pulo"><div class="mov" id="p150-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p150-obj1" class="clip peca" data-start="0.0" data-duration="1.846" data-track-index="1" style="z-index:8;left:650.0px;top:380px;width:620px;height:372px;"><div id="p150-obj1-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><ellipse cx="50" cy="60" rx="40" ry="44" fill="#FFF36B"/><ellipse cx="55" cy="66" rx="15" ry="19" fill="#120C28"/><ellipse cx="150" cy="60" rx="40" ry="44" fill="#FFF36B"/><ellipse cx="155" cy="66" rx="15" ry="19" fill="#120C28"/></svg></div></div>
+<div id="p150-bal2" class="clip peca" data-start="0.05" data-duration="1.796" data-track-index="2" style="z-index:30;left:960px;top:190px;"><div id="p150-bal2-in" class="in"><div class="balao" style="background:#FFFFFF">Is anybody... awake?</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p150-mov",{scale:1,x:0},{scale:1.1,x:0,duration:1.846,ease:"none"},0);
+tl.fromTo("#p150-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#p150-bal2-in",{opacity:0,scale:0.4,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.05);
+window.__timelines = window.__timelines || {};
+window.__timelines["p150"] = tl;
+})();
+</script>
+</template>

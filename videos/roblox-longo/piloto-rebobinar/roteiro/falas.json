@@ -1,0 +1,177 @@
+[
+ {
+  "id": "l01",
+  "papel": "narrador",
+  "texto": "What if you could rewind real life?",
+  "pausa": 0.5,
+  "vel": 0.92
+ },
+ {
+  "id": "l02",
+  "papel": "narrador",
+  "texto": "Ten seconds. Any time you want.",
+  "pausa": 0.55,
+  "vel": 0.92
+ },
+ {
+  "id": "l03",
+  "papel": "narrador",
+  "texto": "Spill your juice?",
+  "pausa": 0.35,
+  "vel": 0.92
+ },
+ {
+  "id": "l04",
+  "papel": "rewind",
+  "texto": "Rewind.",
+  "pausa": 0.5,
+  "vel": 1.0
+ },
+ {
+  "id": "l05",
+  "papel": "narrador",
+  "texto": "Say something weird to Mia?",
+  "pausa": 0.35,
+  "vel": 0.92
+ },
+ {
+  "id": "l06",
+  "papel": "rewind",
+  "texto": "Rewind!",
+  "pausa": 0.5,
+  "vel": 1.0
+ },
+ {
+  "id": "l07",
+  "papel": "mom",
+  "texto": "Phone. Down. NOW.",
+  "pausa": 0.4,
+  "vel": 0.95
+ },
+ {
+  "id": "l08",
+  "papel": "rewind",
+  "texto": "Rewind, rewind, rewind!",
+  "pausa": 0.6,
+  "vel": 1.0
+ },
+ {
+  "id": "l09",
+  "papel": "narrador",
+  "texto": "You'll beat Inverted Rewind in front of the whole school,",
+  "pausa": 0.3,
+  "vel": 0.92
+ },
+ {
+  "id": "l10",
+  "papel": "narrador",
+  "texto": "save Granny's big tournament,",
+  "pausa": 0.3,
+  "vel": 0.92
+ },
+ {
+  "id": "l11",
+  "papel": "narrador",
+  "texto": "and catch a falling sign three seconds before it lands.",
+  "pausa": 0.55,
+  "vel": 0.92
+ },
+ {
+  "id": "l12",
+  "papel": "narrador",
+  "texto": "But by day five,",
+  "pausa": 0.3,
+  "vel": 0.92
+ },
+ {
+  "id": "l13",
+  "papel": "narrador",
+  "texto": "you'll want one thing more than anything.",
+  "pausa": 0.5,
+  "vel": 0.92
+ },
+ {
+  "id": "l14",
+  "papel": "narrador",
+  "texto": "To never rewind again.",
+  "pausa": 1.1,
+  "vel": 0.92
+ },
+ {
+  "id": "l15",
+  "papel": "narrador",
+  "texto": "This is you.",
+  "pausa": 0.4,
+  "vel": 0.92
+ },
+ {
+  "id": "l16",
+  "papel": "rewind",
+  "texto": "Let me run that back.",
+  "pausa": 0.5,
+  "vel": 1.0
+ },
+ {
+  "id": "l17",
+  "papel": "narrador",
+  "texto": "And every day, something goes wrong.",
+  "pausa": 0.5,
+  "vel": 0.92
+ },
+ {
+  "id": "l18",
+  "papel": "oops",
+  "texto": "Oops...",
+  "pausa": 0.4,
+  "vel": 0.98
+ },
+ {
+  "id": "l19",
+  "papel": "narrador",
+  "texto": "Oops trips. Your tray flies. Spaghetti. Everywhere.",
+  "pausa": 0.55,
+  "vel": 0.92
+ },
+ {
+  "id": "l20",
+  "papel": "mia",
+  "texto": "You guys are SO weird.",
+  "pausa": 0.6,
+  "vel": 1.0
+ },
+ {
+  "id": "l21",
+  "papel": "narrador",
+  "texto": "Until the night your old game console sparks,",
+  "pausa": 0.3,
+  "vel": 0.92
+ },
+ {
+  "id": "l22",
+  "papel": "narrador",
+  "texto": "and the screen says...",
+  "pausa": 0.4,
+  "vel": 0.92
+ },
+ {
+  "id": "l23",
+  "papel": "server",
+  "texto": "Rewind unlocked.",
+  "pausa": 0.7,
+  "vel": 0.9
+ },
+ {
+  "id": "l24",
+  "papel": "day",
+  "texto": "Day one.",
+  "pausa": 0.4,
+  "vel": 0.95
+ },
+ {
+  "id": "l25",
+  "papel": "narrador",
+  "texto": "You rewind everything.",
+  "pausa": 0.8,
+  "vel": 0.92
+ }
+]

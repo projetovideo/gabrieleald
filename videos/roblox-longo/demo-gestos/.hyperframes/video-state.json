@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "historyId": "40273c0e-3f5e-4e95-97e1-12e013715e0e",
+  "currentRevision": "832fa741-5b9e-4a1c-b5ed-1fedf3f9da04",
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/bangers-latin-400-normal.woff2": {
+      "hash": "04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\04\\04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c"
+    },
+    "assets/fonts/fredoka-latin-600-normal.woff2": {
+      "hash": "b62f2898de150f019961f4884a49f83dcd2ce74375be5e0992c594ebb8f30294",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\b6\\b62f2898de150f019961f4884a49f83dcd2ce74375be5e0992c594ebb8f30294"
+    },
+    "assets/fonts/fredoka-latin-700-normal.woff2": {
+      "hash": "ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\ee\\ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16"
+    },
+    "assets/fonts/luckiest-guy-latin-400-normal.woff2": {
+      "hash": "3877b522181765adf66ba89bd68d288ecb9f2483b441baab3424646b0c7aaa0a",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\38\\3877b522181765adf66ba89bd68d288ecb9f2483b441baab3424646b0c7aaa0a"
+    },
+    "assets/fonts/montserrat-latin-900-normal.woff2": {
+      "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\5b\\5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "compositions/legendas.html": {
+      "hash": "8abafa1b716ce66804eee77049e5f33246097a3ad14e65a7c81502f2574eb8a0",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\8a\\8abafa1b716ce66804eee77049e5f33246097a3ad14e65a7c81502f2574eb8a0"
+    },
+    "compositions/p0.html": {
+      "hash": "8e999c6abb0dc63f69fd518177dc7a3b693f71ba9f0036e82ac86d7565bf285d",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\8e\\8e999c6abb0dc63f69fd518177dc7a3b693f71ba9f0036e82ac86d7565bf285d"
+    },
+    "compositions/p1.html": {
+      "hash": "014d1a169e619090b5dae1a1287e05c466a7031e45fd736383a3915f5b195694",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\01\\014d1a169e619090b5dae1a1287e05c466a7031e45fd736383a3915f5b195694"
+    },
+    "compositions/p2.html": {
+      "hash": "971fe1313dbcc1706eafb611ff3329292ac47ca5e6a42cdb92b0ebba8d2a6f95",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\97\\971fe1313dbcc1706eafb611ff3329292ac47ca5e6a42cdb92b0ebba8d2a6f95"
+    },
+    "compositions/p3.html": {
+      "hash": "4e18a872c1529aac99d05e3ad88edb3ef64042f5b4b7efcaef1d1e7fdd5fd6dd",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\4e\\4e18a872c1529aac99d05e3ad88edb3ef64042f5b4b7efcaef1d1e7fdd5fd6dd"
+    },
+    "compositions/p4.html": {
+      "hash": "cbf3b660136eb7e3f8109f9f9d9abd8a0d83712921c984062c5f89356f57d3be",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\cb\\cbf3b660136eb7e3f8109f9f9d9abd8a0d83712921c984062c5f89356f57d3be"
+    },
+    "compositions/p5.html": {
+      "hash": "7ab606122919bd3bd8febf1383a8366844c9895fe4c648fb8489013655038c29",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\7a\\7ab606122919bd3bd8febf1383a8366844c9895fe4c648fb8489013655038c29"
+    },
+    "compositions/p6.html": {
+      "hash": "244ca1d410371878420eb0b09284b9458f7b70d594e3c157055a4163d423ef8e",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\24\\244ca1d410371878420eb0b09284b9458f7b70d594e3c157055a4163d423ef8e"
+    },
+    "compositions/p7.html": {
+      "hash": "e31a07db2511c5f0fb8e95cc4819c9307cc34047d7844f3b419d78f193804aff",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\e3\\e31a07db2511c5f0fb8e95cc4819c9307cc34047d7844f3b419d78f193804aff"
+    },
+    "index.html": {
+      "hash": "c354743c9f8ffbc229916431ab116530b991f256322266fb5f0edcfb830d1533",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\c3\\c354743c9f8ffbc229916431ab116530b991f256322266fb5f0edcfb830d1533"
+    },
+    "montar.py": {
+      "hash": "2e64f899b987fc30a3bab1be279bc8db1b4024df4208db6e7e1c00eaee111946",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\2e\\2e64f899b987fc30a3bab1be279bc8db1b4024df4208db6e7e1c00eaee111946"
+    },
+    "roteiro/plano_medidas.json": {
+      "hash": "b4bc858143050572d3525b4f1839c68dcc98b28bae071ed879119917341c10ed",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\b4\\b4bc858143050572d3525b4f1839c68dcc98b28bae071ed879119917341c10ed"
+    },
+    "snap/frame-00-at-0.4s.png": {
+      "hash": "9b0b7548e6897d9d5dd48ab0b0a9a82220df75e34c86e11582885b53ec26b75f",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\9b\\9b0b7548e6897d9d5dd48ab0b0a9a82220df75e34c86e11582885b53ec26b75f"
+    },
+    "snap/frame-01-at-1.3s.png": {
+      "hash": "aa947ea24b49a3400c3f327487343cdad1870f3f5afdbe90cd36310104da990c",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\aa\\aa947ea24b49a3400c3f327487343cdad1870f3f5afdbe90cd36310104da990c"
+    },
+    "snap/frame-02-at-3.6s.png": {
+      "hash": "c3482c2c38c66dd554f2a2e94dcfed0570e245689d0e2daab13be7bdbf94d4c9",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\c3\\c3482c2c38c66dd554f2a2e94dcfed0570e245689d0e2daab13be7bdbf94d4c9"
+    },
+    "snap/frame-03-at-6.2s.png": {
+      "hash": "341c53f3d773e4045de77c00baa128345d304a204a50dff1a2a63126174a0dd6",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\34\\341c53f3d773e4045de77c00baa128345d304a204a50dff1a2a63126174a0dd6"
+    },
+    "snap/frame-04-at-8.6s.png": {
+      "hash": "b8c8f609ac6f5eee4794b5ff8f43aa5edcf4fe9788c9c301c59e0a6b716234ad",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\b8\\b8c8f609ac6f5eee4794b5ff8f43aa5edcf4fe9788c9c301c59e0a6b716234ad"
+    },
+    "snap/frame-05-at-11.4s.png": {
+      "hash": "2c25e329c33cf712d6425b8440f976079c7c2cbfb1da6578fe934467e0f8cca9",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\2c\\2c25e329c33cf712d6425b8440f976079c7c2cbfb1da6578fe934467e0f8cca9"
+    },
+    "snap/frame-06-at-13.7s.png": {
+      "hash": "188840017adbff29ab02b609c655b82808602c1441890deec0c03c7b98c33d42",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\18\\188840017adbff29ab02b609c655b82808602c1441890deec0c03c7b98c33d42"
+    },
+    "snap/frame-07-at-16.4s.png": {
+      "hash": "ee553529a3e81ac2699ef5a696a8c4ed57073e334b7f5276b793c37fe140b3c7",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\ee\\ee553529a3e81ac2699ef5a696a8c4ed57073e334b7f5276b793c37fe140b3c7"
+    },
+    "snap/frame-08-at-18.9s.png": {
+      "hash": "048a5db57f2cde8761753e82b3b86074041e04f5160bbc306774cbde5794e433",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\04\\048a5db57f2cde8761753e82b3b86074041e04f5160bbc306774cbde5794e433"
+    },
+    "snap/contact-sheet.jpg": {
+      "hash": "ad7a770c0d8a27e29ad20bd5f88dfb82b05211928279376b68b991b69483fee6",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\ad\\ad7a770c0d8a27e29ad20bd5f88dfb82b05211928279376b68b991b69483fee6"
+    }
+  },
+  "revisions": {
+    "832fa741-5b9e-4a1c-b5ed-1fedf3f9da04": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796800191004,
+      "endedAt": 1796800191053,
+      "files": {
+        "snap/contact-sheet.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\ad\\ad7a770c0d8a27e29ad20bd5f88dfb82b05211928279376b68b991b69483fee6"
+        },
+        "snap/frame-00-at-0.4s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\9b\\9b0b7548e6897d9d5dd48ab0b0a9a82220df75e34c86e11582885b53ec26b75f"
+        },
+        "snap/frame-01-at-1.3s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\aa\\aa947ea24b49a3400c3f327487343cdad1870f3f5afdbe90cd36310104da990c"
+        },
+        "snap/frame-02-at-3.6s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\c3\\c3482c2c38c66dd554f2a2e94dcfed0570e245689d0e2daab13be7bdbf94d4c9"
+        },
+        "snap/frame-03-at-6.2s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\34\\341c53f3d773e4045de77c00baa128345d304a204a50dff1a2a63126174a0dd6"
+        },
+        "snap/frame-04-at-8.6s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\b8\\b8c8f609ac6f5eee4794b5ff8f43aa5edcf4fe9788c9c301c59e0a6b716234ad"
+        },
+        "snap/frame-05-at-11.4s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\2c\\2c25e329c33cf712d6425b8440f976079c7c2cbfb1da6578fe934467e0f8cca9"
+        },
+        "snap/frame-06-at-13.7s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\18\\188840017adbff29ab02b609c655b82808602c1441890deec0c03c7b98c33d42"
+        },
+        "snap/frame-07-at-16.4s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\ee\\ee553529a3e81ac2699ef5a696a8c4ed57073e334b7f5276b793c37fe140b3c7"
+        },
+        "snap/frame-08-at-18.9s.png": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\40273c0e-3f5e-4e95-97e1-12e013715e0e\\blobs\\04\\048a5db57f2cde8761753e82b3b86074041e04f5160bbc306774cbde5794e433"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-8"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-0",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-00-at-0.4s.png",
+        "time": 0.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174846,
+        "contentHash": "9b0b7548e6897d9d5dd48ab0b0a9a82220df75e34c86e11582885b53ec26b75f",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-1",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-01-at-1.3s.png",
+        "time": 1.3,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174846,
+        "contentHash": "aa947ea24b49a3400c3f327487343cdad1870f3f5afdbe90cd36310104da990c",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-2",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-02-at-3.6s.png",
+        "time": 3.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174846,
+        "contentHash": "c3482c2c38c66dd554f2a2e94dcfed0570e245689d0e2daab13be7bdbf94d4c9",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-3",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-03-at-6.2s.png",
+        "time": 6.2,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174846,
+        "contentHash": "341c53f3d773e4045de77c00baa128345d304a204a50dff1a2a63126174a0dd6",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-4",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-04-at-8.6s.png",
+        "time": 8.6,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174847,
+        "contentHash": "b8c8f609ac6f5eee4794b5ff8f43aa5edcf4fe9788c9c301c59e0a6b716234ad",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-5",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-05-at-11.4s.png",
+        "time": 11.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174847,
+        "contentHash": "2c25e329c33cf712d6425b8440f976079c7c2cbfb1da6578fe934467e0f8cca9",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-6",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-06-at-13.7s.png",
+        "time": 13.7,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174847,
+        "contentHash": "188840017adbff29ab02b609c655b82808602c1441890deec0c03c7b98c33d42",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-7",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-07-at-16.4s.png",
+        "time": 16.4,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174847,
+        "contentHash": "ee553529a3e81ac2699ef5a696a8c4ed57073e334b7f5276b793c37fe140b3c7",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "e1b3cb08-e5bf-4c66-9387-2334ccd59aa9-8",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\snap\\frame-08-at-18.9s.png",
+        "time": 18.9,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796800174848,
+        "contentHash": "048a5db57f2cde8761753e82b3b86074041e04f5160bbc306774cbde5794e433",
+        "revision": null,
+        "inputFingerprint": "34580ceabdc6d95da71ba24c938ad6ab2b065a82d7e5a319852b45cb43807599",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "6a8edef8-f257-4325-ac35-72433e3021a0",
+      "completedAt": 1796800227786,
+      "output": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\demo-gestos\\renders\\bruto.mp4",
+      "status": "completed",
+      "revision": "832fa741-5b9e-4a1c-b5ed-1fedf3f9da04"
+    },
+    "retainedRevisions": [
+      "832fa741-5b9e-4a1c-b5ed-1fedf3f9da04"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

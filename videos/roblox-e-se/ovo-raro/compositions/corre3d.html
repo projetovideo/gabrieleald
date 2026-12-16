@@ -1,0 +1,23 @@
+<template>
+<style>
+#corre3d { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="corre3d" data-composition-id="corre3d" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="corre3d-palco"><div class="pulo" id="corre3d-pulo"><div class="mov" id="corre3d-mov">
+<div class="fundo"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" class="cenario"><defs></defs><rect width="1080" height="1920" fill="url(#ca)"/><g transform="translate(60 300) scale(1.6)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(640 180) scale(1.2)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(300 1300) scale(2.0)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(760 1500) scale(1.4)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g></svg></div>
+<video id="corre3d-v3" class="clip" src="assets/3d/acorda.mp4" muted playsinline data-start="0" data-duration="0.838" data-track-index="9" data-media-start="3.0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2"></video>
+<div id="corre3d-sfx1" class="clip peca" data-start="0.04" data-duration="0.798" data-track-index="2" style="z-index:55;left:240px;top:440px;width:600px;height:240px;"><div id="corre3d-sfx1-in" class="in"><div class="sfx" style="color:#FFD21F;font-size:210px;transform:rotate(-8deg)"><span class="sfx-estrela"></span>RUN!</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#corre3d-mov",{scale:1,x:0},{scale:1.0,x:0,duration:0.838,ease:"none"},0);
+tl.fromTo("#corre3d-sfx1-in",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.15,ease:"back.out(3)"},0.04);
+tl.to("#corre3d-sfx1-in",{opacity:0,duration:0.1},0.738);
+tl.fromTo("#corre3d-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},0.419);tl.to("#corre3d-pulo",{scale:1,duration:0.25,ease:"power2.out"},0.519);
+window.__timelines = window.__timelines || {};
+window.__timelines["corre3d"] = tl;
+})();
+</script>
+</template>

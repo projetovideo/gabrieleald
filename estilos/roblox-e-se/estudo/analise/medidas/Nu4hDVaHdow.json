@@ -1,0 +1,49 @@
+{
+ "video": "Nu4hDVaHdow.mp4",
+ "duracao": 54.4,
+ "eventos_10s": 12.9,
+ "eventos_por_janela_10s": [
+  17,
+  16,
+  7,
+  13,
+  12,
+  5
+ ],
+ "cortes_10s": 7.7,
+ "plano_medio_s": 1.27,
+ "palavras": 128,
+ "ppm": 141,
+ "queda_mediana_db": 9.3,
+ "queda_p90_db": 15.5,
+ "quedas_acima_10db_pct": 46,
+ "piores_quedas": [
+  [
+   50.46,
+   1.16,
+   28.7
+  ],
+  [
+   47.0,
+   1.08,
+   20.5
+  ],
+  [
+   8.04,
+   0.46,
+   16.1
+  ],
+  [
+   40.88,
+   0.46,
+   14.9
+  ],
+  [
+   12.68,
+   0.4,
+   13.2
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -0.3
+}

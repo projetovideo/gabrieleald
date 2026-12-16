@@ -1,0 +1,20 @@
+<template>
+<style>
+#p232 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p232" data-composition-id="p232" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p232-palco"><div class="pulo" id="p232-pulo"><div class="mov" id="p232-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p232-obj1" class="clip peca" data-start="0.0" data-duration="2.286" data-track-index="1" style="z-index:8;left:310.0px;top:160px;width:1300px;height:780px;"><div id="p232-obj1-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><circle cx="50" cy="60" r="42" fill="#fff"/><circle cx="56" cy="62" r="17" fill="#2B2340"/><circle cx="64" cy="52" r="7" fill="#fff"/><circle cx="150" cy="60" r="42" fill="#fff"/><circle cx="156" cy="62" r="17" fill="#2B2340"/><circle cx="164" cy="52" r="7" fill="#fff"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p232-mov",{scale:1,x:0},{scale:1.06,x:0,duration:2.286,ease:"none"},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["p232"] = tl;
+})();
+</script>
+</template>

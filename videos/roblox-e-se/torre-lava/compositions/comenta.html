@@ -1,0 +1,38 @@
+<template>
+<style>
+#comenta { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="comenta" data-composition-id="comenta" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="comenta-palco"><div class="pulo" id="comenta-pulo"><div class="mov" id="comenta-mov">
+<div class="fundo"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" class="cenario"><defs></defs><rect width="1080" height="1920" fill="#1E2140"/></svg></div>
+<div id="comenta-com1" class="clip peca" data-start="0.0" data-duration="2.473" data-track-index="1" style="z-index:52;left:130px;top:280px;width:780px;"><div id="comenta-com1-in" class="in"><div class="coment"><div class="cm-top"><b>Comments</b> <span id="comenta-com1-tot">16.6K</span><span class="cm-x">✕</span></div><div class="cm-l cm-eu" id="comenta-com1-eu"><span class="cm-av" style="background:#E8403A"></span><div><div class="cm-n">@you · now</div><div class="cm-t">ELEVATOR 🔥</div></div><span class="cm-lk" id="comenta-com1-lk">♥ 1</span></div><div class="cm-l"><span class="cm-av" style="background:#FFC83D"></span><div><div class="cm-n">@inverted</div><div class="cm-t">climbing was the PLAN. ok?</div></div><span class="cm-lk">♥ 12K</span></div><div class="cm-l"><span class="cm-av" style="background:#FF7AB8"></span><div><div class="cm-n">@oops_official</div><div class="cm-t">i&#x27;m the hero (today)</div></div><span class="cm-lk">♥ 8.1K</span></div><div class="cm-l"><span class="cm-av" style="background:#6CD45A"></span><div><div class="cm-n">@mom</div><div class="cm-t">dinner is getting cold</div></div><span class="cm-lk">♥ 21K</span></div><div class="cm-in"><span id="comenta-com1-c">Add a comment…</span><span class="cm-env">➤</span></div></div></div></div>
+<div id="comenta-tec2" class="clip peca" data-start="0.0" data-duration="2.473" data-track-index="2" style="z-index:52;left:0;top:1330px;width:1080px;height:590px;"><div id="comenta-tec2-in" class="in"><div class="teclado"><div class="tc-l"><span class="tc-k" id="comenta-tec2-Q">Q</span><span class="tc-k" id="comenta-tec2-W">W</span><span class="tc-k" id="comenta-tec2-E">E</span><span class="tc-k" id="comenta-tec2-R">R</span><span class="tc-k" id="comenta-tec2-T">T</span><span class="tc-k" id="comenta-tec2-Y">Y</span><span class="tc-k" id="comenta-tec2-U">U</span><span class="tc-k" id="comenta-tec2-I">I</span><span class="tc-k" id="comenta-tec2-O">O</span><span class="tc-k" id="comenta-tec2-P">P</span></div><div class="tc-l"><span class="tc-k" id="comenta-tec2-A">A</span><span class="tc-k" id="comenta-tec2-S">S</span><span class="tc-k" id="comenta-tec2-D">D</span><span class="tc-k" id="comenta-tec2-F">F</span><span class="tc-k" id="comenta-tec2-G">G</span><span class="tc-k" id="comenta-tec2-H">H</span><span class="tc-k" id="comenta-tec2-J">J</span><span class="tc-k" id="comenta-tec2-K">K</span><span class="tc-k" id="comenta-tec2-L">L</span></div><div class="tc-l"><span class="tc-k" id="comenta-tec2-Z">Z</span><span class="tc-k" id="comenta-tec2-X">X</span><span class="tc-k" id="comenta-tec2-C">C</span><span class="tc-k" id="comenta-tec2-V">V</span><span class="tc-k" id="comenta-tec2-B">B</span><span class="tc-k" id="comenta-tec2-N">N</span><span class="tc-k" id="comenta-tec2-M">M</span></div><div class="tc-l"><span class="tc-k tc-esp">space</span></div></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#comenta-mov",{scale:1,x:0},{scale:1.03,x:0,duration:2.473,ease:"none"},0);
+tl.fromTo("#comenta-com1-in",{y:-80,opacity:0},{y:0,opacity:1,duration:0.2,ease:"power2.out"},0.0);
+tl.set("#comenta-com1-eu",{display:"none"},0);
+(function(){var o={v:0},e=document.querySelector("#comenta-com1-c"),A=["E", "E", "EL", "EL", "ELE", "ELE", "ELEV", "ELEV", "ELEVA", "ELEVAT", "ELEVAT", "ELEVATO", "ELEVATO", "ELEVATOR", "ELEVATOR", "ELEVATOR", "ELEVATOR", "ELEVATOR", "ELEVATOR", "Add a comment…", "Add a comment…"];tl.fromTo(o,{v:0},{v:A.length-1,duration:0.667,ease:"none",onUpdate:function(){e.textContent=A[Math.min(A.length-1,Math.floor(o.v+1e-6))]}},0.21);})();
+tl.set("#comenta-com1-eu",{display:"flex"},0.83);
+tl.fromTo("#comenta-com1-eu",{scale:0.8},{scale:1,duration:0.18,ease:"back.out(3)"},0.83);
+(function(){var o={v:1},e=document.querySelector("#comenta-com1-lk");tl.fromTo(o,{v:1},{v:2400,duration:1.54,ease:"expo.in",onUpdate:function(){e.textContent="♥ "+(o.v>=1000?(o.v/1000).toFixed(1)+"K":Math.round(o.v))}},0.93);})();
+tl.fromTo("#comenta-tec2-in",{y:600},{y:0,duration:0.2,ease:"power2.out"},0.0);
+tl.set("#comenta-tec2-E",{backgroundColor:"#3D7BE0",color:"#fff"},0.21);tl.set("#comenta-tec2-E",{backgroundColor:"#fff",color:"#2B2340"},0.26);
+tl.set("#comenta-tec2-L",{backgroundColor:"#3D7BE0",color:"#fff"},0.27);tl.set("#comenta-tec2-L",{backgroundColor:"#fff",color:"#2B2340"},0.32);
+tl.set("#comenta-tec2-E",{backgroundColor:"#3D7BE0",color:"#fff"},0.33);tl.set("#comenta-tec2-E",{backgroundColor:"#fff",color:"#2B2340"},0.38);
+tl.set("#comenta-tec2-V",{backgroundColor:"#3D7BE0",color:"#fff"},0.39);tl.set("#comenta-tec2-V",{backgroundColor:"#fff",color:"#2B2340"},0.44);
+tl.set("#comenta-tec2-A",{backgroundColor:"#3D7BE0",color:"#fff"},0.45);tl.set("#comenta-tec2-A",{backgroundColor:"#fff",color:"#2B2340"},0.5);
+tl.set("#comenta-tec2-T",{backgroundColor:"#3D7BE0",color:"#fff"},0.51);tl.set("#comenta-tec2-T",{backgroundColor:"#fff",color:"#2B2340"},0.56);
+tl.set("#comenta-tec2-O",{backgroundColor:"#3D7BE0",color:"#fff"},0.57);tl.set("#comenta-tec2-O",{backgroundColor:"#fff",color:"#2B2340"},0.62);
+tl.set("#comenta-tec2-R",{backgroundColor:"#3D7BE0",color:"#fff"},0.63);tl.set("#comenta-tec2-R",{backgroundColor:"#fff",color:"#2B2340"},0.68);
+tl.fromTo("#comenta-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},1.22);tl.to("#comenta-pulo",{scale:1,duration:0.25,ease:"power2.out"},1.32);
+tl.fromTo("#comenta-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},0.34);tl.to("#comenta-pulo",{scale:1,duration:0.25,ease:"power2.out"},0.44);
+tl.fromTo("#comenta-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},1.82);tl.to("#comenta-pulo",{scale:1,duration:0.25,ease:"power2.out"},1.92);
+window.__timelines = window.__timelines || {};
+window.__timelines["comenta"] = tl;
+})();
+</script>
+</template>

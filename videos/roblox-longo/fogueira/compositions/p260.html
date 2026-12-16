@@ -1,0 +1,21 @@
+<template>
+<style>
+#p260 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p260" data-composition-id="p260" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p260-palco"><div class="pulo" id="p260-pulo"><div class="mov" id="p260-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p260-obj1" class="clip peca" data-start="0.0" data-duration="1.206" data-track-index="1" style="z-index:8;left:640.0px;top:240px;width:640px;height:470px;"><div id="p260-obj1-in" class="in"><div style="width:100%;height:100%;box-sizing:border-box;background:#14122B;border:10px solid #FFC81F;border-radius:26px;box-shadow:0 10px 0 rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font:700 44px/1 Fredoka;color:#FFD21F;letter-spacing:.12em">FEET AWAY</div><div style="font:400 190px/1 Luckiest Guy;color:#FF5D3A;text-shadow:0 0 30px #FF5D3A">0</div></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p260-mov",{scale:1,x:0},{scale:1.1,x:0,duration:1.206,ease:"none"},0);
+tl.fromTo("#p260-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#p260-palco",{x:0,y:0},{x:14,y:-8.4,duration:0.04,ease:"none",yoyo:true,repeat:12},0.0);tl.set("#p260-palco",{x:0,y:0},0.52);
+window.__timelines = window.__timelines || {};
+window.__timelines["p260"] = tl;
+})();
+</script>
+</template>

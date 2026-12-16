@@ -1,0 +1,58 @@
+node_modules/
+.env
+.env.local
+.vercel/
+.DS_Store
+referencias-baixadas/
+__pycache__/
+ferramentas/.venv-voz/
+ferramentas/.venv-chatter/
+
+# segredos
+.env*
+.claude/settings.local.json
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# dependências
+.venv*/
+
+# mídia (vídeo e áudio)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# saídas de render
+renders/
+snap/
+out/
+teste/
+cand/
+
+# material de terceiros: quadros de vídeos de outras pessoas
+estilos/*/estudo/folhas/
+
+# cópias antigas do projeto (pastas vazias)
+gabrieleald/
+gabrieleald-main/
+
+# quadros de prévia e restos de render
+snap*/
+.hyperframes/snaps/
+*.bak
+*.log
+
+# imagens que vieram de skills e ferramentas de terceiros
+.claude/skills/onetake/gallery/sheets/
+.claude/skills/onetake/assets/logo/
+ferramentas/ClaudeAnimationBase/docs/*.webp
+ferramentas/ClaudeAnimationBase/docs/*.png
+ferramentas/ClaudeAnimationBase/docs/*.jpg

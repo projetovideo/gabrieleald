@@ -1,0 +1,72 @@
+[
+{
+"id": "c01",
+"papel": "narrador",
+"texto": "What if you could rewind real life?"
+},
+{
+"id": "c02",
+"papel": "narrador",
+"texto": "Ten seconds. Any time you want."
+},
+{
+"id": "c03",
+"papel": "narrador",
+"texto": "Spill your juice?"
+},
+{
+"id": "c04",
+"papel": "rewind",
+"texto": "Rewind."
+},
+{
+"id": "c05",
+"papel": "narrador",
+"texto": "Say something weird to Mia?"
+},
+{
+"id": "c06",
+"papel": "rewind",
+"texto": "Rewind!"
+},
+{
+"id": "c07",
+"papel": "mom",
+"texto": "Phone. Down. NOW."
+},
+{
+"id": "c08",
+"papel": "rewind",
+"texto": "Rewind, rewind, REWIND!"
+},
+{
+"id": "c09",
+"papel": "narrador",
+"texto": "You'll beat Inverted Rewind in front of the whole school,"
+},
+{
+"id": "c10",
+"papel": "narrador",
+"texto": "save Granny's big tournament,"
+},
+{
+"id": "c11",
+"papel": "narrador",
+"texto": "and pull your best friend out from under a giant falling sign."
+},
+{
+"id": "c12",
+"papel": "narrador",
+"texto": "But by day five,"
+},
+{
+"id": "c13",
+"papel": "narrador",
+"texto": "you'll want one thing more than anything."
+},
+{
+"id": "c14",
+"papel": "narrador",
+"texto": "To never rewind again."
+}
+]

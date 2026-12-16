@@ -1,0 +1,49 @@
+<template>
+<style>
+#final { position:absolute; inset:0; overflow:hidden; }
+#final .palco { position:absolute; inset:0; }
+#final .peca { position:absolute; }
+#final .in { width:100%; height:100%; }
+#final .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#final .cartao img { display:block; width:100%; height:auto; }
+#final .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#final .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#final .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#final .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#final svg { width:100%; height:100%; overflow:visible; }
+#final .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#final .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#final .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#final .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#final .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#final .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#final .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#final .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#final .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#final .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#final .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="final" data-composition-id="final" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="final-palco">
+<div id="final-foto1" class="clip peca" data-start="1.38" data-duration="7.441" data-track-index="1" style="z-index:5;left:50.0px;top:360px;width:980px;" ><div id="final-foto1-in" class="in"><div class="cartao"><img src="assets/img/mapa1818.jpg"><img class="cinza" id="final-foto1-cz" src="assets/img/mapa1818_escuro.jpg"></div></div></div>
+<div id="final-etq2" class="clip peca" data-start="3.86" data-duration="1.248" data-track-index="2" style="z-index:8;left:150px;top:1000px;" ><div id="final-etq2-in" class="in"><div class="etq" style="font-size:36px">“já foi tudo descoberto”</div></div></div>
+<div id="final-cin3" class="clip peca" data-start="5.748" data-duration="3.073" data-track-index="3" style="z-index:12;left:150px;width:780px;top:980px;" ><div id="final-cin3-in" class="in"><div class="cin" style="font-size:76px"><span class="kn" id="final-cin3-w0">a maior parte</span> <br><span class="kn" id="final-cin3-w1">ainda está no</span> <br><span class="kw" id="final-cin3-w2">escuro.</span> </div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#final-palco",{scale:1},{scale:1.035,duration:8.821,ease:"none"},0);
+tl.fromTo("#final-foto1-in",{opacity:0,scale:1.1,rotation:7},{opacity:1,scale:1,rotation:-1,duration:0.25,ease:"power3.out"},1.38);
+tl.fromTo("#final-foto1",{scale:1,x:0},{scale:1.06,x:0,duration:7.441,ease:"none"},1.38);
+tl.fromTo("#final-etq2-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(24)"},3.86);
+tl.fromTo("#final-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.11);
+tl.fromTo("#final-foto1-cz",{opacity:0},{opacity:1,duration:1.2,ease:"power1.inOut"},5.768);
+tl.fromTo("#final-cin3-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},5.728);
+tl.fromTo("#final-cin3-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},6.488);
+tl.fromTo("#final-cin3-w2",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},7.208);
+tl.fromTo("#final-cin3",{scale:1,x:0},{scale:1.03,x:0,duration:3.073,ease:"none"},5.748);
+window.__timelines["final"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,1562 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "This Roblox tower has ONE rule.",
+"pausa": 0.3
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "NEVER press the lava button.",
+"pausa": 0.3
+},
+{
+"id": "l003",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l004",
+"papel": "narrador",
+"texto": "Somebody pressed it.",
+"pausa": 0.3
+},
+{
+"id": "l005",
+"papel": "rewind",
+"texto": "Not me!",
+"pausa": 0.3
+},
+{
+"id": "l006",
+"papel": "mia",
+"texto": "Not me!",
+"pausa": 0.3
+},
+{
+"id": "l007",
+"papel": "oops",
+"texto": "Not me!",
+"pausa": 0.3
+},
+{
+"id": "l008",
+"papel": "inverted",
+"texto": "Not me!",
+"pausa": 0.3
+},
+{
+"id": "l009",
+"papel": "glitch",
+"texto": "Hehehe... not me!",
+"pausa": 0.3
+},
+{
+"id": "l010",
+"papel": "narrador",
+"texto": "Five players. Five \"not me\".",
+"pausa": 0.3
+},
+{
+"id": "l011",
+"papel": "narrador",
+"texto": "And now... the lava rises EVERY minute.",
+"pausa": 0.3
+},
+{
+"id": "l012",
+"papel": "narrador",
+"texto": "One hundred floors. The WIN button is at the top.",
+"pausa": 0.3
+},
+{
+"id": "l013",
+"papel": "narrador",
+"texto": "So who pressed the button? And why does it always click... right after a DING?",
+"pausa": 0.6
+},
+{
+"id": "l014",
+"papel": "day",
+"texto": "Floor one!",
+"pausa": 0.3
+},
+{
+"id": "l015",
+"papel": "narrador",
+"texto": "The lava was slow. For now.",
+"pausa": 0.3
+},
+{
+"id": "l016",
+"papel": "narrador",
+"texto": "A giant timer floated in the sky. Fifty-nine. Fifty-eight.",
+"pausa": 0.3
+},
+{
+"id": "l017",
+"papel": "rewind",
+"texto": "One minute per floor? Easy. I can climb ten floors a minute.",
+"pausa": 0.3
+},
+{
+"id": "l018",
+"papel": "inverted",
+"texto": "I can climb TWENTY.",
+"pausa": 0.3
+},
+{
+"id": "l019",
+"papel": "mia",
+"texto": "Guys. Look at this.",
+"pausa": 0.3
+},
+{
+"id": "l020",
+"papel": "narrador",
+"texto": "On the floor there was a golden pad. It said: TEAM JUMP.",
+"pausa": 0.3
+},
+{
+"id": "l021",
+"papel": "narrador",
+"texto": "Six players stand on it... and it launches everyone to the top.",
+"pausa": 0.3
+},
+{
+"id": "l022",
+"papel": "oops",
+"texto": "We're five! We just need one more!",
+"pausa": 0.3
+},
+{
+"id": "l023",
+"papel": "inverted",
+"texto": "Nobody joins this server. Nobody likes this tower.",
+"pausa": 0.3
+},
+{
+"id": "l024",
+"papel": "glitch",
+"texto": "Hehehe. I like it.",
+"pausa": 0.3
+},
+{
+"id": "l025",
+"papel": "narrador",
+"texto": "Five out of six. The pad stayed dark.",
+"pausa": 0.3
+},
+{
+"id": "l026",
+"papel": "narrador",
+"texto": "Remember that pad.",
+"pausa": 0.3
+},
+{
+"id": "l027",
+"papel": "narrador",
+"texto": "Then, in the corner of the screen... something small moved.",
+"pausa": 0.3
+},
+{
+"id": "l028",
+"papel": "narrador",
+"texto": "A little purple arrow. Like a mouse cursor.",
+"pausa": 0.3
+},
+{
+"id": "l029",
+"papel": "narrador",
+"texto": "Nobody saw it. Except you.",
+"pausa": 0.3
+},
+{
+"id": "l030",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l031",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l032",
+"papel": "narrador",
+"texto": "The lava rose. One floor.",
+"pausa": 0.3
+},
+{
+"id": "l033",
+"papel": "rewind",
+"texto": "CLIMB! GO, GO, GO!",
+"pausa": 0.6
+},
+{
+"id": "l034",
+"papel": "day",
+"texto": "Floor ten!",
+"pausa": 0.3
+},
+{
+"id": "l035",
+"papel": "narrador",
+"texto": "Floor ten was made of candy. Pink jelly blocks. Lollipop poles.",
+"pausa": 0.3
+},
+{
+"id": "l036",
+"papel": "mia",
+"texto": "It's SO cute!",
+"pausa": 0.3
+},
+{
+"id": "l037",
+"papel": "oops",
+"texto": "Is it edible?",
+"pausa": 0.3
+},
+{
+"id": "l038",
+"papel": "mia",
+"texto": "Oops, no.",
+"pausa": 0.3
+},
+{
+"id": "l039",
+"papel": "narrador",
+"texto": "Oops licked a lollipop pole.",
+"pausa": 0.3
+},
+{
+"id": "l040",
+"papel": "narrador",
+"texto": "His tongue got stuck.",
+"pausa": 0.3
+},
+{
+"id": "l041",
+"papel": "oops",
+"texto": "My tongue is STUCK!",
+"pausa": 0.3
+},
+{
+"id": "l042",
+"papel": "rewind",
+"texto": "Oops! The lava is coming!",
+"pausa": 0.3
+},
+{
+"id": "l043",
+"papel": "narrador",
+"texto": "The timer said: ten... nine...",
+"pausa": 0.3
+},
+{
+"id": "l044",
+"papel": "narrador",
+"texto": "Mia grabbed one arm. Rewind grabbed the other.",
+"pausa": 0.3
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "POP! The tongue came free.",
+"pausa": 0.3
+},
+{
+"id": "l046",
+"papel": "narrador",
+"texto": "And they jumped. Jelly block. Jelly block. Jelly block.",
+"pausa": 0.3
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l048",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l049",
+"papel": "narrador",
+"texto": "The lava ate the candy floor. All of it.",
+"pausa": 0.3
+},
+{
+"id": "l050",
+"papel": "oops",
+"texto": "My lollipop...",
+"pausa": 0.3
+},
+{
+"id": "l051",
+"papel": "narrador",
+"texto": "Then Mia found something.",
+"pausa": 0.3
+},
+{
+"id": "l052",
+"papel": "narrador",
+"texto": "A sticky note. Purple. Stuck on a candy wall.",
+"pausa": 0.3
+},
+{
+"id": "l053",
+"papel": "mia",
+"texto": "It says... FIVE MORE MINUTES?",
+"pausa": 0.3
+},
+{
+"id": "l054",
+"papel": "inverted",
+"texto": "With a question mark. That's a threat.",
+"pausa": 0.3
+},
+{
+"id": "l055",
+"papel": "narrador",
+"texto": "Everybody looked at Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l056",
+"papel": "glitch",
+"texto": "Hehehe... what? I don't even have fingers!",
+"pausa": 0.3
+},
+{
+"id": "l057",
+"papel": "narrador",
+"texto": "He did have fingers.",
+"pausa": 0.6
+},
+{
+"id": "l058",
+"papel": "day",
+"texto": "Floor twenty-five!",
+"pausa": 0.3
+},
+{
+"id": "l059",
+"papel": "narrador",
+"texto": "Floor twenty-five was ice. Slippery, shiny, blue ice.",
+"pausa": 0.3
+},
+{
+"id": "l060",
+"papel": "narrador",
+"texto": "Inverted went first. Of course.",
+"pausa": 0.3
+},
+{
+"id": "l061",
+"papel": "inverted",
+"texto": "Watch and learn, Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l062",
+"papel": "narrador",
+"texto": "He ran. He slid. He spun.",
+"pausa": 0.3
+},
+{
+"id": "l063",
+"papel": "narrador",
+"texto": "Three times.",
+"pausa": 0.3
+},
+{
+"id": "l064",
+"papel": "narrador",
+"texto": "Right off the edge.",
+"pausa": 0.3
+},
+{
+"id": "l065",
+"papel": "inverted",
+"texto": "NOOOO!",
+"pausa": 0.3
+},
+{
+"id": "l066",
+"papel": "narrador",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l067",
+"papel": "narrador",
+"texto": "He respawned. On floor one.",
+"pausa": 0.3
+},
+{
+"id": "l068",
+"papel": "narrador",
+"texto": "Right next to the lava.",
+"pausa": 0.3
+},
+{
+"id": "l069",
+"papel": "inverted",
+"texto": "I'm FINE!",
+"pausa": 0.3
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "Rewind looked at the ice. Then at his shoes.",
+"pausa": 0.3
+},
+{
+"id": "l071",
+"papel": "rewind",
+"texto": "Socks. Ice is easier in socks.",
+"pausa": 0.3
+},
+{
+"id": "l072",
+"papel": "narrador",
+"texto": "Nobody knows why that worked. But it worked.",
+"pausa": 0.3
+},
+{
+"id": "l073",
+"papel": "narrador",
+"texto": "They slid all the way across. Like penguins.",
+"pausa": 0.3
+},
+{
+"id": "l074",
+"papel": "mia",
+"texto": "Wheee! So FAST!",
+"pausa": 0.3
+},
+{
+"id": "l075",
+"papel": "narrador",
+"texto": "And Inverted climbed back up. Twenty-five floors. Very angry.",
+"pausa": 0.3
+},
+{
+"id": "l076",
+"papel": "inverted",
+"texto": "I... am... BACK.",
+"pausa": 0.3
+},
+{
+"id": "l077",
+"papel": "narrador",
+"texto": "Then a sound came from somewhere.",
+"pausa": 0.3
+},
+{
+"id": "l078",
+"papel": "narrador",
+"texto": "Not from the game.",
+"pausa": 0.3
+},
+{
+"id": "l079",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l080",
+"papel": "rewind",
+"texto": "What was that? A level up?",
+"pausa": 0.3
+},
+{
+"id": "l081",
+"papel": "oops",
+"texto": "It sounds like my mom's microwave.",
+"pausa": 0.3
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "Click. The lava rose.",
+"pausa": 0.3
+},
+{
+"id": "l083",
+"papel": "narrador",
+"texto": "Rewind looked at the timer. It said zero.",
+"pausa": 0.3
+},
+{
+"id": "l084",
+"papel": "narrador",
+"texto": "It ALWAYS said zero when it clicked.",
+"pausa": 0.3
+},
+{
+"id": "l085",
+"papel": "narrador",
+"texto": "And every click came right after a ding.",
+"pausa": 0.3
+},
+{
+"id": "l086",
+"papel": "rewind",
+"texto": "Ding. Click. Every minute. Someone is doing this on purpose.",
+"pausa": 0.6
+},
+{
+"id": "l087",
+"papel": "day",
+"texto": "Floor fifty!",
+"pausa": 0.3
+},
+{
+"id": "l088",
+"papel": "narrador",
+"texto": "Floor fifty was dark. Red lasers everywhere.",
+"pausa": 0.3
+},
+{
+"id": "l089",
+"papel": "glitch",
+"texto": "Hehehe... my favorite floor!",
+"pausa": 0.3
+},
+{
+"id": "l090",
+"papel": "narrador",
+"texto": "Glitch jumped through the lasers. Zap. Zap. Zap.",
+"pausa": 0.3
+},
+{
+"id": "l091",
+"papel": "narrador",
+"texto": "It didn't even hurt. He was already glitchy.",
+"pausa": 0.3
+},
+{
+"id": "l092",
+"papel": "mia",
+"texto": "How do we get through?",
+"pausa": 0.3
+},
+{
+"id": "l093",
+"papel": "oops",
+"texto": "Easy! We just... dance!",
+"pausa": 0.3
+},
+{
+"id": "l094",
+"papel": "narrador",
+"texto": "Oops did a dance. A very bad dance.",
+"pausa": 0.3
+},
+{
+"id": "l095",
+"papel": "narrador",
+"texto": "And somehow... he dodged every single laser.",
+"pausa": 0.3
+},
+{
+"id": "l096",
+"papel": "oops",
+"texto": "I'm a NATURAL!",
+"pausa": 0.3
+},
+{
+"id": "l097",
+"papel": "narrador",
+"texto": "So they all danced. Rewind. Mia. And Inverted, very angry.",
+"pausa": 0.3
+},
+{
+"id": "l098",
+"papel": "inverted",
+"texto": "This is SO embarrassing.",
+"pausa": 0.3
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "At the end of the floor, there was a big screen.",
+"pausa": 0.3
+},
+{
+"id": "l100",
+"papel": "narrador",
+"texto": "It showed the lava button. Up close.",
+"pausa": 0.3
+},
+{
+"id": "l101",
+"papel": "narrador",
+"texto": "And under the button, very small... a label.",
+"pausa": 0.3
+},
+{
+"id": "l102",
+"papel": "narrador",
+"texto": "Half of it was melted by the lava.",
+"pausa": 0.3
+},
+{
+"id": "l103",
+"papel": "mia",
+"texto": "It says... P. A. R...",
+"pausa": 0.3
+},
+{
+"id": "l104",
+"papel": "rewind",
+"texto": "Parkour? Party?",
+"pausa": 0.3
+},
+{
+"id": "l105",
+"papel": "narrador",
+"texto": "The rest was gone.",
+"pausa": 0.3
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l107",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l108",
+"papel": "narrador",
+"texto": "This time the lava rose TWO floors.",
+"pausa": 0.3
+},
+{
+"id": "l109",
+"papel": "glitch",
+"texto": "Hehehe... somebody is getting impatient!",
+"pausa": 0.3
+},
+{
+"id": "l110",
+"papel": "narrador",
+"texto": "Glitch was right. And he didn't even know why.",
+"pausa": 0.6
+},
+{
+"id": "l111",
+"papel": "narrador",
+"texto": "Floor fifty-one. The lava was ten floors below.",
+"pausa": 0.3
+},
+{
+"id": "l112",
+"papel": "rewind",
+"texto": "Okay. Meeting. Right now.",
+"pausa": 0.3
+},
+{
+"id": "l113",
+"papel": "narrador",
+"texto": "Rewind put every clue on a wall.",
+"pausa": 0.3
+},
+{
+"id": "l114",
+"papel": "narrador",
+"texto": "One. A purple arrow in the corner of the screen.",
+"pausa": 0.3
+},
+{
+"id": "l115",
+"papel": "narrador",
+"texto": "Two. A purple sticky note. Five more minutes.",
+"pausa": 0.3
+},
+{
+"id": "l116",
+"papel": "narrador",
+"texto": "Three. A ding. Then a click. Every single minute.",
+"pausa": 0.3
+},
+{
+"id": "l117",
+"papel": "narrador",
+"texto": "Four. A melted label. P. A. R.",
+"pausa": 0.3
+},
+{
+"id": "l118",
+"papel": "inverted",
+"texto": "It's Glitch. Obviously. Glitch is purple.",
+"pausa": 0.3
+},
+{
+"id": "l119",
+"papel": "glitch",
+"texto": "I'm PINK and GREEN!",
+"pausa": 0.3
+},
+{
+"id": "l120",
+"papel": "mia",
+"texto": "And he loves chaos.",
+"pausa": 0.3
+},
+{
+"id": "l121",
+"papel": "glitch",
+"texto": "Okay. That part is true.",
+"pausa": 0.3
+},
+{
+"id": "l122",
+"papel": "oops",
+"texto": "Let's vote!",
+"pausa": 0.3
+},
+{
+"id": "l123",
+"papel": "narrador",
+"texto": "They voted. Four votes. Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l124",
+"papel": "narrador",
+"texto": "Glitch went to the timeout block. Hands up. No buttons.",
+"pausa": 0.3
+},
+{
+"id": "l125",
+"papel": "glitch",
+"texto": "Hehehe... this is SO unfair!",
+"pausa": 0.3
+},
+{
+"id": "l126",
+"papel": "narrador",
+"texto": "They waited.",
+"pausa": 0.3
+},
+{
+"id": "l127",
+"papel": "narrador",
+"texto": "Fifty-nine. Fifty-eight...",
+"pausa": 0.3
+},
+{
+"id": "l128",
+"papel": "narrador",
+"texto": "Three. Two. One.",
+"pausa": 0.3
+},
+{
+"id": "l129",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l130",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l131",
+"papel": "narrador",
+"texto": "Glitch's hands were up the whole time.",
+"pausa": 0.3
+},
+{
+"id": "l132",
+"papel": "mia",
+"texto": "It wasn't Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l133",
+"papel": "glitch",
+"texto": "TOLD YOU!",
+"pausa": 0.3
+},
+{
+"id": "l134",
+"papel": "narrador",
+"texto": "So... who do YOU think pressed the button?",
+"pausa": 0.3
+},
+{
+"id": "l135",
+"papel": "narrador",
+"texto": "Look again. The answer has been on the screen since the very first second.",
+"pausa": 0.8
+},
+{
+"id": "l136",
+"papel": "day",
+"texto": "Floor seventy-five!",
+"pausa": 0.3
+},
+{
+"id": "l137",
+"papel": "narrador",
+"texto": "Floor seventy-five looked weird.",
+"pausa": 0.3
+},
+{
+"id": "l138",
+"papel": "narrador",
+"texto": "A giant fridge. A giant stove. A giant table.",
+"pausa": 0.3
+},
+{
+"id": "l139",
+"papel": "oops",
+"texto": "It's a KITCHEN obby!",
+"pausa": 0.3
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "They jumped from plate to plate. Spoon to spoon.",
+"pausa": 0.3
+},
+{
+"id": "l141",
+"papel": "narrador",
+"texto": "And in the middle of the table... a giant plate of spaghetti.",
+"pausa": 0.3
+},
+{
+"id": "l142",
+"papel": "mia",
+"texto": "Why is there spaghetti in a lava tower?",
+"pausa": 0.3
+},
+{
+"id": "l143",
+"papel": "rewind",
+"texto": "Why does it smell like... REAL spaghetti?",
+"pausa": 0.3
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "Rewind's stomach growled. Loudly.",
+"pausa": 0.3
+},
+{
+"id": "l145",
+"papel": "narrador",
+"texto": "He hadn't eaten in four hours.",
+"pausa": 0.3
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "Then a message popped up in the chat. In purple.",
+"pausa": 0.3
+},
+{
+"id": "l147",
+"papel": "narrador",
+"texto": "It said: DINNER.",
+"pausa": 0.3
+},
+{
+"id": "l148",
+"papel": "inverted",
+"texto": "Dinner? That's not a clue. That's a word.",
+"pausa": 0.3
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "Then Rewind saw something that made him freeze.",
+"pausa": 0.3
+},
+{
+"id": "l150",
+"papel": "narrador",
+"texto": "Under the message, there was a name.",
+"pausa": 0.3
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "The message came from... Rewind's own account.",
+"pausa": 0.3
+},
+{
+"id": "l152",
+"papel": "mia",
+"texto": "Rewind?! YOU pressed it?!",
+"pausa": 0.3
+},
+{
+"id": "l153",
+"papel": "rewind",
+"texto": "I didn't! I've been here the whole time!",
+"pausa": 0.3
+},
+{
+"id": "l154",
+"papel": "inverted",
+"texto": "I KNEW it! The hero is always the villain!",
+"pausa": 0.3
+},
+{
+"id": "l155",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l156",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l157",
+"papel": "narrador",
+"texto": "Three floors this time.",
+"pausa": 0.6
+},
+{
+"id": "l158",
+"papel": "day",
+"texto": "Floor ninety-nine!",
+"pausa": 0.3
+},
+{
+"id": "l159",
+"papel": "narrador",
+"texto": "Then everything went dark.",
+"pausa": 0.3
+},
+{
+"id": "l160",
+"papel": "narrador",
+"texto": "No lights. No music. Only the glow of the lava.",
+"pausa": 0.3
+},
+{
+"id": "l161",
+"papel": "oops",
+"texto": "Guys? I can't see my feet.",
+"pausa": 0.3
+},
+{
+"id": "l162",
+"papel": "mia",
+"texto": "Hold hands!",
+"pausa": 0.3
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "They held hands. All five. In a line.",
+"pausa": 0.3
+},
+{
+"id": "l164",
+"papel": "narrador",
+"texto": "And one by one, they jumped in the dark.",
+"pausa": 0.3
+},
+{
+"id": "l165",
+"papel": "narrador",
+"texto": "Then a voice came. From very, very far away.",
+"pausa": 0.3
+},
+{
+"id": "l166",
+"papel": "narrador",
+"texto": "Not a game voice. A REAL voice.",
+"pausa": 0.3
+},
+{
+"id": "l167",
+"papel": "mom",
+"texto": "Rewind... I'm counting...",
+"pausa": 0.3
+},
+{
+"id": "l168",
+"papel": "rewind",
+"texto": "...Mom?",
+"pausa": 0.3
+},
+{
+"id": "l169",
+"papel": "narrador",
+"texto": "No. It couldn't be.",
+"pausa": 0.3
+},
+{
+"id": "l170",
+"papel": "narrador",
+"texto": "Moms don't play Roblox.",
+"pausa": 0.6
+},
+{
+"id": "l171",
+"papel": "narrador",
+"texto": "Floor one hundred. The WIN button was right there.",
+"pausa": 0.3
+},
+{
+"id": "l172",
+"papel": "rewind",
+"texto": "We made it! RUN!",
+"pausa": 0.3
+},
+{
+"id": "l173",
+"papel": "narrador",
+"texto": "Ten steps. Nine. Eight.",
+"pausa": 0.3
+},
+{
+"id": "l174",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.3
+},
+{
+"id": "l175",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l176",
+"papel": "narrador",
+"texto": "And this time, the lava didn't rise one floor.",
+"pausa": 0.3
+},
+{
+"id": "l177",
+"papel": "narrador",
+"texto": "It rose ALL of them.",
+"pausa": 0.3
+},
+{
+"id": "l178",
+"papel": "mia",
+"texto": "RUUUN!",
+"pausa": 0.3
+},
+{
+"id": "l179",
+"papel": "narrador",
+"texto": "Too late.",
+"pausa": 0.3
+},
+{
+"id": "l180",
+"papel": "narrador",
+"texto": "Mia. OOF. Oops. OOF. Inverted. OOF. Glitch. OOF.",
+"pausa": 0.3
+},
+{
+"id": "l181",
+"papel": "narrador",
+"texto": "Only Rewind was left. On one tiny block. With lava all around.",
+"pausa": 0.3
+},
+{
+"id": "l182",
+"papel": "narrador",
+"texto": "And he still had one thing.",
+"pausa": 0.3
+},
+{
+"id": "l183",
+"papel": "narrador",
+"texto": "The REWIND button.",
+"pausa": 0.3
+},
+{
+"id": "l184",
+"papel": "rewind",
+"texto": "Let me run that back.",
+"pausa": 0.6
+},
+{
+"id": "l185",
+"papel": "narrador",
+"texto": "Everything went backwards.",
+"pausa": 0.3
+},
+{
+"id": "l186",
+"papel": "narrador",
+"texto": "The lava went down. The floors came back. The candy came back.",
+"pausa": 0.3
+},
+{
+"id": "l187",
+"papel": "narrador",
+"texto": "All the way to the very first second.",
+"pausa": 0.3
+},
+{
+"id": "l188",
+"papel": "narrador",
+"texto": "And this time, Rewind didn't look at the button.",
+"pausa": 0.3
+},
+{
+"id": "l189",
+"papel": "narrador",
+"texto": "He looked at the corner of the screen.",
+"pausa": 0.3
+},
+{
+"id": "l190",
+"papel": "narrador",
+"texto": "The purple arrow.",
+"pausa": 0.3
+},
+{
+"id": "l191",
+"papel": "narrador",
+"texto": "It moved. It clicked the button.",
+"pausa": 0.3
+},
+{
+"id": "l192",
+"papel": "narrador",
+"texto": "And Rewind followed it... out of the game.",
+"pausa": 0.3
+},
+{
+"id": "l193",
+"papel": "narrador",
+"texto": "Out of the screen. Out of his tablet.",
+"pausa": 0.3
+},
+{
+"id": "l194",
+"papel": "narrador",
+"texto": "Into the kitchen.",
+"pausa": 0.3
+},
+{
+"id": "l195",
+"papel": "narrador",
+"texto": "There was a second tablet on the counter.",
+"pausa": 0.3
+},
+{
+"id": "l196",
+"papel": "narrador",
+"texto": "Right next to the microwave.",
+"pausa": 0.3
+},
+{
+"id": "l197",
+"papel": "narrador",
+"texto": "And right next to the tablet... was Mom.",
+"pausa": 0.3
+},
+{
+"id": "l198",
+"papel": "mom",
+"texto": "Dinner's ready. I said it ONE time.",
+"pausa": 0.3
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "Ding. The microwave.",
+"pausa": 0.3
+},
+{
+"id": "l200",
+"papel": "mom",
+"texto": "Two times.",
+"pausa": 0.3
+},
+{
+"id": "l201",
+"papel": "narrador",
+"texto": "Click. The lava button.",
+"pausa": 0.3
+},
+{
+"id": "l202",
+"papel": "mom",
+"texto": "FIVE times!",
+"pausa": 0.3
+},
+{
+"id": "l203",
+"papel": "rewind",
+"texto": "MOM?! You pressed the lava button?!",
+"pausa": 0.3
+},
+{
+"id": "l204",
+"papel": "mom",
+"texto": "Parent mode. It came with the game.",
+"pausa": 0.3
+},
+{
+"id": "l205",
+"papel": "narrador",
+"texto": "The melted label. P. A. R.",
+"pausa": 0.3
+},
+{
+"id": "l206",
+"papel": "narrador",
+"texto": "PARENT.",
+"pausa": 0.6
+},
+{
+"id": "l207",
+"papel": "narrador",
+"texto": "Now everything made sense.",
+"pausa": 0.3
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "The purple arrow? Mom's mouse.",
+"pausa": 0.3
+},
+{
+"id": "l209",
+"papel": "narrador",
+"texto": "The sticky note? It was on Rewind's door. Since this morning.",
+"pausa": 0.3
+},
+{
+"id": "l210",
+"papel": "mom",
+"texto": "Five more minutes? You said that at LUNCH.",
+"pausa": 0.3
+},
+{
+"id": "l211",
+"papel": "narrador",
+"texto": "The ding? The microwave. Every minute, heating the spaghetti again.",
+"pausa": 0.3
+},
+{
+"id": "l212",
+"papel": "mom",
+"texto": "I heated that spaghetti NINE times.",
+"pausa": 0.3
+},
+{
+"id": "l213",
+"papel": "narrador",
+"texto": "The kitchen floor? Mom built it. In the game editor. Last night.",
+"pausa": 0.3
+},
+{
+"id": "l214",
+"papel": "mom",
+"texto": "It took me three hours. And you didn't even eat the spaghetti.",
+"pausa": 0.3
+},
+{
+"id": "l215",
+"papel": "narrador",
+"texto": "The message from Rewind's account?",
+"pausa": 0.3
+},
+{
+"id": "l216",
+"papel": "mom",
+"texto": "You left your account open on my tablet.",
+"pausa": 0.3
+},
+{
+"id": "l217",
+"papel": "rewind",
+"texto": "That was a long time ago!",
+"pausa": 0.3
+},
+{
+"id": "l218",
+"papel": "mom",
+"texto": "Yesterday.",
+"pausa": 0.3
+},
+{
+"id": "l219",
+"papel": "narrador",
+"texto": "And the voice on floor ninety-nine? That was just Mom. Down the hall.",
+"pausa": 0.3
+},
+{
+"id": "l220",
+"papel": "mom",
+"texto": "Rewind! I'm COUNTING!",
+"pausa": 0.3
+},
+{
+"id": "l221",
+"papel": "narrador",
+"texto": "Every. Clue. Was. Mom.",
+"pausa": 0.6
+},
+{
+"id": "l222",
+"papel": "narrador",
+"texto": "Rewind looked at his tablet.",
+"pausa": 0.3
+},
+{
+"id": "l223",
+"papel": "narrador",
+"texto": "His friends were still in the tower. And the lava was still rising.",
+"pausa": 0.3
+},
+{
+"id": "l224",
+"papel": "rewind",
+"texto": "Mom. I'll come to dinner. I promise.",
+"pausa": 0.3
+},
+{
+"id": "l225",
+"papel": "rewind",
+"texto": "But my friends are stuck. And we need one more player.",
+"pausa": 0.3
+},
+{
+"id": "l226",
+"papel": "narrador",
+"texto": "Remember the golden pad? On floor one?",
+"pausa": 0.3
+},
+{
+"id": "l227",
+"papel": "narrador",
+"texto": "Six players stand on it... and it launches everyone to the top.",
+"pausa": 0.3
+},
+{
+"id": "l228",
+"papel": "narrador",
+"texto": "They were five.",
+"pausa": 0.3
+},
+{
+"id": "l229",
+"papel": "mom",
+"texto": "You want ME... to play?",
+"pausa": 0.3
+},
+{
+"id": "l230",
+"papel": "rewind",
+"texto": "Just one minute. Please?",
+"pausa": 0.3
+},
+{
+"id": "l231",
+"papel": "narrador",
+"texto": "Mom sighed. A very, very long sigh.",
+"pausa": 0.3
+},
+{
+"id": "l232",
+"papel": "mom",
+"texto": "One minute. Then dinner.",
+"pausa": 0.3
+},
+{
+"id": "l233",
+"papel": "narrador",
+"texto": "Mom joined the game.",
+"pausa": 0.3
+},
+{
+"id": "l234",
+"papel": "narrador",
+"texto": "Her avatar had glasses, a ponytail... and a wooden spoon.",
+"pausa": 0.3
+},
+{
+"id": "l235",
+"papel": "oops",
+"texto": "Is that... Rewind's MOM?",
+"pausa": 0.3
+},
+{
+"id": "l236",
+"papel": "inverted",
+"texto": "Why is her avatar SO cool?",
+"pausa": 0.3
+},
+{
+"id": "l237",
+"papel": "narrador",
+"texto": "Six players on the pad.",
+"pausa": 0.3
+},
+{
+"id": "l238",
+"papel": "narrador",
+"texto": "Six out of six.",
+"pausa": 0.3
+},
+{
+"id": "l239",
+"papel": "narrador",
+"texto": "The pad turned gold.",
+"pausa": 0.3
+},
+{
+"id": "l240",
+"papel": "narrador",
+"texto": "BOING!",
+"pausa": 0.3
+},
+{
+"id": "l241",
+"papel": "narrador",
+"texto": "All six flew up. Past the candy. Past the ice. Past the lasers. Past the kitchen.",
+"pausa": 0.3
+},
+{
+"id": "l242",
+"papel": "narrador",
+"texto": "Floor one hundred.",
+"pausa": 0.3
+},
+{
+"id": "l243",
+"papel": "narrador",
+"texto": "And who touched the WIN button first?",
+"pausa": 0.3
+},
+{
+"id": "l244",
+"papel": "narrador",
+"texto": "Mom.",
+"pausa": 0.3
+},
+{
+"id": "l245",
+"papel": "narrador",
+"texto": "YOU WIN!",
+"pausa": 0.3
+},
+{
+"id": "l246",
+"papel": "mom",
+"texto": "Huh. That was easy.",
+"pausa": 0.3
+},
+{
+"id": "l247",
+"papel": "inverted",
+"texto": "She never played before! How is she SO good?!",
+"pausa": 0.3
+},
+{
+"id": "l248",
+"papel": "mom",
+"texto": "I built the kitchen floor, sweetie.",
+"pausa": 0.6
+},
+{
+"id": "l249",
+"papel": "narrador",
+"texto": "Five minutes later, Rewind was at the table.",
+"pausa": 0.3
+},
+{
+"id": "l250",
+"papel": "narrador",
+"texto": "Real spaghetti. Not virtual.",
+"pausa": 0.3
+},
+{
+"id": "l251",
+"papel": "rewind",
+"texto": "Thanks, Mom.",
+"pausa": 0.3
+},
+{
+"id": "l252",
+"papel": "mom",
+"texto": "You're welcome. Now eat. It was heated nine times.",
+"pausa": 0.3
+},
+{
+"id": "l253",
+"papel": "narrador",
+"texto": "And then Dad walked in. Holding Mom's tablet.",
+"pausa": 0.3
+},
+{
+"id": "l254",
+"papel": "dad",
+"texto": "Hey. What does this big red button do?",
+"pausa": 0.3
+},
+{
+"id": "l255",
+"papel": "rewind",
+"texto": "DAD, NO!",
+"pausa": 0.3
+},
+{
+"id": "l256",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l257",
+"papel": "narrador",
+"texto": "In a tower far away... the lava woke up again.",
+"pausa": 0.3
+},
+{
+"id": "l258",
+"papel": "oops",
+"texto": "Not me!",
+"pausa": 0.3
+},
+{
+"id": "l259",
+"papel": "narrador",
+"texto": "Whatever you do... do NOT comment DINNER.",
+"pausa": 0.3
+},
+{
+"id": "l260",
+"papel": "narrador",
+"texto": "Mom is watching. And the microwave is still on.",
+"pausa": 0.3
+}
+]

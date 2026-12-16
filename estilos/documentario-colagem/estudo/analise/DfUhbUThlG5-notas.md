@@ -1,0 +1,45 @@
+# DfUhbUThlG5 (Pyrex) — notas visuais
+- 0s apresentador "Look at these two" → 1-2s dois objetos (logos gravados no vidro) lado a lado em cartões P&B.
+- 3-5s: MAPA-MÚNDI escuro (cinza sobre preto); CÍRCULO-LUPA destaca a Europa com o objeto dentro e linha fina até o ponto; depois América.
+- 6-12s: fotos P&B como cartões com borda branca, levemente inclinados, empilhando (mãos com luva, forno, travessa quebrando).
+- 13-15s: as duas travessas recortadas lado a lado; logos aparecem sobre elas; CÍRCULO + X riscando uma.
+- 16-18s apresentador: TÍTULO DA SÉRIE sobre ele: "“Chasing Beauty” / Episode 96" (branco, sans, 2 linhas, centro) — aos ~16 s, depois do gancho.
+- 19-20s: anúncio antigo de jornal (papel), zoom no logo; destaque amarelo no nome.
+- 23-27s: fotos P&B de arquivo em cartões (trem à noite, lanterna).
+- 28-29s: DESENHO DE CONTORNO branco da lanterna + vidro vermelho real (foto) dentro, com brilho — mistura linha + foto.
+- 31-34s: DIAGRAMA FÍSICO: globo de vidro em contorno branco; ao "heats up" fica laranja incandescente com setas saindo (expande); "shrinks" setas para dentro; esfria volta ao contorno.
+- 35s: foto P&B de vidro estilhaçado.
+- 36-39s: CORTE TRANSVERSAL: bloco laranja (vidro quente) visto de lado; gotas de chuva caem; setas brancas mostram superfície encolhendo (→←) e interior inchado (←→).
+- 42-44s: contorno da lanterna + peça de vidro vermelho composta; luz acende dentro (brilho).
+- 45-47s: fotos de acidente de trem P&B em cartões.
+## 48-95 s
+- 48-50s: fotos P&B como cartões empilhados; ETIQUETA de lugar "CORNING" (papel branco, texto preto caixa-alta) presa no canto sup. esq. da foto.
+- 51-53s: RETRATO-ADESIVO: pessoa recortada com borda branca (sticker) sobre um DISCO bege (halo), etiqueta de ano "1908" no canto sup. esq.; nome na legenda com destaque.
+- 55s: objeto (boro) em prato, foto com borda.
+- 56-59s: GRÁFICO DE COMPARAÇÃO: dois tubos de vidro em contorno com régua/escala; base laranja (calor) sobe; anotação "1/3" com chave; rótulo pequeno "BORON".
+- 61-65s: produto (globo vermelho) com borda de adesivo branca; vários objetos (azul, potes de bateria) entram em cascata ao lado.
+- 66-71s: retratos-adesivo sobre discos (Jesse Littleton → + a esposa Bessie); uma panela recortada entra e RACHA (linha de rachadura aparece) com brilho laranja de forno.
+- 72-74s: pote de bateria recortado; LINHA TRACEJADA mostra onde cortar ("sawed-off") e a parte de cima some.
+- 75s: foto P&B de bolo (cartão).
+- 78-79s: fotos de loja P&B com etiqueta "1915", empilhando.
+- 80-82s: MULTIPLICAÇÃO: 3 pratos → grade de 12 ("12 dishes"), depois destaque em um ("pie plate") com o resto escurecendo.
+- 83s: anúncio antigo, zoom no logo.
+- 84-86s: fotos de vidro de trem + contorno da lanterna (callback).
+- 88-91s: foto com etiqueta "WORLD WAR II" (texto datilografa); pilhas de pratos; refeitório.
+- 94-95s: foto P&B de prato caindo/quebrando; "So around 1942".
+## 96-143 s
+- 96-100s: foto de fábrica P&B + pilha de pratos recortada entra e cresce em escala (aproxima até ocupar o quadro).
+- 101-103s: vídeos coloridos (fogo, jatos de ar) dentro de cartões com borda branca.
+- 104-106s: DIAGRAMA dentro de disco bege: bloco de vidro em corte, núcleo laranja; a casca externa muda de cor (verde-água) "locks tight around the inside".
+- 107-108s: foto/vídeo P&B de prato caindo no chão (cartão).
+- 112-115s: anúncio antigo colorido (anos 50), zoom e pan sobre detalhes com feixe de luz.
+- 116-119s: RECORTE DE JORNAL com etiqueta "1998"; marca-texto amarelo aparece sobre a manchete ("selling cookware unit").
+- 120-122s: fotos de vidro temperado (cartões).
+- 125-127s: vídeos de fabricação (vidro incandescente) em cartões.
+- 128-132s: cartões com etiquetas "2010" e "450°F" (dado como etiqueta presa à foto).
+- 133-138s: TESTE VISUAL: grade de 10 travessas recortadas; rachaduras aparecem uma a uma ("broke 10 times out of 10") → outra grade intacta ("didn't break once"). Contagem por repetição.
+- 141-142s: vídeo de laboratório (vidro em óleo) com escala; 143s: bloco de vidro com feixe de luz entrando (refração).
+## 144-155 s
+- 143-145s: bloco de vidro em fundo dourado (óleo) com feixe de luz atravessando; o bloco "some" no óleo.
+- 148-151s: vídeo do béquer em cartão; elipse amarela marca as bordas; cartão com teste (tempered kind).
+- 152-155s: FINAL NO APRESENTADOR (piada/frase de efeito: "It's tougher when you drop it, but it can't..."), corte seco.

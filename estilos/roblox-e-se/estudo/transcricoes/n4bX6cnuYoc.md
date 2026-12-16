@@ -1,0 +1,37 @@
+# n4bX6cnuYoc
+
+- ` 0.00– 2.58` What if your pet swallowed your mom in Roblox?
+- ` 3.16– 5.58` Remember the pet mom bought with your Robux?
+- ` 5.94– 6.72` It just hatched!
+- ` 7.44– 7.80` Legendary!
+- ` 8.92–11.42` Ugh, I'll call you Mr.
+- `11.52–12.02` Fluffles.
+- `12.56–13.38` Ten seconds.
+- `13.94–15.22` Then you go to bed.
+- `15.92–17.64` Mom reaches for the tablet.
+- `18.50–18.76` Gulp.
+- `19.38–20.04` Mom?
+- `20.76–21.74` Let me out!
+- `22.22–23.32` And clean your room!
+- `24.04–24.62` Day one!
+- `25.04–25.24` Mr.
+- `25.42–26.84` Fluffles copies mom's powers!
+- `27.36–28.14` Slipper attack!
+- `28.14–29.28` Day two.
+- `29.68–30.86` Mom redecorated in there.
+- `31.18–32.06` There's a couch now.
+- `32.62–33.60` Day three.
+- `33.98–36.42` He starts talking in mom's voice.
+- `36.90–38.06` Did you do your homework?
+- `38.76–41.56` Everyone who subscribes gets a pet that doesn't eat their mom.
+- `42.10–42.70` Day four.
+- `42.96–44.54` You remember mom's one weakness.
+- `45.28–45.58` Mom!
+- `45.98–47.66` Everything's 50 % off!
+- `48.48–48.66` Where?
+- `49.26–49.52` Pop!
+- `49.82–50.44` She's free!
+- `51.02–51.44` But Mr.
+- `51.58–53.12` Fluffles is still hungry.
+- `53.66–55.64` Come on, gulp if you'd still keep Mr.
+- `55.76–56.06` Fluffles.

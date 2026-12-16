@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>This Roblox OBBY Gets HARDER Every Time I DIE!</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+
+@font-face { font-family:"Montserrat"; font-weight:900; src:url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family:"Luckiest Guy"; src:url("assets/fonts/luckiest-guy-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family:"Bangers"; src:url("assets/fonts/bangers-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family:"Fredoka"; font-weight:600; src:url("assets/fonts/fredoka-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family:"Fredoka"; font-weight:700; src:url("assets/fonts/fredoka-latin-700-normal.woff2") format("woff2"); }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:#7CC8FF; }
+#root { position:relative; width:1920px; height:1080px; overflow:hidden; }
+/* Estilos do kit "What If… Roblox". O kit.py copia este arquivo para o bloco de estilo do index.html. */
+.palco, .pulo, .mov { position:absolute; inset:0; transform-origin:50% 55%; }
+.fundo { position:absolute; inset:0; }
+.fundo > svg, .cenario { position:absolute; inset:0; width:100%; height:100%; }
+.peca { position:absolute; }
+.peca .in { width:100%; height:100%; }
+.peca svg { width:100%; height:100%; overflow:visible; }
+
+/* DAY N */
+.day { position:relative; width:100%; height:100%; }
+.day-t { position:absolute; left:0; top:20px; font-family:"Luckiest Guy"; font-size:190px; line-height:1; color:#FFD21F;
+  -webkit-text-stroke:14px #2B2340; paint-order:stroke fill; text-shadow:0 10px 0 #2B2340; transform:rotate(-4deg); white-space:nowrap; letter-spacing:.02em; }
+.day-s { position:absolute; left:10px; top:200px; width:640px; height:64px; overflow:visible; transform:rotate(-4deg); }
+.day-s path { fill:none; stroke:#FFD21F; stroke-width:16; stroke-linecap:round; stroke-dasharray:1 1; filter:drop-shadow(0 0 0 #2B2340) drop-shadow(0 5px 0 #2B2340); }
+.day-anel { position:absolute; left:520px; top:20px; width:220px; height:220px; border-radius:50%; border:10px solid rgba(255,255,255,.9); }
+
+/* Onomatopeia */
+.sfx { position:relative; isolation:isolate; width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-family:"Bangers";
+  -webkit-text-stroke:12px #2B2340; paint-order:stroke fill; letter-spacing:.04em; text-shadow:0 8px 0 #2B2340; }
+.sfx-estrela { position:absolute; inset:10px 40px; background:#fff; z-index:-1; border:7px solid #2B2340;
+  clip-path:polygon(50% 0%,61% 22%,85% 8%,78% 34%,100% 42%,80% 58%,94% 82%,66% 76%,56% 100%,44% 78%,18% 94%,24% 66%,0% 56%,20% 40%,8% 14%,36% 24%); }
+
+/* Balões e nomes */
+.balao { font:700 40px/1.1 "Fredoka"; color:#2B2340; padding:14px 24px; border-radius:22px; border:6px solid #2B2340; white-space:nowrap; box-shadow:0 6px 0 #2B2340; }
+.nometag { margin:0 auto; width:max-content; font:700 40px/1 "Fredoka"; color:#fff; -webkit-text-stroke:8px #2B2340; paint-order:stroke fill; }
+.selo { margin:0 auto 6px; width:max-content; font:700 34px/1 "Fredoka"; color:#2B2340; background:#FFD21F; border:5px solid #2B2340; border-radius:14px; padding:6px 14px; }
+
+/* Pílula de contador */
+.pilula { position:relative; background:#1E2140; border:6px solid rgba(255,255,255,.28); border-radius:40px; padding:14px 34px 18px; box-shadow:0 10px 0 rgba(0,0,0,.35); text-align:center; }
+.pil-rot { font:700 30px/1 "Fredoka"; color:#9FB0FF; letter-spacing:.08em; text-transform:uppercase; }
+.pil-lin { display:flex; align-items:center; justify-content:center; gap:18px; margin-top:6px; }
+.pil-num { font:700 92px/1 "Fredoka"; color:#fff; display:inline-block; letter-spacing:.01em; }
+.ico-moeda { width:76px; height:76px; border-radius:50%; background:#FFD21F; border:6px solid #2B2340; font:700 46px/62px "Fredoka"; color:#2B2340; text-align:center; }
+.ico-txt { font-size:66px; line-height:1; }
+.mais { position:absolute; right:30px; top:-20px; font:700 54px/1 "Fredoka"; color:#3BE03B; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+
+/* Cartões de interface (barra, janela) */
+.cartao-ui { background:#fff; border:7px solid #2B2340; border-radius:36px; padding:26px 34px 34px; box-shadow:0 12px 0 rgba(0,0,0,.25); }
+.bar-top { display:flex; justify-content:space-between; font:700 46px/1 "Fredoka"; color:#2B2340; }
+.bar-dir { color:#8A8FA8; }
+.bar-trilho { position:relative; margin-top:22px; height:76px; border-radius:40px; background:#E4E7F0; border:6px solid #2B2340; overflow:hidden; }
+.bar-ench { position:absolute; left:0; top:0; bottom:0; width:100%; transform-origin:0 50%; background:repeating-linear-gradient(-45deg,#FF7A1A 0 26px,#FF9A4A 26px 52px); }
+.bar-pct { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font:700 44px/1 "Fredoka"; color:#fff; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+
+.janela { border-radius:40px; border:8px solid #2B2340; padding:34px 40px 40px; text-align:center; box-shadow:0 14px 0 rgba(0,0,0,.35); }
+.j-tit { font:700 64px/1.05 "Fredoka"; letter-spacing:.02em; }
+.j-txt { font:600 46px/1.2 "Fredoka"; margin-top:18px; }
+.j-bot { margin:26px auto 0; width:300px; font:700 48px/1 "Fredoka"; background:#fff; color:#2B2340; border:6px solid #2B2340; border-radius:22px; padding:14px 0; }
+.j-sistema { background:#1E2140; color:#fff; }
+.j-sistema .j-tit { color:#36C8FF; }
+.j-alerta { background:#E8403A; color:#fff; border-image:repeating-linear-gradient(45deg,#FFD21F 0 30px,#2B2340 30px 60px) 18; border-width:18px; border-radius:0; }
+.j-alerta .j-tit { color:#FFD21F; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; font-size:80px; }
+.j-vitoria { background:linear-gradient(#FFE066,#FFB000); color:#2B2340; }
+.j-vitoria .j-tit { color:#fff; -webkit-text-stroke:8px #2B2340; paint-order:stroke fill; font-size:84px; }
+.j-compra { background:#2B2F4A; color:#fff; }
+
+/* Chat do jogo */
+.chat { background:rgba(30,33,64,.9); border-radius:26px; padding:20px 26px; font:600 34px/1.35 "IBM Plex Mono"; color:#fff; border:5px solid rgba(255,255,255,.2); }
+.ch-l b { font-weight:700; }
+.ch-sis b { color:#3BE03B; }
+.ch-in { margin-top:14px; background:#fff; color:#2B2340; border-radius:16px; padding:10px 18px; display:flex; align-items:center; min-height:62px; }
+.ch-cur { color:#3D7BE0; margin-left:2px; }
+.ch-env { margin-left:auto; background:#3D7BE0; color:#fff; border-radius:12px; padding:2px 14px; }
+
+/* Inscrição */
+.insc { position:relative; width:100%; height:100%; }
+.insc-b, .insc-ok { position:absolute; left:50%; top:40px; transform:translateX(-50%); white-space:nowrap; font:700 58px/1 "Fredoka"; border-radius:60px; padding:28px 56px; }
+.insc-b { background:#E62117; color:#fff; border:7px solid #2B2340; box-shadow:0 10px 0 #8A1410; }
+.insc-ok { background:#fff; color:#2B2340; border:7px solid #2B2340; box-shadow:0 10px 0 rgba(0,0,0,.3); }
+.insc-v { color:#3BE03B; }
+.sino { display:inline-block; }
+.mao { position:absolute; left:360px; top:110px; font-size:110px; }
+.premio { position:absolute; right:-60px; top:-60px; font:700 44px/1 "Fredoka"; color:#2B2340; background:#FFD21F; border:6px solid #2B2340; border-radius:20px; padding:12px 20px; transform:rotate(8deg); white-space:nowrap; }
+
+/* Comentários */
+.coment { background:#fff; border-radius:34px; border:6px solid #2B2340; padding:26px 30px 24px; box-shadow:0 14px 0 rgba(0,0,0,.25); font-family:"Fredoka"; color:#2B2340; }
+.cm-top { font:600 46px/1 "Fredoka"; display:flex; gap:16px; align-items:center; margin-bottom:12px; }
+.cm-top span { color:#8A8FA8; }
+.cm-x { margin-left:auto; }
+.cm-l { display:flex; align-items:center; gap:20px; padding:14px 10px; border-radius:20px; }
+.cm-eu { background:#FFF3B0; }
+.cm-av { width:74px; height:74px; border-radius:50%; border:5px solid #2B2340; flex:none; }
+.cm-n { font:600 30px/1 "Fredoka"; color:#8A8FA8; }
+.cm-t { font:700 46px/1.15 "Fredoka"; }
+.cm-lk { margin-left:auto; font:600 34px/1 "Fredoka"; color:#E8403A; }
+.cm-in { margin-top:14px; border:5px solid #C9CDE0; border-radius:40px; padding:16px 26px; font:600 40px/1 "Fredoka"; color:#2B2340; display:flex; }
+.cm-env { margin-left:auto; color:#3D7BE0; }
+
+/* Teclado de celular (painel de comentários) */
+.teclado { width:100%; height:100%; background:#D3D6DE; padding:26px 10px 0; border-top:4px solid #B8BCC8; }
+.tc-l { display:flex; justify-content:center; gap:10px; margin-bottom:16px; }
+.tc-k { width:92px; height:104px; border-radius:14px; background:#fff; color:#2B2340; font:600 46px/104px "Fredoka"; text-align:center; box-shadow:0 4px 0 #9CA0AE; }
+.tc-esp { width:520px; font-size:36px; color:#8A8FA8; }
+
+/* Celular grande com like */
+.cel { width:100%; height:100%; background:#2B2F4A; border:10px solid #2B2340; border-radius:56px; padding:22px 16px; box-shadow:0 14px 0 rgba(0,0,0,.3); }
+.cel-tela { position:relative; width:100%; height:100%; border-radius:32px; overflow:hidden; }
+.cel-video { position:absolute; left:8%; right:8%; top:10%; height:46%; border-radius:22px; background:linear-gradient(135deg,#FFD21F,#FF7AB8); border:6px solid #2B2340; display:flex; align-items:center; justify-content:center; }
+.cel-play { font-size:90px; color:#fff; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+.cel-like { position:absolute; left:50%; bottom:9%; transform:translateX(-50%); display:flex; align-items:center; gap:14px; background:#fff; border:7px solid #2B2340; border-radius:60px; padding:10px 34px; box-shadow:0 8px 0 #2B2340; }
+.cel-like span { font-size:96px; line-height:1; }
+.cel-like b { font:700 64px/1 "Fredoka"; color:#2B2340; }
+/* Relógio 0:10 */
+.relogio { position:relative; width:100%; padding-top:18%; }
+.rel-sino { position:absolute; top:0; width:34%; height:30%; background:#E8403A; border:8px solid #2B2340; border-radius:50% 50% 10px 10px; }
+.rel-sino.e { left:2%; transform:rotate(-20deg); } .rel-sino.d { right:2%; transform:rotate(20deg); }
+.rel-vis { position:relative; background:#E8403A; border:10px solid #2B2340; border-radius:40px; padding:22px 0; text-align:center; font:700 120px/1 "IBM Plex Mono"; color:#FFE3E0; box-shadow:inset 0 0 0 14px #B92D28, 0 12px 0 rgba(0,0,0,.3); }
+/* Gelo */
+.gelo { position:relative; width:100%; height:100%; background:linear-gradient(160deg,rgba(190,240,255,.72),rgba(110,200,255,.55)); box-shadow:inset 0 0 120px 40px rgba(255,255,255,.85); }
+.gelo span { position:absolute; font-size:170px; }
+.gelo span:nth-child(1) { left:30px; top:60px; } .gelo span:nth-child(2) { right:30px; top:200px; }
+.gelo span:nth-child(3) { left:60px; bottom:240px; } .gelo span:nth-child(4) { right:50px; bottom:120px; }
+
+
+.dia { position:absolute; left:0; top:0; width:100%; height:100%; transform:scale(1.55); transform-origin:50% 0; }
+.dia-pilula { position:absolute; left:50%; top:0; transform:translateX(-50%); display:flex; align-items:center; gap:22px;
+  background:linear-gradient(#24306A,#151C46); border:6px solid #F3C44B; border-radius:60px; padding:14px 58px 14px 18px;
+  box-shadow:0 8px 0 rgba(0,0,0,.35); white-space:nowrap; }
+.dia-ico { width:96px; height:96px; border-radius:50%; background:#FF8FB8; border:6px solid #F3C44B; display:flex; align-items:center;
+  justify-content:center; font:400 52px/1 "Luckiest Guy"; color:#2B2340; }
+.dia-t { font:400 92px/1 "Luckiest Guy"; color:#fff; letter-spacing:.03em; -webkit-text-stroke:4px #2B2340; paint-order:stroke fill; }
+.dia-faixa { position:absolute; left:50%; top:122px; width:820px; margin-left:-410px; height:62px; background:linear-gradient(#FFA43A,#F07A12);
+  border:5px solid #2B2340; border-radius:10px; display:flex; align-items:center; justify-content:center;
+  font:700 38px/1 "Fredoka"; color:#fff; letter-spacing:.08em; -webkit-text-stroke:2px #2B2340; paint-order:stroke fill; }
+.dia-flash { position:absolute; left:50%; top:60px; width:900px; height:200px; margin-left:-450px; border-radius:50%;
+  background:radial-gradient(rgba(255,230,120,.9), rgba(255,230,120,0) 70%); }
+.reb-tinta { position:absolute; inset:0; background:rgba(25,194,194,.30); mix-blend-mode:screen; }
+.reb-linhas { position:absolute; inset:0; background:repeating-linear-gradient(0deg, rgba(0,0,0,.16) 0 3px, rgba(255,255,255,.05) 3px 7px); }
+.reb-ico { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); font:400 220px/1 "Luckiest Guy"; color:#19E0E0;
+  -webkit-text-stroke:10px #2B2340; paint-order:stroke fill; text-shadow:0 0 40px rgba(25,224,224,.9); }
+.reb-anel { position:absolute; left:50%; top:50%; width:600px; height:600px; margin:-300px 0 0 -300px; border-radius:50%;
+  border:18px solid #19E0E0; box-shadow:0 0 50px rgba(25,224,224,.9), inset 0 0 40px rgba(25,224,224,.7); }
+.spot { position:absolute; inset:0; }
+
+.rw-palco { position:absolute; inset:0; filter:saturate(.45) contrast(1.15) brightness(.95); transform:skewX(-2deg) scale(1.03); }
+.rw-linhas { position:absolute; inset:0; background:repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 3px, rgba(255,255,255,.04) 3px 7px); }
+.rw-rot { position:absolute; left:60px; top:50px; font:400 64px/1 "Luckiest Guy"; color:#fff; text-shadow:4px 0 0 rgba(255,0,80,.7), -4px 0 0 rgba(0,200,255,.7); }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="561.06" data-width="1920" data-height="1080">
+<div id="p000" data-composition-id="p000" data-composition-src="compositions/p000.html" data-start="-0.04" data-duration="1.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p001" data-composition-id="p001" data-composition-src="compositions/p001.html" data-start="1.66" data-duration="1.866" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p002" data-composition-id="p002" data-composition-src="compositions/p002.html" data-start="3.526" data-duration="2.046" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p003" data-composition-id="p003" data-composition-src="compositions/p003.html" data-start="5.572" data-duration="1.38" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p004" data-composition-id="p004" data-composition-src="compositions/p004.html" data-start="6.952" data-duration="1.686" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p005" data-composition-id="p005" data-composition-src="compositions/p005.html" data-start="8.638000000000002" data-duration="1.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p006" data-composition-id="p006" data-composition-src="compositions/p006.html" data-start="10.218" data-duration="2.433" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p007" data-composition-id="p007" data-composition-src="compositions/p007.html" data-start="12.651000000000002" data-duration="2.792" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p008" data-composition-id="p008" data-composition-src="compositions/p008.html" data-start="15.443000000000001" data-duration="2.974" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p009" data-composition-id="p009" data-composition-src="compositions/p009.html" data-start="18.417" data-duration="0.88" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p010" data-composition-id="p010" data-composition-src="compositions/p010.html" data-start="19.297" data-duration="0.928" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p011" data-composition-id="p011" data-composition-src="compositions/p011.html" data-start="20.225" data-duration="2.555" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p012" data-composition-id="p012" data-composition-src="compositions/p012.html" data-start="22.78" data-duration="3.759" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p013" data-composition-id="p013" data-composition-src="compositions/p013.html" data-start="26.539" data-duration="2.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p014" data-composition-id="p014" data-composition-src="compositions/p014.html" data-start="28.539" data-duration="2.148" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p015" data-composition-id="p015" data-composition-src="compositions/p015.html" data-start="30.687" data-duration="1.272" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p016" data-composition-id="p016" data-composition-src="compositions/p016.html" data-start="31.959" data-duration="2.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p017" data-composition-id="p017" data-composition-src="compositions/p017.html" data-start="34.579" data-duration="1.846" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p018" data-composition-id="p018" data-composition-src="compositions/p018.html" data-start="36.425000000000004" data-duration="1.147" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p019" data-composition-id="p019" data-composition-src="compositions/p019.html" data-start="37.572" data-duration="1.06" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p020" data-composition-id="p020" data-composition-src="compositions/p020.html" data-start="38.632" data-duration="1.79" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p021" data-composition-id="p021" data-composition-src="compositions/p021.html" data-start="40.422000000000004" data-duration="2.46" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p022" data-composition-id="p022" data-composition-src="compositions/p022.html" data-start="42.882" data-duration="1.396" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p023" data-composition-id="p023" data-composition-src="compositions/p023.html" data-start="44.278" data-duration="1.36" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p024" data-composition-id="p024" data-composition-src="compositions/p024.html" data-start="45.638" data-duration="1.457" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p025" data-composition-id="p025" data-composition-src="compositions/p025.html" data-start="47.095" data-duration="1.321" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p026" data-composition-id="p026" data-composition-src="compositions/p026.html" data-start="48.416000000000004" data-duration="2.31" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p027" data-composition-id="p027" data-composition-src="compositions/p027.html" data-start="50.726" data-duration="3.093" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p028" data-composition-id="p028" data-composition-src="compositions/p028.html" data-start="53.819" data-duration="1.792" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p029" data-composition-id="p029" data-composition-src="compositions/p029.html" data-start="55.611000000000004" data-duration="2.16" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p030" data-composition-id="p030" data-composition-src="compositions/p030.html" data-start="57.771" data-duration="1.642" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p031" data-composition-id="p031" data-composition-src="compositions/p031.html" data-start="59.413000000000004" data-duration="0.595" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p032" data-composition-id="p032" data-composition-src="compositions/p032.html" data-start="60.008" data-duration="2.572" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p033" data-composition-id="p033" data-composition-src="compositions/p033.html" data-start="62.58" data-duration="2.147" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p034" data-composition-id="p034" data-composition-src="compositions/p034.html" data-start="64.72699999999999" data-duration="1.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p035" data-composition-id="p035" data-composition-src="compositions/p035.html" data-start="66.22699999999999" data-duration="2.209" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p036" data-composition-id="p036" data-composition-src="compositions/p036.html" data-start="68.43599999999999" data-duration="1.321" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p037" data-composition-id="p037" data-composition-src="compositions/p037.html" data-start="69.75699999999999" data-duration="3.384" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p038" data-composition-id="p038" data-composition-src="compositions/p038.html" data-start="73.14099999999999" data-duration="0.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p039" data-composition-id="p039" data-composition-src="compositions/p039.html" data-start="73.72099999999999" data-duration="1.064" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p040" data-composition-id="p040" data-composition-src="compositions/p040.html" data-start="74.785" data-duration="1.866" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p041" data-composition-id="p041" data-composition-src="compositions/p041.html" data-start="76.651" data-duration="2.434" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p042" data-composition-id="p042" data-composition-src="compositions/p042.html" data-start="79.085" data-duration="1.76" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p043" data-composition-id="p043" data-composition-src="compositions/p043.html" data-start="80.845" data-duration="1.218" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p044" data-composition-id="p044" data-composition-src="compositions/p044.html" data-start="82.06299999999999" data-duration="1.723" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p045" data-composition-id="p045" data-composition-src="compositions/p045.html" data-start="83.78599999999999" data-duration="1.389" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p046" data-composition-id="p046" data-composition-src="compositions/p046.html" data-start="85.175" data-duration="0.825" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p047" data-composition-id="p047" data-composition-src="compositions/p047.html" data-start="86.0" data-duration="0.54" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p048" data-composition-id="p048" data-composition-src="compositions/p048.html" data-start="86.53999999999999" data-duration="0.56" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p049" data-composition-id="p049" data-composition-src="compositions/p049.html" data-start="87.1" data-duration="0.56" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p050" data-composition-id="p050" data-composition-src="compositions/p050.html" data-start="87.66" data-duration="0.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p051" data-composition-id="p051" data-composition-src="compositions/p051.html" data-start="88.05999999999999" data-duration="0.536" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p052" data-composition-id="p052" data-composition-src="compositions/p052.html" data-start="88.59599999999999" data-duration="1.12" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p053" data-composition-id="p053" data-composition-src="compositions/p053.html" data-start="89.716" data-duration="1.428" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p054" data-composition-id="p054" data-composition-src="compositions/p054.html" data-start="91.14399999999999" data-duration="2.259" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p055" data-composition-id="p055" data-composition-src="compositions/p055.html" data-start="93.40299999999999" data-duration="0.964" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p056" data-composition-id="p056" data-composition-src="compositions/p056.html" data-start="94.36699999999999" data-duration="0.938" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p057" data-composition-id="p057" data-composition-src="compositions/p057.html" data-start="95.30499999999999" data-duration="2.946" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p058" data-composition-id="p058" data-composition-src="compositions/p058.html" data-start="98.25099999999999" data-duration="0.7" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p059" data-composition-id="p059" data-composition-src="compositions/p059.html" data-start="98.951" data-duration="0.801" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p060" data-composition-id="p060" data-composition-src="compositions/p060.html" data-start="99.752" data-duration="0.43" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p061" data-composition-id="p061" data-composition-src="compositions/p061.html" data-start="100.18199999999999" data-duration="2.562" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p062" data-composition-id="p062" data-composition-src="compositions/p062.html" data-start="102.744" data-duration="1.623" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p063" data-composition-id="p063" data-composition-src="compositions/p063.html" data-start="104.36699999999999" data-duration="3.552" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p064" data-composition-id="p064" data-composition-src="compositions/p064.html" data-start="107.919" data-duration="1.726" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p065" data-composition-id="p065" data-composition-src="compositions/p065.html" data-start="109.645" data-duration="3.101" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p066" data-composition-id="p066" data-composition-src="compositions/p066.html" data-start="112.746" data-duration="1.44" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p067" data-composition-id="p067" data-composition-src="compositions/p067.html" data-start="114.18599999999999" data-duration="1.087" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p068" data-composition-id="p068" data-composition-src="compositions/p068.html" data-start="115.273" data-duration="1.671" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p069" data-composition-id="p069" data-composition-src="compositions/p069.html" data-start="116.94399999999999" data-duration="1.784" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p070" data-composition-id="p070" data-composition-src="compositions/p070.html" data-start="118.728" data-duration="2.154" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p071" data-composition-id="p071" data-composition-src="compositions/p071.html" data-start="120.88199999999999" data-duration="3.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p072" data-composition-id="p072" data-composition-src="compositions/p072.html" data-start="124.062" data-duration="0.755" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p073" data-composition-id="p073" data-composition-src="compositions/p073.html" data-start="124.817" data-duration="2.161" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p074" data-composition-id="p074" data-composition-src="compositions/p074.html" data-start="126.978" data-duration="1.451" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p075" data-composition-id="p075" data-composition-src="compositions/p075.html" data-start="128.429" data-duration="1.969" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p076" data-composition-id="p076" data-composition-src="compositions/p076.html" data-start="130.398" data-duration="1.118" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p077" data-composition-id="p077" data-composition-src="compositions/p077.html" data-start="131.51600000000002" data-duration="1.167" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p078" data-composition-id="p078" data-composition-src="compositions/p078.html" data-start="132.68300000000002" data-duration="0.539" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p079" data-composition-id="p079" data-composition-src="compositions/p079.html" data-start="133.222" data-duration="0.663" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p080" data-composition-id="p080" data-composition-src="compositions/p080.html" data-start="133.88500000000002" data-duration="2.359" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p081" data-composition-id="p081" data-composition-src="compositions/p081.html" data-start="136.244" data-duration="1.698" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p082" data-composition-id="p082" data-composition-src="compositions/p082.html" data-start="137.942" data-duration="1.912" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p083" data-composition-id="p083" data-composition-src="compositions/p083.html" data-start="139.854" data-duration="1.22" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p084" data-composition-id="p084" data-composition-src="compositions/p084.html" data-start="141.074" data-duration="1.384" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p085" data-composition-id="p085" data-composition-src="compositions/p085.html" data-start="142.458" data-duration="0.932" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p086" data-composition-id="p086" data-composition-src="compositions/p086.html" data-start="143.39000000000001" data-duration="2.658" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p087" data-composition-id="p087" data-composition-src="compositions/p087.html" data-start="146.048" data-duration="2.691" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p088" data-composition-id="p088" data-composition-src="compositions/p088.html" data-start="148.739" data-duration="2.599" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p089" data-composition-id="p089" data-composition-src="compositions/p089.html" data-start="151.338" data-duration="2.489" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p090" data-composition-id="p090" data-composition-src="compositions/p090.html" data-start="153.827" data-duration="2.855" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p091" data-composition-id="p091" data-composition-src="compositions/p091.html" data-start="156.68200000000002" data-duration="2.995" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p092" data-composition-id="p092" data-composition-src="compositions/p092.html" data-start="159.67700000000002" data-duration="2.114" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p093" data-composition-id="p093" data-composition-src="compositions/p093.html" data-start="161.791" data-duration="2.342" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p094" data-composition-id="p094" data-composition-src="compositions/p094.html" data-start="164.133" data-duration="0.726" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p095" data-composition-id="p095" data-composition-src="compositions/p095.html" data-start="164.859" data-duration="3.361" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p096" data-composition-id="p096" data-composition-src="compositions/p096.html" data-start="168.22" data-duration="1.267" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p097" data-composition-id="p097" data-composition-src="compositions/p097.html" data-start="169.487" data-duration="2.178" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p098" data-composition-id="p098" data-composition-src="compositions/p098.html" data-start="171.66500000000002" data-duration="1.603" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p099" data-composition-id="p099" data-composition-src="compositions/p099.html" data-start="173.268" data-duration="2.74" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p100" data-composition-id="p100" data-composition-src="compositions/p100.html" data-start="176.008" data-duration="1.865" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p101" data-composition-id="p101" data-composition-src="compositions/p101.html" data-start="177.87300000000002" data-duration="0.56" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p102" data-composition-id="p102" data-composition-src="compositions/p102.html" data-start="178.43300000000002" data-duration="3.257" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p103" data-composition-id="p103" data-composition-src="compositions/p103.html" data-start="181.69" data-duration="3.262" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p104" data-composition-id="p104" data-composition-src="compositions/p104.html" data-start="184.952" data-duration="3.063" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p105" data-composition-id="p105" data-composition-src="compositions/p105.html" data-start="188.01500000000001" data-duration="2.844" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p106" data-composition-id="p106" data-composition-src="compositions/p106.html" data-start="190.859" data-duration="0.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p107" data-composition-id="p107" data-composition-src="compositions/p107.html" data-start="191.459" data-duration="0.74" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p108" data-composition-id="p108" data-composition-src="compositions/p108.html" data-start="192.199" data-duration="0.96" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p109" data-composition-id="p109" data-composition-src="compositions/p109.html" data-start="193.15900000000002" data-duration="1.28" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p110" data-composition-id="p110" data-composition-src="compositions/p110.html" data-start="194.43900000000002" data-duration="1.252" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p111" data-composition-id="p111" data-composition-src="compositions/p111.html" data-start="195.691" data-duration="2.582" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p112" data-composition-id="p112" data-composition-src="compositions/p112.html" data-start="198.273" data-duration="1.02" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p113" data-composition-id="p113" data-composition-src="compositions/p113.html" data-start="199.293" data-duration="1.677" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p114" data-composition-id="p114" data-composition-src="compositions/p114.html" data-start="200.97" data-duration="2.121" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p115" data-composition-id="p115" data-composition-src="compositions/p115.html" data-start="203.091" data-duration="0.723" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p116" data-composition-id="p116" data-composition-src="compositions/p116.html" data-start="203.81400000000002" data-duration="1.434" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p117" data-composition-id="p117" data-composition-src="compositions/p117.html" data-start="205.24800000000002" data-duration="3.833" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p118" data-composition-id="p118" data-composition-src="compositions/p118.html" data-start="209.08100000000002" data-duration="0.58" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p119" data-composition-id="p119" data-composition-src="compositions/p119.html" data-start="209.661" data-duration="1.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p120" data-composition-id="p120" data-composition-src="compositions/p120.html" data-start="210.661" data-duration="0.511" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p121" data-composition-id="p121" data-composition-src="compositions/p121.html" data-start="211.172" data-duration="3.225" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p122" data-composition-id="p122" data-composition-src="compositions/p122.html" data-start="214.39700000000002" data-duration="2.058" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p123" data-composition-id="p123" data-composition-src="compositions/p123.html" data-start="216.455" data-duration="2.751" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p124" data-composition-id="p124" data-composition-src="compositions/p124.html" data-start="219.20600000000002" data-duration="1.927" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p125" data-composition-id="p125" data-composition-src="compositions/p125.html" data-start="221.133" data-duration="1.556" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p126" data-composition-id="p126" data-composition-src="compositions/p126.html" data-start="222.68900000000002" data-duration="2.545" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p127" data-composition-id="p127" data-composition-src="compositions/p127.html" data-start="225.234" data-duration="0.555" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p128" data-composition-id="p128" data-composition-src="compositions/p128.html" data-start="225.78900000000002" data-duration="2.815" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p129" data-composition-id="p129" data-composition-src="compositions/p129.html" data-start="228.604" data-duration="0.751" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p130" data-composition-id="p130" data-composition-src="compositions/p130.html" data-start="229.35500000000002" data-duration="1.984" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p131" data-composition-id="p131" data-composition-src="compositions/p131.html" data-start="231.339" data-duration="1.428" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p132" data-composition-id="p132" data-composition-src="compositions/p132.html" data-start="232.767" data-duration="0.56" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p133" data-composition-id="p133" data-composition-src="compositions/p133.html" data-start="233.327" data-duration="3.457" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p134" data-composition-id="p134" data-composition-src="compositions/p134.html" data-start="236.78400000000002" data-duration="0.92" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p135" data-composition-id="p135" data-composition-src="compositions/p135.html" data-start="237.704" data-duration="0.94" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p136" data-composition-id="p136" data-composition-src="compositions/p136.html" data-start="238.644" data-duration="2.187" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p137" data-composition-id="p137" data-composition-src="compositions/p137.html" data-start="240.83100000000002" data-duration="2.317" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p138" data-composition-id="p138" data-composition-src="compositions/p138.html" data-start="243.148" data-duration="1.876" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p139" data-composition-id="p139" data-composition-src="compositions/p139.html" data-start="245.024" data-duration="1.376" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p140" data-composition-id="p140" data-composition-src="compositions/p140.html" data-start="246.4" data-duration="3.296" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p141" data-composition-id="p141" data-composition-src="compositions/p141.html" data-start="249.696" data-duration="2.347" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p142" data-composition-id="p142" data-composition-src="compositions/p142.html" data-start="252.043" data-duration="1.698" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p143" data-composition-id="p143" data-composition-src="compositions/p143.html" data-start="253.741" data-duration="3.721" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p144" data-composition-id="p144" data-composition-src="compositions/p144.html" data-start="257.462" data-duration="3.099" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p145" data-composition-id="p145" data-composition-src="compositions/p145.html" data-start="260.561" data-duration="2.406" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p146" data-composition-id="p146" data-composition-src="compositions/p146.html" data-start="262.967" data-duration="1.822" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p147" data-composition-id="p147" data-composition-src="compositions/p147.html" data-start="264.789" data-duration="2.841" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p148" data-composition-id="p148" data-composition-src="compositions/p148.html" data-start="267.63" data-duration="2.951" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p149" data-composition-id="p149" data-composition-src="compositions/p149.html" data-start="270.58099999999996" data-duration="3.058" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p150" data-composition-id="p150" data-composition-src="compositions/p150.html" data-start="273.63899999999995" data-duration="3.946" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p151" data-composition-id="p151" data-composition-src="compositions/p151.html" data-start="277.585" data-duration="1.194" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p152" data-composition-id="p152" data-composition-src="compositions/p152.html" data-start="278.779" data-duration="2.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p153" data-composition-id="p153" data-composition-src="compositions/p153.html" data-start="280.779" data-duration="1.778" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p154" data-composition-id="p154" data-composition-src="compositions/p154.html" data-start="282.55699999999996" data-duration="0.682" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p155" data-composition-id="p155" data-composition-src="compositions/p155.html" data-start="283.239" data-duration="1.76" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p156" data-composition-id="p156" data-composition-src="compositions/p156.html" data-start="284.99899999999997" data-duration="2.855" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p157" data-composition-id="p157" data-composition-src="compositions/p157.html" data-start="287.854" data-duration="0.539" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p158" data-composition-id="p158" data-composition-src="compositions/p158.html" data-start="288.393" data-duration="2.571" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p159" data-composition-id="p159" data-composition-src="compositions/p159.html" data-start="290.964" data-duration="2.066" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p160" data-composition-id="p160" data-composition-src="compositions/p160.html" data-start="293.03" data-duration="1.493" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p161" data-composition-id="p161" data-composition-src="compositions/p161.html" data-start="294.52299999999997" data-duration="0.825" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p162" data-composition-id="p162" data-composition-src="compositions/p162.html" data-start="295.34799999999996" data-duration="1.944" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p163" data-composition-id="p163" data-composition-src="compositions/p163.html" data-start="297.292" data-duration="0.663" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p164" data-composition-id="p164" data-composition-src="compositions/p164.html" data-start="297.955" data-duration="3.562" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p165" data-composition-id="p165" data-composition-src="compositions/p165.html" data-start="301.517" data-duration="1.348" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p166" data-composition-id="p166" data-composition-src="compositions/p166.html" data-start="302.86499999999995" data-duration="3.252" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p167" data-composition-id="p167" data-composition-src="compositions/p167.html" data-start="306.11699999999996" data-duration="1.89" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p168" data-composition-id="p168" data-composition-src="compositions/p168.html" data-start="308.007" data-duration="1.982" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p169" data-composition-id="p169" data-composition-src="compositions/p169.html" data-start="309.989" data-duration="1.173" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p170" data-composition-id="p170" data-composition-src="compositions/p170.html" data-start="311.162" data-duration="2.383" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p171" data-composition-id="p171" data-composition-src="compositions/p171.html" data-start="313.54499999999996" data-duration="2.246" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p172" data-composition-id="p172" data-composition-src="compositions/p172.html" data-start="315.791" data-duration="2.849" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p173" data-composition-id="p173" data-composition-src="compositions/p173.html" data-start="318.64" data-duration="2.32" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p174" data-composition-id="p174" data-composition-src="compositions/p174.html" data-start="320.96" data-duration="1.67" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p175" data-composition-id="p175" data-composition-src="compositions/p175.html" data-start="322.63" data-duration="4.829" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p176" data-composition-id="p176" data-composition-src="compositions/p176.html" data-start="327.459" data-duration="0.56" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p177" data-composition-id="p177" data-composition-src="compositions/p177.html" data-start="328.019" data-duration="0.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p178" data-composition-id="p178" data-composition-src="compositions/p178.html" data-start="328.63899999999995" data-duration="0.642" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p179" data-composition-id="p179" data-composition-src="compositions/p179.html" data-start="329.281" data-duration="1.332" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p180" data-composition-id="p180" data-composition-src="compositions/p180.html" data-start="330.613" data-duration="1.814" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p181" data-composition-id="p181" data-composition-src="compositions/p181.html" data-start="332.42699999999996" data-duration="0.586" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p182" data-composition-id="p182" data-composition-src="compositions/p182.html" data-start="333.013" data-duration="2.237" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p183" data-composition-id="p183" data-composition-src="compositions/p183.html" data-start="335.25" data-duration="0.556" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p184" data-composition-id="p184" data-composition-src="compositions/p184.html" data-start="335.806" data-duration="2.181" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p185" data-composition-id="p185" data-composition-src="compositions/p185.html" data-start="337.98699999999997" data-duration="2.037" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p186" data-composition-id="p186" data-composition-src="compositions/p186.html" data-start="340.024" data-duration="2.742" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p187" data-composition-id="p187" data-composition-src="compositions/p187.html" data-start="342.76599999999996" data-duration="2.731" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p188" data-composition-id="p188" data-composition-src="compositions/p188.html" data-start="345.49699999999996" data-duration="1.292" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p189" data-composition-id="p189" data-composition-src="compositions/p189.html" data-start="346.789" data-duration="1.403" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p190" data-composition-id="p190" data-composition-src="compositions/p190.html" data-start="348.192" data-duration="0.52" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p191" data-composition-id="p191" data-composition-src="compositions/p191.html" data-start="348.712" data-duration="2.335" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p192" data-composition-id="p192" data-composition-src="compositions/p192.html" data-start="351.04699999999997" data-duration="3.185" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p193" data-composition-id="p193" data-composition-src="compositions/p193.html" data-start="354.23199999999997" data-duration="1.963" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p194" data-composition-id="p194" data-composition-src="compositions/p194.html" data-start="356.195" data-duration="1.795" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p195" data-composition-id="p195" data-composition-src="compositions/p195.html" data-start="357.98999999999995" data-duration="1.707" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p196" data-composition-id="p196" data-composition-src="compositions/p196.html" data-start="359.697" data-duration="2.232" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p197" data-composition-id="p197" data-composition-src="compositions/p197.html" data-start="361.929" data-duration="4.004" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p198" data-composition-id="p198" data-composition-src="compositions/p198.html" data-start="365.933" data-duration="2.221" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p199" data-composition-id="p199" data-composition-src="compositions/p199.html" data-start="368.154" data-duration="1.88" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p200" data-composition-id="p200" data-composition-src="compositions/p200.html" data-start="370.034" data-duration="0.75" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p201" data-composition-id="p201" data-composition-src="compositions/p201.html" data-start="370.784" data-duration="2.126" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p202" data-composition-id="p202" data-composition-src="compositions/p202.html" data-start="372.90999999999997" data-duration="1.278" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p203" data-composition-id="p203" data-composition-src="compositions/p203.html" data-start="374.188" data-duration="0.825" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p204" data-composition-id="p204" data-composition-src="compositions/p204.html" data-start="375.013" data-duration="0.739" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p205" data-composition-id="p205" data-composition-src="compositions/p205.html" data-start="375.75199999999995" data-duration="2.109" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p206" data-composition-id="p206" data-composition-src="compositions/p206.html" data-start="377.861" data-duration="2.719" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p207" data-composition-id="p207" data-composition-src="compositions/p207.html" data-start="380.58" data-duration="5.068" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p208" data-composition-id="p208" data-composition-src="compositions/p208.html" data-start="385.64799999999997" data-duration="1.043" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p209" data-composition-id="p209" data-composition-src="compositions/p209.html" data-start="386.691" data-duration="5.119" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p210" data-composition-id="p210" data-composition-src="compositions/p210.html" data-start="391.81" data-duration="2.294" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p211" data-composition-id="p211" data-composition-src="compositions/p211.html" data-start="394.104" data-duration="2.44" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p212" data-composition-id="p212" data-composition-src="compositions/p212.html" data-start="396.544" data-duration="2.919" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p213" data-composition-id="p213" data-composition-src="compositions/p213.html" data-start="399.46299999999997" data-duration="0.688" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p214" data-composition-id="p214" data-composition-src="compositions/p214.html" data-start="400.15099999999995" data-duration="2.039" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p215" data-composition-id="p215" data-composition-src="compositions/p215.html" data-start="402.19" data-duration="2.273" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p216" data-composition-id="p216" data-composition-src="compositions/p216.html" data-start="404.46299999999997" data-duration="0.684" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p217" data-composition-id="p217" data-composition-src="compositions/p217.html" data-start="405.147" data-duration="0.726" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p218" data-composition-id="p218" data-composition-src="compositions/p218.html" data-start="405.873" data-duration="0.567" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p219" data-composition-id="p219" data-composition-src="compositions/p219.html" data-start="406.44" data-duration="2.753" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p220" data-composition-id="p220" data-composition-src="compositions/p220.html" data-start="409.193" data-duration="1.062" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p221" data-composition-id="p221" data-composition-src="compositions/p221.html" data-start="410.255" data-duration="0.587" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p222" data-composition-id="p222" data-composition-src="compositions/p222.html" data-start="410.842" data-duration="2.214" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p223" data-composition-id="p223" data-composition-src="compositions/p223.html" data-start="413.056" data-duration="1.625" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p224" data-composition-id="p224" data-composition-src="compositions/p224.html" data-start="414.681" data-duration="1.146" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p225" data-composition-id="p225" data-composition-src="compositions/p225.html" data-start="415.827" data-duration="3.07" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p226" data-composition-id="p226" data-composition-src="compositions/p226.html" data-start="418.897" data-duration="2.262" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p227" data-composition-id="p227" data-composition-src="compositions/p227.html" data-start="421.159" data-duration="2.279" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p228" data-composition-id="p228" data-composition-src="compositions/p228.html" data-start="423.438" data-duration="2.354" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p229" data-composition-id="p229" data-composition-src="compositions/p229.html" data-start="425.792" data-duration="2.515" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p230" data-composition-id="p230" data-composition-src="compositions/p230.html" data-start="428.30699999999996" data-duration="2.555" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p231" data-composition-id="p231" data-composition-src="compositions/p231.html" data-start="430.86199999999997" data-duration="2.973" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p232" data-composition-id="p232" data-composition-src="compositions/p232.html" data-start="433.835" data-duration="1.5" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p233" data-composition-id="p233" data-composition-src="compositions/p233.html" data-start="435.335" data-duration="3.469" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p234" data-composition-id="p234" data-composition-src="compositions/p234.html" data-start="438.804" data-duration="0.68" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p235" data-composition-id="p235" data-composition-src="compositions/p235.html" data-start="439.484" data-duration="0.68" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p236" data-composition-id="p236" data-composition-src="compositions/p236.html" data-start="440.164" data-duration="0.87" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p237" data-composition-id="p237" data-composition-src="compositions/p237.html" data-start="441.034" data-duration="2.739" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p238" data-composition-id="p238" data-composition-src="compositions/p238.html" data-start="443.77299999999997" data-duration="2.207" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p239" data-composition-id="p239" data-composition-src="compositions/p239.html" data-start="445.97999999999996" data-duration="1.186" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p240" data-composition-id="p240" data-composition-src="compositions/p240.html" data-start="447.166" data-duration="0.93" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p241" data-composition-id="p241" data-composition-src="compositions/p241.html" data-start="448.096" data-duration="1.781" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p242" data-composition-id="p242" data-composition-src="compositions/p242.html" data-start="449.87699999999995" data-duration="2.097" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p243" data-composition-id="p243" data-composition-src="compositions/p243.html" data-start="451.974" data-duration="2.085" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p244" data-composition-id="p244" data-composition-src="compositions/p244.html" data-start="454.05899999999997" data-duration="3.565" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p245" data-composition-id="p245" data-composition-src="compositions/p245.html" data-start="457.62399999999997" data-duration="2.526" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p246" data-composition-id="p246" data-composition-src="compositions/p246.html" data-start="460.15" data-duration="1.132" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p247" data-composition-id="p247" data-composition-src="compositions/p247.html" data-start="461.282" data-duration="2.53" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p248" data-composition-id="p248" data-composition-src="compositions/p248.html" data-start="463.81199999999995" data-duration="1.939" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p249" data-composition-id="p249" data-composition-src="compositions/p249.html" data-start="465.751" data-duration="0.65" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p250" data-composition-id="p250" data-composition-src="compositions/p250.html" data-start="466.40099999999995" data-duration="3.058" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p251" data-composition-id="p251" data-composition-src="compositions/p251.html" data-start="469.459" data-duration="2.365" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p252" data-composition-id="p252" data-composition-src="compositions/p252.html" data-start="471.82399999999996" data-duration="1.62" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p253" data-composition-id="p253" data-composition-src="compositions/p253.html" data-start="473.44399999999996" data-duration="0.64" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p254" data-composition-id="p254" data-composition-src="compositions/p254.html" data-start="474.084" data-duration="1.04" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p255" data-composition-id="p255" data-composition-src="compositions/p255.html" data-start="475.12399999999997" data-duration="2.949" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p256" data-composition-id="p256" data-composition-src="compositions/p256.html" data-start="478.073" data-duration="1.789" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p257" data-composition-id="p257" data-composition-src="compositions/p257.html" data-start="479.86199999999997" data-duration="2.618" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p258" data-composition-id="p258" data-composition-src="compositions/p258.html" data-start="482.47999999999996" data-duration="1.346" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p259" data-composition-id="p259" data-composition-src="compositions/p259.html" data-start="483.82599999999996" data-duration="1.829" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p260" data-composition-id="p260" data-composition-src="compositions/p260.html" data-start="485.655" data-duration="2.49" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p261" data-composition-id="p261" data-composition-src="compositions/p261.html" data-start="488.145" data-duration="0.859" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p262" data-composition-id="p262" data-composition-src="compositions/p262.html" data-start="489.00399999999996" data-duration="2.767" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p263" data-composition-id="p263" data-composition-src="compositions/p263.html" data-start="491.77099999999996" data-duration="2.786" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p264" data-composition-id="p264" data-composition-src="compositions/p264.html" data-start="494.55699999999996" data-duration="1.655" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p265" data-composition-id="p265" data-composition-src="compositions/p265.html" data-start="496.212" data-duration="0.663" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p266" data-composition-id="p266" data-composition-src="compositions/p266.html" data-start="496.875" data-duration="1.833" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p267" data-composition-id="p267" data-composition-src="compositions/p267.html" data-start="498.70799999999997" data-duration="3.454" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p268" data-composition-id="p268" data-composition-src="compositions/p268.html" data-start="502.162" data-duration="1.006" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p269" data-composition-id="p269" data-composition-src="compositions/p269.html" data-start="503.168" data-duration="4.954" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p270" data-composition-id="p270" data-composition-src="compositions/p270.html" data-start="508.12199999999996" data-duration="1.04" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p271" data-composition-id="p271" data-composition-src="compositions/p271.html" data-start="509.162" data-duration="0.42" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p272" data-composition-id="p272" data-composition-src="compositions/p272.html" data-start="509.582" data-duration="0.702" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p273" data-composition-id="p273" data-composition-src="compositions/p273.html" data-start="510.284" data-duration="3.056" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p274" data-composition-id="p274" data-composition-src="compositions/p274.html" data-start="513.34" data-duration="0.899" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p275" data-composition-id="p275" data-composition-src="compositions/p275.html" data-start="514.239" data-duration="1.93" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p276" data-composition-id="p276" data-composition-src="compositions/p276.html" data-start="516.169" data-duration="3.173" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p277" data-composition-id="p277" data-composition-src="compositions/p277.html" data-start="519.342" data-duration="1.88" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p278" data-composition-id="p278" data-composition-src="compositions/p278.html" data-start="521.222" data-duration="2.833" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p279" data-composition-id="p279" data-composition-src="compositions/p279.html" data-start="524.0550000000001" data-duration="1.084" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p280" data-composition-id="p280" data-composition-src="compositions/p280.html" data-start="525.139" data-duration="1.929" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p281" data-composition-id="p281" data-composition-src="compositions/p281.html" data-start="527.068" data-duration="2.51" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p282" data-composition-id="p282" data-composition-src="compositions/p282.html" data-start="529.5780000000001" data-duration="2.428" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p283" data-composition-id="p283" data-composition-src="compositions/p283.html" data-start="532.0060000000001" data-duration="1.557" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p284" data-composition-id="p284" data-composition-src="compositions/p284.html" data-start="533.563" data-duration="1.502" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p285" data-composition-id="p285" data-composition-src="compositions/p285.html" data-start="535.065" data-duration="1.685" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p286" data-composition-id="p286" data-composition-src="compositions/p286.html" data-start="536.75" data-duration="0.625" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p287" data-composition-id="p287" data-composition-src="compositions/p287.html" data-start="537.375" data-duration="1.167" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p288" data-composition-id="p288" data-composition-src="compositions/p288.html" data-start="538.542" data-duration="2.809" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p289" data-composition-id="p289" data-composition-src="compositions/p289.html" data-start="541.351" data-duration="0.782" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p290" data-composition-id="p290" data-composition-src="compositions/p290.html" data-start="542.133" data-duration="2.51" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p291" data-composition-id="p291" data-composition-src="compositions/p291.html" data-start="544.643" data-duration="0.18" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p292" data-composition-id="p292" data-composition-src="compositions/p292.html" data-start="544.8230000000001" data-duration="0.937" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p293" data-composition-id="p293" data-composition-src="compositions/p293.html" data-start="545.76" data-duration="2.786" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p294" data-composition-id="p294" data-composition-src="compositions/p294.html" data-start="548.546" data-duration="2.681" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p295" data-composition-id="p295" data-composition-src="compositions/p295.html" data-start="551.2270000000001" data-duration="0.576" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p296" data-composition-id="p296" data-composition-src="compositions/p296.html" data-start="551.803" data-duration="1.681" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p297" data-composition-id="p297" data-composition-src="compositions/p297.html" data-start="553.484" data-duration="3.375" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="p298" data-composition-id="p298" data-composition-src="compositions/p298.html" data-start="556.859" data-duration="2.91" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="rw299" data-composition-id="rw299" data-composition-src="compositions/rw299.html" data-start="559.769" data-duration="1.291" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+<div id="hudhost" data-composition-id="hud" data-composition-src="compositions/hud.html" data-start="0" data-duration="561.06" data-track-index="7" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index:35"></div>
+<div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html" data-start="0" data-duration="561.06" data-track-index="2" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index:40"></div>
+
+<audio id="narracao" src="assets/voice/narracao.mp3" data-start="0" data-duration="561.06" data-track-index="4" data-volume="1"></audio>
+<audio id="musica" src="assets/audio/musica.mp3" data-start="0" data-duration="561.06" data-track-index="5" data-timeline-role="music" data-volume="1"></audio>
+<audio id="efeitos" src="assets/audio/efeitos.mp3" data-start="0" data-duration="561.06" data-track-index="6" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = gsap.timeline({ paused: true });
+</script>
+</body>
+</html>

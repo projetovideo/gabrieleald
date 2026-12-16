@@ -1,0 +1,1618 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "This forest has one rule.",
+"pausa": 0.3
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "Never let the fire go out.",
+"pausa": 0.3
+},
+{
+"id": "l003",
+"papel": "oops",
+"texto": "Look! I brought WATER!",
+"pausa": 0.3
+},
+{
+"id": "l004",
+"papel": "rewind",
+"texto": "Oops, NO!",
+"pausa": 0.3
+},
+{
+"id": "l005",
+"papel": "oops",
+"texto": "Oops!",
+"pausa": 0.3
+},
+{
+"id": "l006",
+"papel": "mia",
+"texto": "You threw water on the FIRE?!",
+"pausa": 0.3
+},
+{
+"id": "l007",
+"papel": "oops",
+"texto": "It looked thirsty!",
+"pausa": 0.3
+},
+{
+"id": "l008",
+"papel": "narrador",
+"texto": "Five logs. Now there are four.",
+"pausa": 0.3
+},
+{
+"id": "l009",
+"papel": "narrador",
+"texto": "And in the trees... something opened its eyes.",
+"pausa": 0.3
+},
+{
+"id": "l010",
+"papel": "rewind",
+"texto": "What is THAT?",
+"pausa": 0.3
+},
+{
+"id": "l011",
+"papel": "narrador",
+"texto": "It was five hundred feet away.",
+"pausa": 0.3
+},
+{
+"id": "l012",
+"papel": "narrador",
+"texto": "Now it's four hundred.",
+"pausa": 0.3
+},
+{
+"id": "l013",
+"papel": "narrador",
+"texto": "When the fire gets smaller... it gets closer.",
+"pausa": 0.3
+},
+{
+"id": "l014",
+"papel": "day",
+"texto": "Survive ninety-nine nights!",
+"pausa": 0.3
+},
+{
+"id": "l015",
+"papel": "glitch",
+"texto": "With FOUR logs?!",
+"pausa": 0.6
+},
+{
+"id": "l016",
+"papel": "day",
+"texto": "Night one!",
+"pausa": 0.3
+},
+{
+"id": "l017",
+"papel": "narrador",
+"texto": "Five friends. Five tents. One fire.",
+"pausa": 0.3
+},
+{
+"id": "l018",
+"papel": "narrador",
+"texto": "And one very old sign.",
+"pausa": 0.3
+},
+{
+"id": "l019",
+"papel": "rewind",
+"texto": "Never let the fire go out. Signed... T.",
+"pausa": 0.3
+},
+{
+"id": "l020",
+"papel": "mia",
+"texto": "Who is T?",
+"pausa": 0.3
+},
+{
+"id": "l021",
+"papel": "narrador",
+"texto": "Nobody knew.",
+"pausa": 0.3
+},
+{
+"id": "l022",
+"papel": "glitch",
+"texto": "And what happens if it DOES go out?",
+"pausa": 0.3
+},
+{
+"id": "l023",
+"papel": "narrador",
+"texto": "Nobody knew that either.",
+"pausa": 0.3
+},
+{
+"id": "l024",
+"papel": "granny",
+"texto": "Cookies, anyone?",
+"pausa": 0.3
+},
+{
+"id": "l025",
+"papel": "narrador",
+"texto": "Granny always brings cookies.",
+"pausa": 0.3
+},
+{
+"id": "l026",
+"papel": "narrador",
+"texto": "Mia guarded the fire.",
+"pausa": 0.3
+},
+{
+"id": "l027",
+"papel": "narrador",
+"texto": "Glitch guarded the snacks.",
+"pausa": 0.3
+},
+{
+"id": "l028",
+"papel": "glitch",
+"texto": "The snacks are safe. In my belly.",
+"pausa": 0.3
+},
+{
+"id": "l029",
+"papel": "narrador",
+"texto": "And Oops tripped on a marshmallow.",
+"pausa": 0.3
+},
+{
+"id": "l030",
+"papel": "narrador",
+"texto": "Far away, in the dark... something giggled.",
+"pausa": 0.3
+},
+{
+"id": "l031",
+"papel": "rewind",
+"texto": "Did the forest just LAUGH?",
+"pausa": 0.3
+},
+{
+"id": "l032",
+"papel": "mia",
+"texto": "Go to sleep, Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l033",
+"papel": "narrador",
+"texto": "Four logs went to sleep.",
+"pausa": 0.3
+},
+{
+"id": "l034",
+"papel": "narrador",
+"texto": "Three logs woke up.",
+"pausa": 0.3
+},
+{
+"id": "l035",
+"papel": "rewind",
+"texto": "Somebody TOOK one!",
+"pausa": 0.3
+},
+{
+"id": "l036",
+"papel": "narrador",
+"texto": "And next to the fire... cookie crumbs.",
+"pausa": 0.3
+},
+{
+"id": "l037",
+"papel": "narrador",
+"texto": "Everybody looked at Oops.",
+"pausa": 0.3
+},
+{
+"id": "l038",
+"papel": "oops",
+"texto": "Why is it always me?!",
+"pausa": 0.3
+},
+{
+"id": "l039",
+"papel": "narrador",
+"texto": "Now YOU look. Look at their hands.",
+"pausa": 0.3
+},
+{
+"id": "l040",
+"papel": "narrador",
+"texto": "One of these five has ash on their fingers.",
+"pausa": 0.3
+},
+{
+"id": "l041",
+"papel": "narrador",
+"texto": "Did you see it? Shhh. Don't tell them.",
+"pausa": 0.3
+},
+{
+"id": "l042",
+"papel": "narrador",
+"texto": "Three hundred feet.",
+"pausa": 0.6
+},
+{
+"id": "l043",
+"papel": "day",
+"texto": "Night seven!",
+"pausa": 0.3
+},
+{
+"id": "l044",
+"papel": "narrador",
+"texto": "They needed more wood.",
+"pausa": 0.3
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "And the only wood was across the lake.",
+"pausa": 0.3
+},
+{
+"id": "l046",
+"papel": "narrador",
+"texto": "Granny stayed to guard the fire. With her eyes closed.",
+"pausa": 0.3
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "They had one boat. Glitch built it.",
+"pausa": 0.3
+},
+{
+"id": "l048",
+"papel": "rewind",
+"texto": "Is this boat made of PIZZA BOXES?",
+"pausa": 0.3
+},
+{
+"id": "l049",
+"papel": "glitch",
+"texto": "EXTRA LARGE pizza boxes!",
+"pausa": 0.3
+},
+{
+"id": "l050",
+"papel": "narrador",
+"texto": "Halfway across, the water got dark.",
+"pausa": 0.3
+},
+{
+"id": "l051",
+"papel": "narrador",
+"texto": "Something was swimming under them.",
+"pausa": 0.3
+},
+{
+"id": "l052",
+"papel": "oops",
+"texto": "Aww! What a big doggy!",
+"pausa": 0.3
+},
+{
+"id": "l053",
+"papel": "mia",
+"texto": "Oops, that's a SHARK!",
+"pausa": 0.3
+},
+{
+"id": "l054",
+"papel": "narrador",
+"texto": "This is Kevin. The lake shark.",
+"pausa": 0.3
+},
+{
+"id": "l055",
+"papel": "narrador",
+"texto": "Forty feet long. Favorite food... pizza.",
+"pausa": 0.3
+},
+{
+"id": "l056",
+"papel": "narrador",
+"texto": "Everybody looked at the boat.",
+"pausa": 0.3
+},
+{
+"id": "l057",
+"papel": "glitch",
+"texto": "Uh oh.",
+"pausa": 0.3
+},
+{
+"id": "l058",
+"papel": "narrador",
+"texto": "Chomp! There goes the front.",
+"pausa": 0.3
+},
+{
+"id": "l059",
+"papel": "narrador",
+"texto": "Chomp! There goes the back.",
+"pausa": 0.3
+},
+{
+"id": "l060",
+"papel": "narrador",
+"texto": "Four friends. One slice of boat.",
+"pausa": 0.3
+},
+{
+"id": "l061",
+"papel": "narrador",
+"texto": "Then Oops stood up.",
+"pausa": 0.3
+},
+{
+"id": "l062",
+"papel": "rewind",
+"texto": "Oops, SIT DOWN!",
+"pausa": 0.3
+},
+{
+"id": "l063",
+"papel": "oops",
+"texto": "Relax! I have a plan!",
+"pausa": 0.3
+},
+{
+"id": "l064",
+"papel": "narrador",
+"texto": "He did not have a plan.",
+"pausa": 0.3
+},
+{
+"id": "l065",
+"papel": "narrador",
+"texto": "He slipped. He spun. He landed on the shark's nose.",
+"pausa": 0.3
+},
+{
+"id": "l066",
+"papel": "oops",
+"texto": "Um... hi?",
+"pausa": 0.3
+},
+{
+"id": "l067",
+"papel": "narrador",
+"texto": "And in the trees... that giggle. Again.",
+"pausa": 0.3
+},
+{
+"id": "l068",
+"papel": "narrador",
+"texto": "Kevin's nose was very, very itchy.",
+"pausa": 0.3
+},
+{
+"id": "l069",
+"papel": "narrador",
+"texto": "Ah... ah... ACHOO!",
+"pausa": 0.3
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "They flew all the way back to camp.",
+"pausa": 0.3
+},
+{
+"id": "l071",
+"papel": "mia",
+"texto": "Did we get any wood?",
+"pausa": 0.3
+},
+{
+"id": "l072",
+"papel": "narrador",
+"texto": "They got zero wood.",
+"pausa": 0.3
+},
+{
+"id": "l073",
+"papel": "rewind",
+"texto": "At least we still have three logs.",
+"pausa": 0.3
+},
+{
+"id": "l074",
+"papel": "narrador",
+"texto": "They had two.",
+"pausa": 0.3
+},
+{
+"id": "l075",
+"papel": "granny",
+"texto": "I saw nothing, dear. I was asleep.",
+"pausa": 0.3
+},
+{
+"id": "l076",
+"papel": "narrador",
+"texto": "More crumbs. And this time... a footprint.",
+"pausa": 0.3
+},
+{
+"id": "l077",
+"papel": "narrador",
+"texto": "A footprint as big as a car.",
+"pausa": 0.3
+},
+{
+"id": "l078",
+"papel": "glitch",
+"texto": "It was HERE?!",
+"pausa": 0.3
+},
+{
+"id": "l079",
+"papel": "narrador",
+"texto": "Two hundred feet.",
+"pausa": 0.6
+},
+{
+"id": "l080",
+"papel": "day",
+"texto": "Night twenty-three!",
+"pausa": 0.3
+},
+{
+"id": "l081",
+"papel": "narrador",
+"texto": "It was snowing. A lot.",
+"pausa": 0.3
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "Mia wore six blankets.",
+"pausa": 0.3
+},
+{
+"id": "l083",
+"papel": "narrador",
+"texto": "Glitch was an ice cube.",
+"pausa": 0.3
+},
+{
+"id": "l084",
+"papel": "narrador",
+"texto": "And Oops made a new friend.",
+"pausa": 0.3
+},
+{
+"id": "l085",
+"papel": "oops",
+"texto": "His name is Snowy. He's shy.",
+"pausa": 0.3
+},
+{
+"id": "l086",
+"papel": "rewind",
+"texto": "That's it! We hide a log INSIDE the snowman!",
+"pausa": 0.3
+},
+{
+"id": "l087",
+"papel": "mia",
+"texto": "Wow. That's actually smart.",
+"pausa": 0.3
+},
+{
+"id": "l088",
+"papel": "narrador",
+"texto": "It was not smart.",
+"pausa": 0.3
+},
+{
+"id": "l089",
+"papel": "narrador",
+"texto": "Because Oops wanted a hug.",
+"pausa": 0.3
+},
+{
+"id": "l090",
+"papel": "narrador",
+"texto": "The snowman leaned. The snowman rolled.",
+"pausa": 0.3
+},
+{
+"id": "l091",
+"papel": "narrador",
+"texto": "The snowman got BIGGER.",
+"pausa": 0.3
+},
+{
+"id": "l092",
+"papel": "narrador",
+"texto": "It ate Mia. It ate Glitch. It ate a tree.",
+"pausa": 0.3
+},
+{
+"id": "l093",
+"papel": "narrador",
+"texto": "Now it was the size of a house.",
+"pausa": 0.3
+},
+{
+"id": "l094",
+"papel": "narrador",
+"texto": "And it was rolling straight to the fire!",
+"pausa": 0.3
+},
+{
+"id": "l095",
+"papel": "rewind",
+"texto": "No! The fire!",
+"pausa": 0.3
+},
+{
+"id": "l096",
+"papel": "narrador",
+"texto": "Ten feet. Five feet...",
+"pausa": 0.3
+},
+{
+"id": "l097",
+"papel": "narrador",
+"texto": "And then, a giant paw came out of the dark.",
+"pausa": 0.3
+},
+{
+"id": "l098",
+"papel": "narrador",
+"texto": "It stopped the snowball. With one finger.",
+"pausa": 0.5
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "And then it was gone.",
+"pausa": 0.3
+},
+{
+"id": "l100",
+"papel": "mia",
+"texto": "The monster just... SAVED us?",
+"pausa": 0.3
+},
+{
+"id": "l101",
+"papel": "glitch",
+"texto": "Monsters don't SAVE people!",
+"pausa": 0.3
+},
+{
+"id": "l102",
+"papel": "rewind",
+"texto": "Wait. The log! Check the snowman!",
+"pausa": 0.3
+},
+{
+"id": "l103",
+"papel": "narrador",
+"texto": "No log. Just a cookie.",
+"pausa": 0.3
+},
+{
+"id": "l104",
+"papel": "narrador",
+"texto": "One log left. One hundred feet.",
+"pausa": 0.6
+},
+{
+"id": "l105",
+"papel": "day",
+"texto": "Night forty!",
+"pausa": 0.3
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "They found a cave. Warm. Dry. Very dark.",
+"pausa": 0.3
+},
+{
+"id": "l107",
+"papel": "mia",
+"texto": "Hello?",
+"pausa": 0.3
+},
+{
+"id": "l108",
+"papel": "echo",
+"texto": "Hello?",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l109",
+"papel": "narrador",
+"texto": "Just an echo.",
+"pausa": 0.3
+},
+{
+"id": "l110",
+"papel": "glitch",
+"texto": "I'm the best!",
+"pausa": 0.3
+},
+{
+"id": "l111",
+"papel": "echo",
+"texto": "No, you're not.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l112",
+"papel": "narrador",
+"texto": "Not an echo.",
+"pausa": 0.3
+},
+{
+"id": "l113",
+"papel": "narrador",
+"texto": "It was a bat. With a tiny microphone.",
+"pausa": 0.3
+},
+{
+"id": "l114",
+"papel": "echo",
+"texto": "I'm Gary. I do all the echoes.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l115",
+"papel": "echo",
+"texto": "Three hundred years. Nobody ever says thank you.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l116",
+"papel": "granny",
+"texto": "Thank you, dear!",
+"pausa": 0.3
+},
+{
+"id": "l117",
+"papel": "echo",
+"texto": "I'm not crying. YOU'RE crying.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l118",
+"papel": "rewind",
+"texto": "Gary! Did you see the monster?",
+"pausa": 0.3
+},
+{
+"id": "l119",
+"papel": "echo",
+"texto": "The big guy? Sure. He comes every night.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l120",
+"papel": "echo",
+"texto": "He always asks the same question.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l121",
+"papel": "rewind",
+"texto": "What question?",
+"pausa": 0.3
+},
+{
+"id": "l122",
+"papel": "echo",
+"texto": "Is anybody... awake?",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l123",
+"papel": "narrador",
+"texto": "Nobody slept that night.",
+"pausa": 0.6
+},
+{
+"id": "l124",
+"papel": "day",
+"texto": "Night fifty!",
+"pausa": 0.3
+},
+{
+"id": "l125",
+"papel": "rewind",
+"texto": "Everybody watches the last log. ALL night.",
+"pausa": 0.3
+},
+{
+"id": "l126",
+"papel": "narrador",
+"texto": "But the forest looked... different.",
+"pausa": 0.3
+},
+{
+"id": "l127",
+"papel": "mia",
+"texto": "Was that tree always there?",
+"pausa": 0.3
+},
+{
+"id": "l128",
+"papel": "narrador",
+"texto": "Rewind blinked.",
+"pausa": 0.3
+},
+{
+"id": "l129",
+"papel": "narrador",
+"texto": "The tree was closer.",
+"pausa": 0.3
+},
+{
+"id": "l130",
+"papel": "rewind",
+"texto": "NOBODY BLINK!",
+"pausa": 0.3
+},
+{
+"id": "l131",
+"papel": "narrador",
+"texto": "The trees only move when you don't look.",
+"pausa": 0.3
+},
+{
+"id": "l132",
+"papel": "glitch",
+"texto": "My eyes are CRISPY!",
+"pausa": 0.3
+},
+{
+"id": "l133",
+"papel": "narrador",
+"texto": "You try it. Don't blink. Three... two... one...",
+"pausa": 0.3
+},
+{
+"id": "l134",
+"papel": "narrador",
+"texto": "You blinked.",
+"pausa": 0.3
+},
+{
+"id": "l135",
+"papel": "narrador",
+"texto": "So did Oops.",
+"pausa": 0.3
+},
+{
+"id": "l136",
+"papel": "narrador",
+"texto": "Now the trees were inside the camp.",
+"pausa": 0.3
+},
+{
+"id": "l137",
+"papel": "narrador",
+"texto": "And one of them sat in Granny's chair.",
+"pausa": 0.3
+},
+{
+"id": "l138",
+"papel": "granny",
+"texto": "Excuse me. That's MY chair.",
+"pausa": 0.3
+},
+{
+"id": "l139",
+"papel": "narrador",
+"texto": "Granny did something terrible.",
+"pausa": 0.3
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "She showed them her vacation photos.",
+"pausa": 0.3
+},
+{
+"id": "l141",
+"papel": "granny",
+"texto": "This is me at the beach. This is the beach without me.",
+"pausa": 0.3
+},
+{
+"id": "l142",
+"papel": "narrador",
+"texto": "Nine hundred photos.",
+"pausa": 0.3
+},
+{
+"id": "l143",
+"papel": "narrador",
+"texto": "The trees begged for mercy.",
+"pausa": 0.3
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "Then they ran home.",
+"pausa": 0.3
+},
+{
+"id": "l145",
+"papel": "rewind",
+"texto": "Granny, you're a LEGEND! Granny?",
+"pausa": 0.3
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "Her chair was empty.",
+"pausa": 0.3
+},
+{
+"id": "l147",
+"papel": "narrador",
+"texto": "And deep in the forest... a little orange light was walking.",
+"pausa": 0.6
+},
+{
+"id": "l148",
+"papel": "narrador",
+"texto": "Emergency meeting!",
+"pausa": 0.3
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "Clue one. Cookie crumbs.",
+"pausa": 0.3
+},
+{
+"id": "l150",
+"papel": "narrador",
+"texto": "Clue two. A giant footprint.",
+"pausa": 0.3
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "Clue three. When Oops falls, the forest laughs.",
+"pausa": 0.3
+},
+{
+"id": "l152",
+"papel": "glitch",
+"texto": "It's Oops!",
+"pausa": 0.3
+},
+{
+"id": "l153",
+"papel": "oops",
+"texto": "I can't steal! I drop EVERYTHING!",
+"pausa": 0.3
+},
+{
+"id": "l154",
+"papel": "mia",
+"texto": "It's Glitch! He ate the snacks!",
+"pausa": 0.3
+},
+{
+"id": "l155",
+"papel": "glitch",
+"texto": "Snacks are not LOGS!",
+"pausa": 0.3
+},
+{
+"id": "l156",
+"papel": "narrador",
+"texto": "So Rewind used his power.",
+"pausa": 0.3
+},
+{
+"id": "l157",
+"papel": "narrador",
+"texto": "Once a day, he can turn back time.",
+"pausa": 0.3
+},
+{
+"id": "l158",
+"papel": "rewind",
+"texto": "Let me run that back.",
+"pausa": 2.2
+},
+{
+"id": "l159",
+"papel": "narrador",
+"texto": "Night one. Again.",
+"pausa": 0.3
+},
+{
+"id": "l160",
+"papel": "narrador",
+"texto": "But this time, Rewind did not sleep.",
+"pausa": 0.3
+},
+{
+"id": "l161",
+"papel": "narrador",
+"texto": "He was inside a bush.",
+"pausa": 0.3
+},
+{
+"id": "l162",
+"papel": "narrador",
+"texto": "Mia. Sleeping. Glitch. Sleeping.",
+"pausa": 0.3
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "Oops. Sleeping... upside down.",
+"pausa": 0.3
+},
+{
+"id": "l164",
+"papel": "narrador",
+"texto": "And then... a tent opened.",
+"pausa": 0.3
+},
+{
+"id": "l165",
+"papel": "narrador",
+"texto": "Fluffy slippers.",
+"pausa": 0.3
+},
+{
+"id": "l166",
+"papel": "narrador",
+"texto": "Purple glasses.",
+"pausa": 0.3
+},
+{
+"id": "l167",
+"papel": "narrador",
+"texto": "A bag of cookies.",
+"pausa": 0.3
+},
+{
+"id": "l168",
+"papel": "rewind",
+"texto": "GRANNY?!",
+"pausa": 0.3
+},
+{
+"id": "l169",
+"papel": "narrador",
+"texto": "The ash was on her fingers. The whole time.",
+"pausa": 0.3
+},
+{
+"id": "l170",
+"papel": "narrador",
+"texto": "Granny picked up a burning log.",
+"pausa": 0.3
+},
+{
+"id": "l171",
+"papel": "narrador",
+"texto": "And she walked into the dark.",
+"pausa": 0.3
+},
+{
+"id": "l172",
+"papel": "narrador",
+"texto": "Rewind followed the little light.",
+"pausa": 0.3
+},
+{
+"id": "l173",
+"papel": "narrador",
+"texto": "Four hundred feet. Three hundred. Two hundred.",
+"pausa": 0.3
+},
+{
+"id": "l174",
+"papel": "narrador",
+"texto": "And then, he saw it.",
+"pausa": 0.3
+},
+{
+"id": "l175",
+"papel": "narrador",
+"texto": "Giant horns. Giant claws. Giant teeth.",
+"pausa": 0.3
+},
+{
+"id": "l176",
+"papel": "narrador",
+"texto": "And a giant... teddy bear.",
+"pausa": 0.3
+},
+{
+"id": "l177",
+"papel": "granny",
+"texto": "Here you go, Tiny. Your night-light.",
+"pausa": 0.3
+},
+{
+"id": "l178",
+"papel": "tiny",
+"texto": "Thank you, Granny.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l179",
+"papel": "rewind",
+"texto": "TINY?!",
+"pausa": 0.3
+},
+{
+"id": "l180",
+"papel": "narrador",
+"texto": "Tiny. Thirty feet tall. Six years old.",
+"pausa": 0.3
+},
+{
+"id": "l181",
+"papel": "narrador",
+"texto": "Afraid of... the dark.",
+"pausa": 0.3
+},
+{
+"id": "l182",
+"papel": "rewind",
+"texto": "The MONSTER is afraid of the DARK?!",
+"pausa": 0.3
+},
+{
+"id": "l183",
+"papel": "tiny",
+"texto": "It's VERY dark.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l184",
+"papel": "narrador",
+"texto": "So that's why he came closer.",
+"pausa": 0.3
+},
+{
+"id": "l185",
+"papel": "narrador",
+"texto": "Small fire, more dark. More dark, scared Tiny.",
+"pausa": 0.3
+},
+{
+"id": "l186",
+"papel": "narrador",
+"texto": "He wasn't hunting them. He wanted the light.",
+"pausa": 0.3
+},
+{
+"id": "l187",
+"papel": "rewind",
+"texto": "Wait. So who wrote the sign?",
+"pausa": 0.3
+},
+{
+"id": "l188",
+"papel": "tiny",
+"texto": "Me. T. For Tiny.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l189",
+"papel": "narrador",
+"texto": "It was never a warning.",
+"pausa": 0.3
+},
+{
+"id": "l190",
+"papel": "narrador",
+"texto": "It was a bedtime rule.",
+"pausa": 0.3
+},
+{
+"id": "l191",
+"papel": "rewind",
+"texto": "And what happens if the fire goes out?",
+"pausa": 0.3
+},
+{
+"id": "l192",
+"papel": "tiny",
+"texto": "I cry.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l193",
+"papel": "rewind",
+"texto": "That's it? You CRY?",
+"pausa": 0.3
+},
+{
+"id": "l194",
+"papel": "granny",
+"texto": "Oh, dear. You don't want that.",
+"pausa": 0.6
+},
+{
+"id": "l195",
+"papel": "day",
+"texto": "Finally, night ninety-nine!",
+"pausa": 0.3
+},
+{
+"id": "l196",
+"papel": "narrador",
+"texto": "One more night. One last log.",
+"pausa": 0.3
+},
+{
+"id": "l197",
+"papel": "narrador",
+"texto": "Rewind told everybody about Tiny.",
+"pausa": 0.3
+},
+{
+"id": "l198",
+"papel": "glitch",
+"texto": "A monster with a TEDDY BEAR? Suuure.",
+"pausa": 0.3
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "And then... one drop.",
+"pausa": 0.3
+},
+{
+"id": "l200",
+"papel": "narrador",
+"texto": "Two drops.",
+"pausa": 0.3
+},
+{
+"id": "l201",
+"papel": "narrador",
+"texto": "ALL the drops!",
+"pausa": 0.3
+},
+{
+"id": "l202",
+"papel": "mia",
+"texto": "Cover the fire!",
+"pausa": 0.3
+},
+{
+"id": "l203",
+"papel": "narrador",
+"texto": "Umbrella! Gone.",
+"pausa": 0.3
+},
+{
+"id": "l204",
+"papel": "narrador",
+"texto": "Tent! Gone.",
+"pausa": 0.3
+},
+{
+"id": "l205",
+"papel": "narrador",
+"texto": "Oops! Also gone.",
+"pausa": 0.3
+},
+{
+"id": "l206",
+"papel": "narrador",
+"texto": "The flame got smaller. And smaller.",
+"pausa": 0.3
+},
+{
+"id": "l207",
+"papel": "narrador",
+"texto": "Psssh.",
+"pausa": 0.6
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "The fire went out.",
+"pausa": 0.8
+},
+{
+"id": "l209",
+"papel": "narrador",
+"texto": "Zero feet.",
+"pausa": 0.5
+},
+{
+"id": "l210",
+"papel": "mia",
+"texto": "It's right behind me... isn't it?",
+"pausa": 0.3
+},
+{
+"id": "l211",
+"papel": "narrador",
+"texto": "Thirty feet of monster. One very small voice.",
+"pausa": 0.3
+},
+{
+"id": "l212",
+"papel": "tiny",
+"texto": "It's... dark.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l213",
+"papel": "glitch",
+"texto": "He DOES have a teddy bear!",
+"pausa": 0.3
+},
+{
+"id": "l214",
+"papel": "narrador",
+"texto": "His lip started shaking.",
+"pausa": 0.3
+},
+{
+"id": "l215",
+"papel": "granny",
+"texto": "Don't cry, sweetie. Don't cry...",
+"pausa": 0.3
+},
+{
+"id": "l216",
+"papel": "narrador",
+"texto": "One tear.",
+"pausa": 0.3
+},
+{
+"id": "l217",
+"papel": "narrador",
+"texto": "One tear was as big as a swimming pool!",
+"pausa": 0.3
+},
+{
+"id": "l218",
+"papel": "narrador",
+"texto": "There goes the tent. There goes the other tent.",
+"pausa": 0.3
+},
+{
+"id": "l219",
+"papel": "narrador",
+"texto": "If Tiny REALLY cries... the whole forest goes under water!",
+"pausa": 0.3
+},
+{
+"id": "l220",
+"papel": "narrador",
+"texto": "So Rewind turned back ten seconds.",
+"pausa": 0.3
+},
+{
+"id": "l221",
+"papel": "narrador",
+"texto": "It was still raining. Psssh. Again.",
+"pausa": 0.3
+},
+{
+"id": "l222",
+"papel": "rewind",
+"texto": "That did NOT help!",
+"pausa": 0.3
+},
+{
+"id": "l223",
+"papel": "day",
+"texto": "Big cry in ten seconds!",
+"pausa": 0.3
+},
+{
+"id": "l224",
+"papel": "rewind",
+"texto": "Think! Wet logs. No matches. No sun...",
+"pausa": 0.3
+},
+{
+"id": "l225",
+"papel": "narrador",
+"texto": "And then, he remembered.",
+"pausa": 0.3
+},
+{
+"id": "l226",
+"papel": "narrador",
+"texto": "When Oops falls, the forest laughs.",
+"pausa": 0.3
+},
+{
+"id": "l227",
+"papel": "narrador",
+"texto": "And when it laughs... there's a FLASH.",
+"pausa": 0.3
+},
+{
+"id": "l228",
+"papel": "rewind",
+"texto": "Tiny! What happens when you laugh?",
+"pausa": 0.3
+},
+{
+"id": "l229",
+"papel": "tiny",
+"texto": "Fire comes out. It's embarrassing.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l230",
+"papel": "rewind",
+"texto": "Oops! I need you to FALL!",
+"pausa": 0.3
+},
+{
+"id": "l231",
+"papel": "oops",
+"texto": "I trained my whole LIFE for this!",
+"pausa": 0.3
+},
+{
+"id": "l232",
+"papel": "narrador",
+"texto": "Five seconds!",
+"pausa": 0.3
+},
+{
+"id": "l233",
+"papel": "narrador",
+"texto": "Oops jumped. And he landed... perfectly.",
+"pausa": 0.3
+},
+{
+"id": "l234",
+"papel": "oops",
+"texto": "I did it! I didn't fall!",
+"pausa": 0.3
+},
+{
+"id": "l235",
+"papel": "glitch",
+"texto": "The ONE time, Oops! The ONE time!",
+"pausa": 0.3
+},
+{
+"id": "l236",
+"papel": "narrador",
+"texto": "Three! Two!",
+"pausa": 0.3
+},
+{
+"id": "l237",
+"papel": "narrador",
+"texto": "And then, one of Granny's cookies rolled by.",
+"pausa": 0.3
+},
+{
+"id": "l238",
+"papel": "narrador",
+"texto": "Oops stepped on it.",
+"pausa": 0.3
+},
+{
+"id": "l239",
+"papel": "narrador",
+"texto": "He slipped. He spun. He bounced off Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l240",
+"papel": "narrador",
+"texto": "He landed in a bucket.",
+"pausa": 0.9
+},
+{
+"id": "l241",
+"papel": "tiny",
+"texto": "Hee.",
+"pausa": 0.4,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l242",
+"papel": "tiny",
+"texto": "Hehehe! Hehe!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l243",
+"papel": "tiny",
+"texto": "Ha ha ha ha ha!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l244",
+"papel": "narrador",
+"texto": "FWOOOSH!",
+"pausa": 0.3
+},
+{
+"id": "l245",
+"papel": "narrador",
+"texto": "The fire came back. As big as a house!",
+"pausa": 0.3
+},
+{
+"id": "l246",
+"papel": "narrador",
+"texto": "Even the rain went home.",
+"pausa": 0.3
+},
+{
+"id": "l247",
+"papel": "narrador",
+"texto": "And then... the sun came up.",
+"pausa": 0.3
+},
+{
+"id": "l248",
+"papel": "day",
+"texto": "You survived! Ninety-nine nights!",
+"pausa": 0.6
+},
+{
+"id": "l249",
+"papel": "narrador",
+"texto": "Tiny never went back to the dark.",
+"pausa": 0.3
+},
+{
+"id": "l250",
+"papel": "narrador",
+"texto": "Now he sleeps right next to the fire.",
+"pausa": 0.3
+},
+{
+"id": "l251",
+"papel": "narrador",
+"texto": "He snores. The tents fly away. Every night.",
+"pausa": 0.3
+},
+{
+"id": "l252",
+"papel": "glitch",
+"texto": "Worth it.",
+"pausa": 0.3
+},
+{
+"id": "l253",
+"papel": "narrador",
+"texto": "Kevin got a pizza.",
+"pausa": 0.3
+},
+{
+"id": "l254",
+"papel": "narrador",
+"texto": "Gary got a bigger microphone.",
+"pausa": 0.3
+},
+{
+"id": "l255",
+"papel": "echo",
+"texto": "THANK YOU! Thank you. Thank you.",
+"pausa": 0.3,
+"filtro": "aecho=0.8:0.6:90|180:0.35|0.18"
+},
+{
+"id": "l256",
+"papel": "narrador",
+"texto": "And they fixed the old sign.",
+"pausa": 0.3
+},
+{
+"id": "l257",
+"papel": "mia",
+"texto": "Rule two. Never let Oops carry water.",
+"pausa": 0.3
+},
+{
+"id": "l258",
+"papel": "oops",
+"texto": "That's fair.",
+"pausa": 0.3
+},
+{
+"id": "l259",
+"papel": "narrador",
+"texto": "Everybody went to sleep. No more eyes in the dark.",
+"pausa": 0.5
+},
+{
+"id": "l260",
+"papel": "narrador",
+"texto": "Except... those.",
+"pausa": 0.5
+},
+{
+"id": "l261",
+"papel": "tiny",
+"texto": "Um... that's not me.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l262",
+"papel": "narrador",
+"texto": "Bigger eyes. MUCH bigger eyes.",
+"pausa": 0.3
+},
+{
+"id": "l263",
+"papel": "tiny",
+"texto": "Mommy?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.22:formant=shifted"
+},
+{
+"id": "l264",
+"papel": "narrador",
+"texto": "Wait. What?!",
+"pausa": 0.3
+},
+{
+"id": "l265",
+"papel": "narrador",
+"texto": "Whatever you do, do not comment the word TINY.",
+"pausa": 0.3
+},
+{
+"id": "l266",
+"papel": "narrador",
+"texto": "His mommy can read.",
+"pausa": 0.3
+}
+]

@@ -1,0 +1,21 @@
+<template>
+<style>
+#p205 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p205" data-composition-id="p205" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p205-palco"><div class="pulo" id="p205-pulo"><div class="mov" id="p205-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p205-obj1" class="clip peca" data-start="0.0" data-duration="1.378" data-track-index="1" style="z-index:8;left:700.0px;top:380px;width:520px;height:312px;"><div id="p205-obj1-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><circle cx="50" cy="60" r="42" fill="#fff"/><circle cx="56" cy="62" r="17" fill="#2B2340"/><circle cx="64" cy="52" r="7" fill="#fff"/><circle cx="150" cy="60" r="42" fill="#fff"/><circle cx="156" cy="62" r="17" fill="#2B2340"/><circle cx="164" cy="52" r="7" fill="#fff"/></svg></div></div>
+<div id="p205-obj2" class="clip peca" data-start="0.0" data-duration="1.378" data-track-index="2" style="z-index:8;left:770.0px;top:850px;width:380px;height:120px;"><div id="p205-obj2-in" class="in"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#7A3CFF;border:8px solid #2B2340;border-radius:22px;box-shadow:0 10px 0 rgba(0,0,0,.35);font:400 70px/1.05 Luckiest Guy;color:#fff;-webkit-text-stroke:9px #2B2340;paint-order:stroke fill;text-align:center;padding:0 20px">GLITCH</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p205-mov",{scale:1,x:0},{scale:1.04,x:0,duration:1.378,ease:"none"},0);
+tl.fromTo("#p205-obj2-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+window.__timelines = window.__timelines || {};
+window.__timelines["p205"] = tl;
+})();
+</script>
+</template>

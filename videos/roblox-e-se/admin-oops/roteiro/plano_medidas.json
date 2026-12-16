@@ -1,0 +1,15 @@
+{
+ "close_pct": 61,
+ "cabeca_1o_quadro_pct": 42,
+ "batidas_10s": 21.5,
+ "batidas_por_janela": [
+  23,
+  20,
+  20,
+  20,
+  24,
+  21,
+  3
+ ],
+ "avisos": []
+}

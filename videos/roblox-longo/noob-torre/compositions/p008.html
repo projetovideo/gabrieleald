@@ -1,0 +1,20 @@
+<template>
+<style>
+#p008 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p008" data-composition-id="p008" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p008-palco"><div class="pulo" id="p008-pulo"><div class="mov" id="p008-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#000"/></svg></div>
+<video id="p008-v3" class="clip" src="assets/3d/torre.mp4" muted playsinline data-start="0" data-duration="3.106" data-track-index="9" data-media-start="0.0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2"></video>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p008-mov",{scale:1,x:0},{scale:1.0,x:0,duration:3.106,ease:"none"},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["p008"] = tl;
+})();
+</script>
+</template>

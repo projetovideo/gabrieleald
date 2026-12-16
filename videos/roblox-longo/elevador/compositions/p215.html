@@ -1,0 +1,20 @@
+<template>
+<style>
+#p215 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p215" data-composition-id="p215" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p215-palco"><div class="pulo" id="p215-pulo"><div class="mov" id="p215-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p215-obj1" class="clip peca" data-start="0.0" data-duration="1.087" data-track-index="1" style="z-index:8;left:680.0px;top:240px;width:560px;"><div id="p215-obj1-in" class="in"><svg viewBox="0 0 200 200" style="width:100%;height:100%;overflow:visible"><circle cx="100" cy="100" r="86" fill="#19C2C2" stroke="#2B2340" stroke-width="10"/><circle cx="100" cy="100" r="64" fill="#7FF3FF" stroke="#2B2340" stroke-width="6"/><path d="M98 70 V 130 L 54 100 Z M146 70 V 130 L 102 100 Z" fill="#2B2340" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p215-mov",{scale:1,x:0},{scale:1.08,x:0,duration:1.087,ease:"none"},0);
+tl.fromTo("#p215-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+window.__timelines = window.__timelines || {};
+window.__timelines["p215"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,24 @@
+<template>
+<style>
+#p203 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p203" data-composition-id="p203" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p203-palco"><div class="pulo" id="p203-pulo"><div class="mov" id="p203-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#0B0820"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#1C1546" opacity=".8"/></svg></div>
+<div id="p203-obj1" class="clip peca" data-start="0.0" data-duration="1.244" data-track-index="1" style="z-index:8;left:250.0px;top:360px;width:260px;height:156px;"><div id="p203-obj1-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><circle cx="50" cy="60" r="42" fill="#fff"/><circle cx="56" cy="62" r="17" fill="#2B2340"/><circle cx="64" cy="52" r="7" fill="#fff"/><circle cx="150" cy="60" r="42" fill="#fff"/><circle cx="156" cy="62" r="17" fill="#2B2340"/><circle cx="164" cy="52" r="7" fill="#fff"/></svg></div></div>
+<div id="p203-obj2" class="clip peca" data-start="0.1" data-duration="1.144" data-track-index="2" style="z-index:8;left:850.0px;top:560px;width:260px;height:156px;"><div id="p203-obj2-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><circle cx="50" cy="60" r="42" fill="#fff"/><circle cx="56" cy="62" r="17" fill="#2B2340"/><circle cx="64" cy="52" r="7" fill="#fff"/><circle cx="150" cy="60" r="42" fill="#fff"/><circle cx="156" cy="62" r="17" fill="#2B2340"/><circle cx="164" cy="52" r="7" fill="#fff"/></svg></div></div>
+<div id="p203-obj3" class="clip peca" data-start="0.2" data-duration="1.044" data-track-index="3" style="z-index:8;left:1410.0px;top:330px;width:260px;height:156px;"><div id="p203-obj3-in" class="in"><svg viewBox="0 0 200 120" style="width:100%;height:100%;overflow:visible"><circle cx="50" cy="60" r="42" fill="#fff"/><circle cx="56" cy="62" r="17" fill="#2B2340"/><circle cx="64" cy="52" r="7" fill="#fff"/><circle cx="150" cy="60" r="42" fill="#fff"/><circle cx="156" cy="62" r="17" fill="#2B2340"/><circle cx="164" cy="52" r="7" fill="#fff"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p203-mov",{scale:1,x:0},{scale:1.05,x:0,duration:1.244,ease:"none"},0);
+tl.fromTo("#p203-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#p203-obj2-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.1);
+tl.fromTo("#p203-obj3-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.2);
+window.__timelines = window.__timelines || {};
+window.__timelines["p203"] = tl;
+})();
+</script>
+</template>

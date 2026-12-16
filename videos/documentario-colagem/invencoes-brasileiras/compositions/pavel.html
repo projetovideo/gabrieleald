@@ -1,0 +1,91 @@
+<template>
+<style>
+#pavel { position:absolute; inset:0; overflow:hidden; }
+#pavel .palco { position:absolute; inset:0; }
+#pavel .peca { position:absolute; }
+#pavel .in { width:100%; height:100%; }
+#pavel .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#pavel .cartao img { display:block; width:100%; height:auto; }
+#pavel .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#pavel .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#pavel .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#pavel .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#pavel svg { width:100%; height:100%; overflow:visible; }
+#pavel .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#pavel .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#pavel .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#pavel .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#pavel .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#pavel .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#pavel .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#pavel .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#pavel .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#pavel .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#pavel .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="pavel" data-composition-id="pavel" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="pavel-palco">
+<div id="pavel-dado1" class="clip peca" data-start="0" data-duration="4.08" data-track-index="1" style="z-index:9;left:140px;top:330px;" ><div id="pavel-dado1-in" class="in"><div class="dado-p">SÃO PAULO</div><div class="dado-g" id="pavel-dado1-n">1950</div></div></div>
+<div id="pavel-etq2" class="clip peca" data-start="1.64" data-duration="2.44" data-track-index="2" style="z-index:8;left:330px;top:640px;" ><div id="pavel-etq2-in" class="in"><div class="etq" style="font-size:56px">Andreas Pavel</div></div></div>
+<div id="pavel-etq3" class="clip peca" data-start="2.62" data-duration="1.46" data-track-index="3" style="z-index:8;left:190px;top:760px;" ><div id="pavel-etq3-in" class="in"><div class="etq" style="font-size:38px">alemão criado no Brasil</div></div></div>
+<div id="pavel-lin4" class="clip peca" data-start="4.04" data-duration="3.58" data-track-index="4" style="z-index:6;left:280.0px;top:445.0px;width:520px;height:390px;--cor:#F3EBDD;--larg:7;" ><div id="pavel-lin4-in" class="in"><svg viewBox="0 0 400 300">
+<rect class="ln" pathLength="1" x="30" y="40" width="340" height="220" rx="16"/><rect class="ln" pathLength="1" x="80" y="80" width="240" height="90" rx="10"/>
+<circle class="ln" pathLength="1" cx="140" cy="125" r="28"/><circle class="ln" pathLength="1" cx="260" cy="125" r="28"/>
+<circle class="ln" pathLength="1" cx="140" cy="125" r="10"/><circle class="ln" pathLength="1" cx="260" cy="125" r="10"/>
+<path class="ln" pathLength="1" d="M100 260 L120 205 L280 205 L300 260"/>
+</svg></div></div>
+<div id="pavel-etq5" class="clip peca" data-start="4.52" data-duration="3.1" data-track-index="5" style="z-index:8;left:360px;top:400px;" ><div id="pavel-etq5-in" class="in"><div class="etq" style="font-size:56px">Stereobelt</div></div></div>
+<div id="pavel-lin6" class="clip peca" data-start="6.94" data-duration="0.68" data-track-index="6" style="z-index:6;left:390.0px;top:840.0px;width:300px;height:300px;--cor:#F3EBDD;--larg:8;" ><div id="pavel-lin6-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M80 250 C 70 120, 150 60, 200 60 C 250 60, 330 120, 320 250"/>
+<rect class="ln" pathLength="1" x="60" y="230" width="50" height="100" rx="20"/><rect class="ln" pathLength="1" x="290" y="230" width="50" height="100" rx="20"/>
+<path class="ln" pathLength="1" d="M315 330 C 320 380, 240 390, 200 395"/>
+</svg></div></div>
+<div id="pavel-dado7" class="clip peca" data-start="7.62" data-duration="2.48" data-track-index="7" style="z-index:9;left:140px;top:330px;" ><div id="pavel-dado7-in" class="in"><div class="dado-p">SETE ANOS DEPOIS</div><div class="dado-g" id="pavel-dado7-n">1972</div></div></div>
+<div id="pavel-lin8" class="clip peca" data-start="8.74" data-duration="1.36" data-track-index="8" style="z-index:6;left:280.0px;top:500.0px;width:520px;height:520px;--cor:#F3EBDD;--larg:7;" ><div id="pavel-lin8-in" class="in"><svg viewBox="0 0 400 400">
+<rect class="ln" pathLength="1" x="90" y="70" width="220" height="300" rx="18"/>
+<rect class="ln" pathLength="1" x="120" y="130" width="160" height="110" rx="8"/>
+<circle class="ln" pathLength="1" cx="165" cy="185" r="20"/><circle class="ln" pathLength="1" cx="235" cy="185" r="20"/>
+<rect class="ln" pathLength="1" x="110" y="40" width="40" height="30"/><rect class="ln" pathLength="1" x="160" y="40" width="40" height="30"/><rect class="ln" pathLength="1" x="210" y="40" width="40" height="30"/>
+<line class="ln" pathLength="1" x1="130" y1="280" x2="270" y2="280"/><line class="ln" pathLength="1" x1="130" y1="310" x2="230" y2="310"/>
+<circle class="ln" pathLength="1" cx="290" cy="345" r="8"/>
+</svg></div></div>
+<div id="pavel-etq9" class="clip peca" data-start="8.88" data-duration="1.22" data-track-index="1" style="z-index:8;left:260px;top:1040px;" ><div id="pavel-etq9-in" class="in"><div class="etq" style="font-size:44px">Sony Walkman, 1979</div></div></div>
+<div id="pavel-dado10" class="clip peca" data-start="10.1" data-duration="2.176" data-track-index="2" style="z-index:9;left:140px;top:330px;" ><div id="pavel-dado10-in" class="in"><div class="dado-p">SÓ PAGOU EM</div><div class="dado-g" id="pavel-dado10-n">1979</div></div></div>
+<div id="pavel-doc11" class="clip peca" data-start="10.1" data-duration="2.176" data-track-index="3" style="z-index:6;left:190.0px;top:560px;width:700px;" ><div id="pavel-doc11-in" class="in"><div class="doc"><div class="doc-t">ACORDO</div><div class="doc-l">Sony Corporation</div><div class="doc-l">e Andreas Pavel</div><div class="doc-l">reconhecimento e</div><div class="doc-l">pagamento: 2003</div></div></div></div>
+<div id="pavel-carimbo12" class="clip peca" data-start="10.52" data-duration="1.756" data-track-index="4" style="z-index:14;left:450px;top:900px;" ><div id="pavel-carimbo12-in" class="in"><div class="carimbo" style="color:#C8352B;border-color:#C8352B">PAGO</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#pavel-palco",{scale:1},{scale:1.035,duration:12.276,ease:"none"},0);
+tl.fromTo("#pavel-dado1-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},0);
+(function(){var o={v:1950};var e=document.querySelector("#pavel-dado1-n");tl.fromTo(o,{v:1950},{v:1972,duration:0.5,ease:"power2.out",onUpdate:function(){e.textContent=Math.round(o.v)}},0.18);})();
+tl.fromTo("#pavel-etq2-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(13)"},1.64);
+tl.fromTo("#pavel-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},1.89);
+tl.fromTo("#pavel-etq3-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(23)"},2.62);
+tl.fromTo("#pavel-etq3-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.87);
+tl.fromTo("#pavel-lin4-in",{opacity:0},{opacity:1,duration:0.05},4.04);
+tl.fromTo("#pavel-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.7,stagger:0.04,ease:"power2.out"},4.04);
+tl.fromTo("#pavel-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:3.58,ease:"none"},4.04);
+tl.fromTo("#pavel-etq5-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(10)"},4.52);
+tl.fromTo("#pavel-etq5-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.77);
+tl.fromTo("#pavel-lin6-in",{opacity:0},{opacity:1,duration:0.05},6.94);
+tl.fromTo("#pavel-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.5,stagger:0.04,ease:"power2.out"},6.94);
+tl.fromTo("#pavel-lin6",{scale:1,x:0},{scale:1.03,x:0,duration:0.68,ease:"none"},6.94);
+tl.fromTo("#pavel-dado7-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},7.62);
+(function(){var o={v:1972};var e=document.querySelector("#pavel-dado7-n");tl.fromTo(o,{v:1972},{v:1979,duration:0.5,ease:"power2.out",onUpdate:function(){e.textContent=Math.round(o.v)}},7.62);})();
+tl.fromTo("#pavel-lin8-in",{opacity:0},{opacity:1,duration:0.05},8.74);
+tl.fromTo("#pavel-lin8 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.6,stagger:0.04,ease:"power2.out"},8.74);
+tl.fromTo("#pavel-lin8",{scale:1,x:0},{scale:1.03,x:0,duration:1.36,ease:"none"},8.74);
+tl.fromTo("#pavel-etq9-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(18)"},8.88);
+tl.fromTo("#pavel-etq9-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},9.13);
+tl.fromTo("#pavel-dado10-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},10.1);
+(function(){var o={v:1979};var e=document.querySelector("#pavel-dado10-n");tl.fromTo(o,{v:1979},{v:2003,duration:0.5,ease:"power2.out",onUpdate:function(){e.textContent=Math.round(o.v)}},10.2);})();
+tl.fromTo("#pavel-doc11-in",{opacity:0,scale:1.1,rotation:10},{opacity:1,scale:1,rotation:2,duration:0.25,ease:"power3.out"},10.1);
+tl.fromTo("#pavel-doc11",{scale:1,x:0},{scale:1.03,x:0,duration:2.176,ease:"none"},10.1);
+tl.fromTo("#pavel-carimbo12-in",{opacity:0,scale:1.8,rotation:-10},{opacity:1,scale:1,rotation:-10,duration:0.18,ease:"power4.in"},10.34);
+window.__timelines["pavel"] = tl;
+})();
+</script>
+</template>

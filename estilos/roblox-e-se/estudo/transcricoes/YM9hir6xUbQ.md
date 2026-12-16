@@ -1,0 +1,33 @@
+# YM9hir6xUbQ
+
+- ` 0.00– 2.86` What if your mom only gave you ten seconds of ROBLOX?
+- ` 3.34– 4.12` Ten seconds.
+- ` 4.54– 5.88` Then you go to bed.
+- ` 6.38– 7.06` Ten seconds?
+- ` 7.28– 8.02` That's nothing.
+- ` 8.36– 9.56` Unless you're a speedrunner.
+- `10.12–10.68` Second ten.
+- `11.02–13.72` You join a hundred -stage obby and beat it in one jump.
+- `14.30–14.84` Second nine.
+- `15.02–15.90` The noob king spawns.
+- `16.18–16.62` One punch.
+- `17.04–17.04` KO!
+- `17.52–18.16` Second eight.
+- `18.40–19.90` He drops a billion robux.
+- `20.32–20.94` Second seven.
+- `21.08–24.36` You buy every game pass in the shop, even the one that turns you into a toaster.
+- `24.92–25.50` Second six.
+- `25.76–27.68` Everyone who subscribes gets a golden crown.
+- `27.68–28.74` Second five.
+- `29.02–31.04` You hatch the rarest pet in the whole game.
+- `31.58–31.86` Four.
+- `32.54–33.10` Three.
+- `33.80–35.28` Then you find this.
+- `36.60–37.44` More time?
+- `37.88–38.58` Gimme that!
+- `39.48–40.14` Mom dives.
+- `40.66–41.74` Everything goes slow -mo.
+- `42.14–43.38` But you're a speedrunner.
+- `43.82–44.98` Plus ten seconds.
+- `45.50–46.38` Not again.
+- `47.10–49.24` Comment loop if you watch this more than once.

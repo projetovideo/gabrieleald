@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Gera as capas dos designs do motor de cenas (designs/<id>.jpg) com o próprio motor do site.
+     Abra pelo servidor local: http://localhost:3000/ferramentas/capas-cenas.html?d=vlog-criatura
+     Com &gravar=1, o servidor local salva designs/<id>.jpg. -->
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{width:360px;height:640px;display:block}</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+var NARR = null, S = { formats: {} };
+function cnv(w, h) { var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }
+function save() {}
+function retica() {}
+function designAtual() { return null; }
+function formatoVideo() { return "9:16"; }
+</script>
+<script src="../colagem.js"></script>
+<script src="../cenas.js"></script>
+<script>
+var base = { busca: "", busca2: "", enquadra: "paisagem", movimento: "aproxima", cenario: "cidade", camera: "close", personagem: false, tipo: "humano", cor: "#f2c9a0", roupa: "#3a6fd8", chapeu: "nenhum", expressao: "neutro", acao: "falar", objeto: "nenhum", grupo: 0, microfone: false, etiqueta: "", ficha_rotulo: "", ficha_texto: "", texto_tela: "", destaque: -1, palavra: 0 };
+// uma cena por design; só fotos em domínio público nas capas
+var CAPAS = {
+  "pov-epoca": { texto: "Você acorda em Londres", ac: "#e8b04a", t: 1.6, c: { fundo: "foto", busca: "St James's Street London 1890", busca2: "London street 1890", movimento: "aproxima", ficha_rotulo: "LONDRES", ficha_texto: "1890", destaque: 3 } },
+  "entrevista-impossivel": { texto: "Como vai o trabalho, senhor?", ac: "#ffcf33", t: 2.2, c: { fundo: "3d", cenario: "castelo", camera: "close", personagem: true, tipo: "humano", cor: "#e9b98f", roupa: "#7a4a2a", chapeu: "lenco", expressao: "surpreso", microfone: true, etiqueta: "FERREIRO, 1540", destaque: 3 } },
+  "evolucao-linha-tempo": { texto: "A evolução do telefone", ac: "#38c6f4", t: 1.6, c: { fundo: "foto", busca: "rotary dial telephone", busca2: "rotary telephone", enquadra: "retrato", movimento: "aproxima", ficha_rotulo: "TELEFONE", ficha_texto: "1960", destaque: 3 } },
+  "explica-60s": { texto: "Por que o céu é azul?", ac: "#ffd23f", t: 0.9, c: { fundo: "foto", busca: "Dispersion of light prism", busca2: "prism rainbow light", movimento: "aproxima", texto_tela: "PASSO 1", destaque: 4 } },
+  "mito-ou-verdade": { texto: "Raio cai duas vezes?", ac: "#ff4f7b", t: 0.9, c: { fundo: "cartoon", cenario: "cidade", personagem: true, tipo: "humano", cor: "#e9b98f", roupa: "#ff4f7b", expressao: "surpreso", texto_tela: "MITO OU VERDADE?", ficha_rotulo: "RODADA", ficha_texto: "1", destaque: 3 } },
+  "e-se-ciencia": { texto: "E se a Lua sumisse?", ac: "#7cf29a", t: 1.6, c: { fundo: "foto", busca: "Full moon photograph", busca2: "Moon NASA", movimento: "aproxima", ficha_rotulo: "DEPOIS DE", ficha_texto: "1 SEG", destaque: 4 } },
+  "vlog-criatura": { texto: "Bem-vindos ao Monstro Cozinha", ac: "#ff5a36", t: 2.5, c: { fundo: "3d", cenario: "floresta", camera: "selfie", personagem: true, tipo: "peludo", cor: "#6b4426", roupa: "#6b4426", expressao: "feliz", acao: "acenar", destaque: 3 } },
+};
+(async function () {
+  var id = new URLSearchParams(location.search).get("d"), K = CAPAS[id];
+  await document.fonts.load("900 40px Montserrat"); await document.fonts.load("800 40px Figtree");
+  NARR = { dur: 4, frases: [{ texto: K.texto, ini: 0, fim: 3.4 }] };
+  var L = await prepararCenas({ cenas: [Object.assign({}, base, K.c)] }, NARR.frases, 1080, 1920, function () {});
+  var d3 = L.tem3d ? await criar3d(1080, 1920) : null;
+  criarDesenhoCenas(L, 1080, 1920, d3, K.ac)(document.getElementById("c").getContext("2d"), K.t);
+  if (new URLSearchParams(location.search).get("gravar")) {   // ?gravar=1: o servidor local salva designs/<id>.jpg (360×640, como as outras)
+    var pq = document.createElement("canvas"); pq.width = 360; pq.height = 640; pq.getContext("2d").drawImage(document.getElementById("c"), 0, 0, 360, 640);
+    await fetch("/__capa/" + id, { method: "PUT", body: await new Promise(function (ok) { pq.toBlob(ok, "image/jpeg", 0.8); }) });
+  }
+  document.title = "pronto " + (L.creditos[0] ? L.creditos[0].licenca : "sem foto");
+})();
+</script>

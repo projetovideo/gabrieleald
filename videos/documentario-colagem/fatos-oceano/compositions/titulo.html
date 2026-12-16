@@ -1,0 +1,46 @@
+<template>
+<style>
+#titulo { position:absolute; inset:0; overflow:hidden; }
+#titulo .palco { position:absolute; inset:0; }
+#titulo .peca { position:absolute; }
+#titulo .in { width:100%; height:100%; }
+#titulo .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#titulo .cartao img { display:block; width:100%; height:auto; }
+#titulo .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#titulo .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#titulo .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#titulo .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#titulo svg { width:100%; height:100%; overflow:visible; }
+#titulo .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#titulo .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#titulo .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#titulo .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#titulo .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#titulo .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#titulo .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#titulo .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#titulo .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#titulo .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#titulo .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="titulo" data-composition-id="titulo" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="titulo-palco">
+<div id="titulo-lin1" class="clip peca" data-start="0" data-duration="4.012" data-track-index="1" style="z-index:6;left:440.0px;top:320.0px;width:200px;height:480px;--cor:#8F8273;--larg:6;" ><div id="titulo-lin1-in" class="in"><svg viewBox="0 0 300 720"><line class="ln" pathLength="1" x1="150" y1="40" x2="150" y2="680"/><line class="ln" pathLength="1" x1="150" y1="40" x2="190" y2="40"/><line class="ln" pathLength="1" x1="150" y1="120" x2="175" y2="120"/><line class="ln" pathLength="1" x1="150" y1="200" x2="190" y2="200"/><line class="ln" pathLength="1" x1="150" y1="280" x2="175" y2="280"/><line class="ln" pathLength="1" x1="150" y1="360" x2="190" y2="360"/><line class="ln" pathLength="1" x1="150" y1="440" x2="175" y2="440"/><line class="ln" pathLength="1" x1="150" y1="520" x2="190" y2="520"/><line class="ln" pathLength="1" x1="150" y1="600" x2="175" y2="600"/><line class="ln" pathLength="1" x1="150" y1="680" x2="190" y2="680"/><path class="ln" pathLength="1" d="M120 650 L150 690 L180 650"/></svg></div></div>
+<div id="titulo-cin2" class="clip peca" data-start="1.22" data-duration="2.792" data-track-index="2" style="z-index:12;left:150px;width:780px;top:880px;" ><div id="titulo-cin2-in" class="in"><div class="cin" style="font-size:80px"><span class="kn" id="titulo-cin2-w0">Fatos sobre o oceano</span> <br><span class="kn" id="titulo-cin2-w1">que ninguém</span> <br><span class="kw" id="titulo-cin2-w2">explica</span> </div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#titulo-palco",{scale:1},{scale:1.035,duration:4.012,ease:"none"},0);
+tl.fromTo("#titulo-lin1-in",{opacity:0},{opacity:1,duration:0.05},0);
+tl.fromTo("#titulo-lin1 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.9,stagger:0.04,ease:"power2.out"},0);
+tl.fromTo("#titulo-lin1",{scale:1,x:0},{scale:1.03,x:0,duration:4.012,ease:"none"},0);
+tl.fromTo("#titulo-cin2-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},1.2);
+tl.fromTo("#titulo-cin2-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},2.36);
+tl.fromTo("#titulo-cin2-w2",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},3.08);
+tl.fromTo("#titulo-cin2",{scale:1,x:0},{scale:1.03,x:0,duration:2.792,ease:"none"},1.22);
+window.__timelines["titulo"] = tl;
+})();
+</script>
+</template>

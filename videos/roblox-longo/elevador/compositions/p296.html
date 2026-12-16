@@ -1,0 +1,20 @@
+<template>
+<style>
+#p296 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p296" data-composition-id="p296" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p296-palco"><div class="pulo" id="p296-pulo"><div class="mov" id="p296-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs><linearGradient id="luz-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".16"/></linearGradient><radialGradient id="luz-r" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#1A1440" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".22"/></radialGradient></defs><rect width="1920" height="1080" fill="#DCCBFF"/><g transform="rotate(180 960 410)"><rect x="-10" y="700" width="1940" height="130" fill="#A78CF5" stroke="#2B2340" stroke-width="7"/><rect x="160" y="560" width="560" height="150" rx="30" fill="#36C8FF" stroke="#2B2340" stroke-width="6" /><rect x="140" y="480" width="130" height="230" rx="26" fill="#2BA8E0" stroke="#2B2340" stroke-width="6" /><rect x="610" y="480" width="130" height="230" rx="26" fill="#2BA8E0" stroke="#2B2340" stroke-width="6" /><rect x="1180" y="480" width="24" height="230" rx="8" fill="#FFD21F" stroke="#2B2340" stroke-width="6" /><path d="M1110 490 L 1274 490 L 1240 390 L 1144 390 Z" fill="#FFF1A8" stroke="#2B2340" stroke-width="6"/><rect x="1440" y="340" width="330" height="370" rx="14" fill="#FFC81F" stroke="#2B2340" stroke-width="6" /><rect x="1476" y="376" width="258" height="334" rx="8" fill="#F7CE74" stroke="#2B2340" stroke-width="6" /></g><path d="M-10 830 H 1930 V 1090 H -10 Z" fill="#7A5AE0" stroke="#2B2340" stroke-width="7"/><ellipse cx="200" cy="900" rx="60" ry="10" fill="#C9B8FF" opacity=".5"/><ellipse cx="620" cy="1000" rx="60" ry="10" fill="#C9B8FF" opacity=".5"/><ellipse cx="1100" cy="890" rx="60" ry="10" fill="#C9B8FF" opacity=".5"/><ellipse cx="1500" cy="980" rx="60" ry="10" fill="#C9B8FF" opacity=".5"/><ellipse cx="1780" cy="900" rx="60" ry="10" fill="#C9B8FF" opacity=".5"/><rect width="1920" height="1080" fill="url(#luz-v)"/><rect width="1920" height="1080" fill="url(#luz-r)"/></svg></div>
+<div id="p296-obj1" class="clip peca" data-start="0.0" data-duration="1.984" data-track-index="1" style="z-index:8;left:865.0px;top:-40px;width:190px;height:950px;"><div id="p296-obj1-in" class="in"><svg viewBox="0 -400 200 1000" style="width:100%;height:100%;overflow:visible"><path d="M100 -400 V 600" stroke="#2B2340" stroke-width="40"/><path d="M100 -400 V 600" stroke="#D9A566" stroke-width="26"/><path d="M100 -400 V 600" stroke="#A0703F" stroke-width="26" stroke-dasharray="8 22"/><ellipse cx="100" cy="80" rx="42" ry="30" fill="#D9A566" stroke="#2B2340" stroke-width="9"/><path d="M72 72 Q 100 100 128 72" fill="none" stroke="#A0703F" stroke-width="7"/><ellipse cx="100" cy="330" rx="42" ry="30" fill="#D9A566" stroke="#2B2340" stroke-width="9"/><path d="M72 322 Q 100 350 128 322" fill="none" stroke="#A0703F" stroke-width="7"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p296-mov",{scale:1,x:0},{scale:1.04,x:0,duration:1.984,ease:"none"},0);
+tl.fromTo("#p296-obj1-in",{y:-900},{y:0,duration:0.35,ease:"bounce.out"},0.0);
+window.__timelines = window.__timelines || {};
+window.__timelines["p296"] = tl;
+})();
+</script>
+</template>

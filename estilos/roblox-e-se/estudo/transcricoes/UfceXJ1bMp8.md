@@ -1,0 +1,24 @@
+# UfceXJ1bMp8
+
+- ` 0.00– 2.30` What if you never stopped playing Roblox?
+- ` 2.68– 4.68` Not for dinner, not for bed, never!
+- ` 5.18– 6.78` Sweetie, time to stop playing.
+- ` 7.20– 7.54` Can't.
+- ` 7.80– 8.94` I'm on a wind streak!
+- ` 9.50–10.54` Day one, dinner.
+- `10.92–12.80` Spaghetti in one hand, tablet in the other.
+- `13.22–15.26` Day two, mom hides the tablet.
+- `15.56–17.04` So, you play on the microwave.
+- `17.62–20.90` Day three, you play in the shower, in a plastic bag!
+- `21.22–24.96` Day four, you fall asleep and keep playing in your sleep.
+- `25.58–27.22` 96 hours straight!
+- `27.64–28.54` New world record!
+- `28.54–31.74` Everyone who subscribes gets unlimited screen time!
+- `32.70–36.92` Day five, mom shuts off the power for the whole house.
+- `37.72–38.80` So, you switch to your phone.
+- `39.30–40.16` 1 % battery.
+- `40.86–42.16` Please, take a break.
+- `42.52–44.00` Even the servers are tired.
+- `45.10–47.00` Fine, I'll stop.
+- `47.62–49.62` I meant one more if you'd never stop either!
+- `49.98–52.22` Okay, one more game!

@@ -1,0 +1,23 @@
+<template>
+<style>
+#p115 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p115" data-composition-id="p115" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p115-palco"><div class="pulo" id="p115-pulo"><div class="mov" id="p115-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#241A4A"/><ellipse cx="960" cy="520" rx="900" ry="420" fill="#3A2C70"/><path d="M200 -20 L 600 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M700 -20 L 400 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1100 -20 L 1600 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1500 -20 L 1100 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1800 -20 L 2000 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M-40 760 L 1960 760 L 1960 1100 L -40 1100 Z" fill="#2A2C5A" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/></svg></div>
+<div id="p115-obj1" class="clip peca" data-start="0.0" data-duration="2.637" data-track-index="1" style="z-index:8;left:510.0px;top:160px;width:900px;height:600px;"><div id="p115-obj1-in" class="in"><svg viewBox="0 0 600 400" style="width:100%;height:100%;overflow:visible"><rect x="20" y="20" width="560" height="360" rx="36" fill="#1C1A26" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="10"/><rect x="56" y="56" width="488" height="288" fill="#14122B"/><circle cx="560" cy="200" r="8" fill="#555"/></svg></div></div>
+<div id="p115-obj2" class="clip peca" data-start="0.15" data-duration="2.487" data-track-index="2" style="z-index:8;left:750.0px;top:260px;width:420px;height:490px;"><div id="p115-obj2-in" class="in"><svg viewBox="0 0 240 280" style="width:100%;height:100%;overflow:visible"><rect x="20" y="130" width="200" height="70" rx="14" fill="#3A4256" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="9"/><ellipse cx="120" cy="126" rx="86" ry="34" fill="#8E0F0F" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="8"/><ellipse cx="120" cy="96" rx="86" ry="38" fill="#FF2A2A" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="9"/><rect x="34" y="96" width="172" height="34" fill="#FF2A2A"/><ellipse cx="96" cy="82" rx="30" ry="10" fill="#fff" opacity=".55"/><text x="120" y="110" text-anchor="middle" font-family="Luckiest Guy" font-size="34" fill="#fff" stroke="#2B2340" stroke-width="7" paint-order="stroke fill" stroke-linejoin="round">LAVA</text><rect x="40" y="206" width="160" height="50" rx="8" fill="#FFF1C2" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="7"/><text x="120" y="245" text-anchor="middle" font-family="Luckiest Guy" font-size="34" fill="#2B2340" stroke="#2B2340" stroke-width="0" paint-order="stroke fill" stroke-linejoin="round">PAR</text><path d="M150 206 Q 160 236 152 262 Q 170 250 176 268 Q 186 240 200 232 L 200 206 Z" fill="#FF6A1A" stroke="#2B2340" stroke-width="6"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p115-mov",{scale:1,x:0},{scale:1.04,x:0,duration:2.637,ease:"none"},0);
+tl.fromTo("#p115-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#p115-obj2-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.15);
+tl.set("#p115-pulo",{scale:1.16,transformOrigin:"45% 45%"},1.52);
+window.__timelines = window.__timelines || {};
+window.__timelines["p115"] = tl;
+})();
+</script>
+</template>

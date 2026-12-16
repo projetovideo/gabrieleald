@@ -1,0 +1,57 @@
+[
+{
+"id": "l01",
+"papel": "narrador",
+"texto": "What if your GRANDMA played Roblox?",
+"pausa": 0.35
+},
+{
+"id": "l02",
+"papel": "crianca",
+"texto": "Grandma, it's NOT knitting!",
+"pausa": 0.4
+},
+{
+"id": "l03",
+"papel": "day",
+"texto": "Day one!",
+"pausa": 0.3
+},
+{
+"id": "l04",
+"papel": "narrador",
+"texto": "She bakes cookies for the whole server.",
+"pausa": 0.3
+},
+{
+"id": "l05",
+"papel": "narrador",
+"texto": "Ten thousand friends!",
+"pausa": 0.45
+},
+{
+"id": "l07",
+"papel": "day",
+"texto": "Day five!",
+"pausa": 0.3,
+"seed": 11
+},
+{
+"id": "l08",
+"papel": "narrador",
+"texto": "The impossible obby? Grandma goes slow… and WINS!",
+"pausa": 0.4
+},
+{
+"id": "l09",
+"papel": "cta",
+"texto": "Comment GRANDMA if yours would win too!",
+"pausa": 0.35
+},
+{
+"id": "l10",
+"papel": "vovo",
+"texto": "Now, who wants to see my vacation photos?",
+"pausa": 0.2
+}
+]

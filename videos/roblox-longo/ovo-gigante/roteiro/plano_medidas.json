@@ -1,0 +1,9 @@
+{
+ "planos": 414,
+ "cortes_min": 44.4,
+ "plano_mediano_s": 1.3,
+ "corte_na_palavra_pct": 100,
+ "avisos": [
+  "cortes/min 44.4 (referência ~30)"
+ ]
+}

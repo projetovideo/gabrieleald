@@ -1,0 +1,20 @@
+<template>
+<style>
+#p351 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p351" data-composition-id="p351" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p351-palco"><div class="pulo" id="p351-pulo"><div class="mov" id="p351-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs><linearGradient id="luz-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".16"/></linearGradient><radialGradient id="luz-r" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#1A1440" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".22"/></radialGradient></defs><rect width="1920" height="1080" fill="#D99A2E"/><g transform="translate(-2400 200) scale(3.5)"><rect x="790" y="22" width="340" height="104" rx="12" fill="#C9912A" stroke="#2B2340" stroke-width="8"/><rect x="808" y="36" width="304" height="76" rx="8" fill="#0F0B22" stroke="#2B2340" stroke-width="6"/><path d="M808 36 L 1112 36 L 1080 6 L 840 6 Z" fill="#E8B23A" stroke="#2B2340" stroke-width="6"/><circle cx="922" cy="74" r="25" fill="#fff"/><circle cx="924" cy="80" r="11" fill="#2B2340"/><circle cx="998" cy="74" r="25" fill="#fff"/><circle cx="1000" cy="80" r="11" fill="#2B2340"/></g><path d="M-10 900 H 1930" stroke="#2B2340" stroke-width="8"/><rect x="-10" y="904" width="1940" height="190" fill="#B87A22"/><rect width="1920" height="1080" fill="url(#luz-v)"/><rect width="1920" height="1080" fill="url(#luz-r)"/></svg></div>
+
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p351-mov",{scale:1,x:0},{scale:1.1,x:0,duration:1.14,ease:"none"},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["p351"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,215 @@
+[
+ {
+  "id": "l01",
+  "papel": "narrador",
+  "texto": "What if every time you LIED in Roblox… your HEAD got BIGGER?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l02",
+  "papel": "mia",
+  "texto": "Somebody stole my golden egg! Rewind?!",
+  "pausa": 0.26
+ },
+ {
+  "id": "l03",
+  "papel": "rewind",
+  "texto": "Not me! I never even touched it.",
+  "pausa": 0.24
+ },
+ {
+  "id": "l04",
+  "papel": "narrador",
+  "texto": "Pop!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l05",
+  "papel": "rewind",
+  "texto": "Okay, I touched it. But only ONCE!",
+  "pausa": 0.22
+ },
+ {
+  "id": "l06",
+  "papel": "narrador",
+  "texto": "Pop! Pop!",
+  "pausa": 0.28
+ },
+ {
+  "id": "l07",
+  "papel": "rewind",
+  "texto": "Fine! But I did NOT steal it!",
+  "pausa": 0.34
+ },
+ {
+  "id": "l08",
+  "papel": "narrador",
+  "texto": "No pop. So… who did?",
+  "pausa": 0.32
+ },
+ {
+  "id": "l09",
+  "papel": "narrador",
+  "texto": "Suspect one. Inverted.",
+  "pausa": 0.26
+ },
+ {
+  "id": "l10",
+  "papel": "inverted",
+  "texto": "Please. I NEVER lose.",
+  "pausa": 0.24
+ },
+ {
+  "id": "l11",
+  "papel": "narrador",
+  "texto": "Bigger than a CAR.",
+  "pausa": 0.28
+ },
+ {
+  "id": "l12",
+  "papel": "inverted",
+  "texto": "And I have a MILLION friends!",
+  "pausa": 0.24
+ },
+ {
+  "id": "l13",
+  "papel": "narrador",
+  "texto": "And he floated away.",
+  "pausa": 0.34
+ },
+ {
+  "id": "l14",
+  "papel": "narrador",
+  "texto": "Suspect two. Oops.",
+  "pausa": 0.26
+ },
+ {
+  "id": "l15",
+  "papel": "oops",
+  "texto": "It was me! I'm the thief!",
+  "pausa": 0.26
+ },
+ {
+  "id": "l16",
+  "papel": "narrador",
+  "texto": "Pop! Wait… he lied about THAT?",
+  "pausa": 0.28
+ },
+ {
+  "id": "l17",
+  "papel": "oops",
+  "texto": "I just wanted to help.",
+  "pausa": 0.32
+ },
+ {
+  "id": "l18",
+  "papel": "narrador",
+  "texto": "Then Mom joined the server.",
+  "pausa": 0.28
+ },
+ {
+  "id": "l19",
+  "papel": "mom",
+  "texto": "Rewind. Did you do your homework?",
+  "pausa": 0.4,
+  "seed": 11
+ },
+ {
+  "id": "l20",
+  "papel": "rewind",
+  "texto": "Yes?",
+  "pausa": 0.24
+ },
+ {
+  "id": "l21",
+  "papel": "narrador",
+  "texto": "Bigger than a HOUSE.",
+  "pausa": 0.28
+ },
+ {
+  "id": "l22",
+  "papel": "mom",
+  "texto": "And did you brush your teeth?",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l23",
+  "papel": "rewind",
+  "texto": "Every. Single. Day.",
+  "pausa": 0.24
+ },
+ {
+  "id": "l24",
+  "papel": "narrador",
+  "texto": "Bigger than the whole MAP!",
+  "pausa": 0.32,
+  "seed": 7
+ },
+ {
+  "id": "l25",
+  "papel": "mia",
+  "texto": "Rewind… do you LIKE me?",
+  "pausa": 0.4
+ },
+ {
+  "id": "l26",
+  "papel": "rewind",
+  "texto": "What?! No! We're just friends!",
+  "pausa": 0.26
+ },
+ {
+  "id": "l27",
+  "papel": "narrador",
+  "texto": "They could see it from the MOON.",
+  "pausa": 0.34
+ },
+ {
+  "id": "l28",
+  "papel": "mia",
+  "texto": "Well… I looked EVERYWHERE for my egg.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l29",
+  "papel": "narrador",
+  "texto": "Pop!",
+  "pausa": 0.34
+ },
+ {
+  "id": "l30",
+  "papel": "rewind",
+  "texto": "Wait. YOU lied?!",
+  "pausa": 0.28
+ },
+ {
+  "id": "l31",
+  "papel": "narrador",
+  "texto": "And the egg fell right off her back.",
+  "pausa": 0.28
+ },
+ {
+  "id": "l32",
+  "papel": "oops",
+  "texto": "It was there the WHOLE time?!",
+  "pausa": 0.28
+ },
+ {
+  "id": "l33",
+  "papel": "narrador",
+  "texto": "Go back and look!",
+  "pausa": 0.28
+ },
+ {
+  "id": "l34",
+  "papel": "narrador",
+  "texto": "Comment NEVER if you never lie!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l35",
+  "papel": "rewind",
+  "texto": "I will never lie again.",
+  "pausa": 0.3
+ }
+]

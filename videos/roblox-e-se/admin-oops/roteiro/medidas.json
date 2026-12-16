@@ -1,0 +1,50 @@
+{
+ "video": "admin-oops.mp4",
+ "duracao": 61.73,
+ "eventos_10s": 18.0,
+ "eventos_por_janela_10s": [
+  17,
+  18,
+  16,
+  18,
+  16,
+  20,
+  6
+ ],
+ "cortes_10s": 6.8,
+ "plano_medio_s": 1.44,
+ "palavras": 175,
+ "ppm": 170,
+ "queda_mediana_db": 6.5,
+ "queda_p90_db": 13.4,
+ "quedas_acima_10db_pct": 16,
+ "piores_quedas": [
+  [
+   24.35,
+   0.4,
+   37.4
+  ],
+  [
+   46.69,
+   0.32,
+   32.0
+  ],
+  [
+   21.11,
+   0.47,
+   21.5
+  ],
+  [
+   22.66,
+   0.58,
+   13.4
+  ],
+  [
+   58.45,
+   0.43,
+   10.2
+  ]
+ ],
+ "lufs": -13.7,
+ "pico_dbfs": -2.9
+}

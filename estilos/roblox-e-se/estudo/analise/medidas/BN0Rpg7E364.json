@@ -1,0 +1,49 @@
+{
+ "video": "BN0Rpg7E364.mp4",
+ "duracao": 55.05,
+ "eventos_10s": 14.5,
+ "eventos_por_janela_10s": [
+  19,
+  13,
+  16,
+  12,
+  12,
+  8
+ ],
+ "cortes_10s": 5.8,
+ "plano_medio_s": 1.67,
+ "palavras": 134,
+ "ppm": 146,
+ "queda_mediana_db": 12.1,
+ "queda_p90_db": 20.2,
+ "quedas_acima_10db_pct": 61,
+ "piores_quedas": [
+  [
+   37.7,
+   0.46,
+   42.1
+  ],
+  [
+   34.92,
+   0.78,
+   27.7
+  ],
+  [
+   45.36,
+   0.42,
+   20.7
+  ],
+  [
+   31.74,
+   0.48,
+   20.2
+  ],
+  [
+   24.44,
+   0.38,
+   19.5
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -0.1
+}

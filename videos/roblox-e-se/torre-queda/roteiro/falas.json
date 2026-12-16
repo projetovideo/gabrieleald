@@ -1,0 +1,201 @@
+[
+ {
+  "id": "l01",
+  "papel": "narrador",
+  "texto": "What if every time you FELL… the tower got TALLER?",
+  "pausa": 0.35
+ },
+ {
+  "id": "l02",
+  "papel": "inverted",
+  "texto": "Race you to the top, Rewind.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l03",
+  "papel": "inverted",
+  "texto": "Loser does the winner's homework. For a MONTH.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l04",
+  "papel": "rewind",
+  "texto": "Easy. It's only ten floors.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l05",
+  "papel": "granny",
+  "texto": "Oh dear… which button is jump?",
+  "pausa": 0.35
+ },
+ {
+  "id": "l06",
+  "papel": "oops",
+  "texto": "Oops. I clicked the wrong setting.",
+  "pausa": 0.45
+ },
+ {
+  "id": "l07",
+  "papel": "narrador",
+  "texto": "Ten floors. Easy jumps.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l08",
+  "papel": "narrador",
+  "texto": "Until Inverted shoved you.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l09",
+  "papel": "inverted",
+  "texto": "You've been… INVERTED!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l10",
+  "papel": "narrador",
+  "texto": "You fell.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l11",
+  "papel": "narrador",
+  "texto": "And the tower grew. TWENTY floors.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l12",
+  "papel": "rewind",
+  "texto": "Oh, it's ON.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l13",
+  "papel": "narrador",
+  "texto": "So you pushed him back.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l14",
+  "papel": "narrador",
+  "texto": "Thirty floors. Forty. FIFTY.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l15",
+  "papel": "oops",
+  "texto": "Guys? It's in the clouds now.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l16",
+  "papel": "narrador",
+  "texto": "Then Oops tried to help.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l17",
+  "papel": "oops",
+  "texto": "Oops.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l18",
+  "papel": "narrador",
+  "texto": "And knocked BOTH of you off.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l19",
+  "papel": "narrador",
+  "texto": "Five hundred floors.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l20",
+  "papel": "narrador",
+  "texto": "The whole server started falling on purpose.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l21",
+  "papel": "narrador",
+  "texto": "One THOUSAND floors.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l22",
+  "papel": "rewind",
+  "texto": "We'll never reach the top!",
+  "pausa": 0.4
+ },
+ {
+  "id": "l23",
+  "papel": "narrador",
+  "texto": "Then Granny found Oops' laptop.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l24",
+  "papel": "granny",
+  "texto": "Is this the jump button, dear?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l25",
+  "papel": "narrador",
+  "texto": "She clicked the other setting. MINUS ten.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l26",
+  "papel": "narrador",
+  "texto": "She fell. And fell. And fell.",
+  "pausa": 0.3,
+  "seed": 3
+ },
+ {
+  "id": "l27",
+  "papel": "narrador",
+  "texto": "Every fall made the tower SHORTER.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l28",
+  "papel": "narrador",
+  "texto": "Until the top was her floor.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l29",
+  "papel": "granny",
+  "texto": "Oh! Did I win?",
+  "pausa": 0.6
+ },
+ {
+  "id": "l30",
+  "papel": "inverted",
+  "texto": "So we BOTH do her homework?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l31",
+  "papel": "granny",
+  "texto": "Knitting, dear. Two scarves each.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l32",
+  "papel": "narrador",
+  "texto": "Comment FALL if you'd fall on purpose too!",
+  "pausa": 0.35
+ },
+ {
+  "id": "l33",
+  "papel": "rewind",
+  "texto": "Let me run that back.",
+  "pausa": 0.2
+ }
+]

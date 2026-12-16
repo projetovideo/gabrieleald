@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Someone STOLE the egg… and every LIE makes your HEAD BIGGER?!</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+
+@font-face { font-family:"Montserrat"; font-weight:900; src:url("assets/fonts/montserrat-latin-900-normal.woff2") format("woff2"); }
+@font-face { font-family:"Luckiest Guy"; src:url("assets/fonts/luckiest-guy-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family:"Bangers"; src:url("assets/fonts/bangers-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family:"Fredoka"; font-weight:600; src:url("assets/fonts/fredoka-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family:"Fredoka"; font-weight:700; src:url("assets/fonts/fredoka-latin-700-normal.woff2") format("woff2"); }
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#7CC8FF; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+/* Estilos do kit "What If… Roblox". O kit.py copia este arquivo para o bloco de estilo do index.html. */
+.palco, .pulo, .mov { position:absolute; inset:0; transform-origin:50% 55%; }
+.fundo { position:absolute; inset:0; }
+.fundo > svg, .cenario { position:absolute; inset:0; width:100%; height:100%; }
+.peca { position:absolute; }
+.peca .in { width:100%; height:100%; }
+.peca svg { width:100%; height:100%; overflow:visible; }
+
+/* DAY N */
+.day { position:relative; width:100%; height:100%; }
+.day-t { position:absolute; left:0; top:20px; font-family:"Luckiest Guy"; font-size:190px; line-height:1; color:#FFD21F;
+  -webkit-text-stroke:14px #2B2340; paint-order:stroke fill; text-shadow:0 10px 0 #2B2340; transform:rotate(-4deg); white-space:nowrap; letter-spacing:.02em; }
+.day-s { position:absolute; left:10px; top:200px; width:640px; height:64px; overflow:visible; transform:rotate(-4deg); }
+.day-s path { fill:none; stroke:#FFD21F; stroke-width:16; stroke-linecap:round; stroke-dasharray:1 1; filter:drop-shadow(0 0 0 #2B2340) drop-shadow(0 5px 0 #2B2340); }
+.day-anel { position:absolute; left:520px; top:20px; width:220px; height:220px; border-radius:50%; border:10px solid rgba(255,255,255,.9); }
+
+/* Onomatopeia */
+.sfx { position:relative; isolation:isolate; width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-family:"Bangers";
+  -webkit-text-stroke:12px #2B2340; paint-order:stroke fill; letter-spacing:.04em; text-shadow:0 8px 0 #2B2340; }
+.sfx-estrela { position:absolute; inset:10px 40px; background:#fff; z-index:-1; border:7px solid #2B2340;
+  clip-path:polygon(50% 0%,61% 22%,85% 8%,78% 34%,100% 42%,80% 58%,94% 82%,66% 76%,56% 100%,44% 78%,18% 94%,24% 66%,0% 56%,20% 40%,8% 14%,36% 24%); }
+
+/* Balões e nomes */
+.balao { font:700 40px/1.1 "Fredoka"; color:#2B2340; padding:14px 24px; border-radius:22px; border:6px solid #2B2340; white-space:nowrap; box-shadow:0 6px 0 #2B2340; }
+.nometag { margin:0 auto; width:max-content; font:700 40px/1 "Fredoka"; color:#fff; -webkit-text-stroke:8px #2B2340; paint-order:stroke fill; }
+.selo { margin:0 auto 6px; width:max-content; font:700 34px/1 "Fredoka"; color:#2B2340; background:#FFD21F; border:5px solid #2B2340; border-radius:14px; padding:6px 14px; }
+
+/* Pílula de contador */
+.pilula { position:relative; background:#1E2140; border:6px solid rgba(255,255,255,.28); border-radius:40px; padding:14px 34px 18px; box-shadow:0 10px 0 rgba(0,0,0,.35); text-align:center; }
+.pil-rot { font:700 30px/1 "Fredoka"; color:#9FB0FF; letter-spacing:.08em; text-transform:uppercase; }
+.pil-lin { display:flex; align-items:center; justify-content:center; gap:18px; margin-top:6px; }
+.pil-num { font:700 92px/1 "Fredoka"; color:#fff; display:inline-block; letter-spacing:.01em; }
+.ico-moeda { width:76px; height:76px; border-radius:50%; background:#FFD21F; border:6px solid #2B2340; font:700 46px/62px "Fredoka"; color:#2B2340; text-align:center; }
+.ico-txt { font-size:66px; line-height:1; }
+.mais { position:absolute; right:30px; top:-20px; font:700 54px/1 "Fredoka"; color:#3BE03B; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+
+/* Cartões de interface (barra, janela) */
+.cartao-ui { background:#fff; border:7px solid #2B2340; border-radius:36px; padding:26px 34px 34px; box-shadow:0 12px 0 rgba(0,0,0,.25); }
+.bar-top { display:flex; justify-content:space-between; font:700 46px/1 "Fredoka"; color:#2B2340; }
+.bar-dir { color:#8A8FA8; }
+.bar-trilho { position:relative; margin-top:22px; height:76px; border-radius:40px; background:#E4E7F0; border:6px solid #2B2340; overflow:hidden; }
+.bar-ench { position:absolute; left:0; top:0; bottom:0; width:100%; transform-origin:0 50%; background:repeating-linear-gradient(-45deg,#FF7A1A 0 26px,#FF9A4A 26px 52px); }
+.bar-pct { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font:700 44px/1 "Fredoka"; color:#fff; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+
+.janela { border-radius:40px; border:8px solid #2B2340; padding:34px 40px 40px; text-align:center; box-shadow:0 14px 0 rgba(0,0,0,.35); }
+.j-tit { font:700 64px/1.05 "Fredoka"; letter-spacing:.02em; }
+.j-txt { font:600 46px/1.2 "Fredoka"; margin-top:18px; }
+.j-bot { margin:26px auto 0; width:300px; font:700 48px/1 "Fredoka"; background:#fff; color:#2B2340; border:6px solid #2B2340; border-radius:22px; padding:14px 0; }
+.j-sistema { background:#1E2140; color:#fff; }
+.j-sistema .j-tit { color:#36C8FF; }
+.j-alerta { background:#E8403A; color:#fff; border-image:repeating-linear-gradient(45deg,#FFD21F 0 30px,#2B2340 30px 60px) 18; border-width:18px; border-radius:0; }
+.j-alerta .j-tit { color:#FFD21F; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; font-size:80px; }
+.j-vitoria { background:linear-gradient(#FFE066,#FFB000); color:#2B2340; }
+.j-vitoria .j-tit { color:#fff; -webkit-text-stroke:8px #2B2340; paint-order:stroke fill; font-size:84px; }
+.j-compra { background:#2B2F4A; color:#fff; }
+
+/* Chat do jogo */
+.chat { background:rgba(30,33,64,.9); border-radius:26px; padding:20px 26px; font:600 34px/1.35 "IBM Plex Mono"; color:#fff; border:5px solid rgba(255,255,255,.2); }
+.ch-l b { font-weight:700; }
+.ch-sis b { color:#3BE03B; }
+.ch-in { margin-top:14px; background:#fff; color:#2B2340; border-radius:16px; padding:10px 18px; display:flex; align-items:center; min-height:62px; }
+.ch-cur { color:#3D7BE0; margin-left:2px; }
+.ch-env { margin-left:auto; background:#3D7BE0; color:#fff; border-radius:12px; padding:2px 14px; }
+
+/* Inscrição */
+.insc { position:relative; width:100%; height:100%; }
+.insc-b, .insc-ok { position:absolute; left:50%; top:40px; transform:translateX(-50%); white-space:nowrap; font:700 58px/1 "Fredoka"; border-radius:60px; padding:28px 56px; }
+.insc-b { background:#E62117; color:#fff; border:7px solid #2B2340; box-shadow:0 10px 0 #8A1410; }
+.insc-ok { background:#fff; color:#2B2340; border:7px solid #2B2340; box-shadow:0 10px 0 rgba(0,0,0,.3); }
+.insc-v { color:#3BE03B; }
+.sino { display:inline-block; }
+.mao { position:absolute; left:360px; top:110px; font-size:110px; }
+.premio { position:absolute; right:-60px; top:-60px; font:700 44px/1 "Fredoka"; color:#2B2340; background:#FFD21F; border:6px solid #2B2340; border-radius:20px; padding:12px 20px; transform:rotate(8deg); white-space:nowrap; }
+
+/* Comentários */
+.coment { background:#fff; border-radius:34px; border:6px solid #2B2340; padding:26px 30px 24px; box-shadow:0 14px 0 rgba(0,0,0,.25); font-family:"Fredoka"; color:#2B2340; }
+.cm-top { font:600 46px/1 "Fredoka"; display:flex; gap:16px; align-items:center; margin-bottom:12px; }
+.cm-top span { color:#8A8FA8; }
+.cm-x { margin-left:auto; }
+.cm-l { display:flex; align-items:center; gap:20px; padding:14px 10px; border-radius:20px; }
+.cm-eu { background:#FFF3B0; }
+.cm-av { width:74px; height:74px; border-radius:50%; border:5px solid #2B2340; flex:none; }
+.cm-n { font:600 30px/1 "Fredoka"; color:#8A8FA8; }
+.cm-t { font:700 46px/1.15 "Fredoka"; }
+.cm-lk { margin-left:auto; font:600 34px/1 "Fredoka"; color:#E8403A; }
+.cm-in { margin-top:14px; border:5px solid #C9CDE0; border-radius:40px; padding:16px 26px; font:600 40px/1 "Fredoka"; color:#2B2340; display:flex; }
+.cm-env { margin-left:auto; color:#3D7BE0; }
+
+/* Teclado de celular (painel de comentários) */
+.teclado { width:100%; height:100%; background:#D3D6DE; padding:26px 10px 0; border-top:4px solid #B8BCC8; }
+.tc-l { display:flex; justify-content:center; gap:10px; margin-bottom:16px; }
+.tc-k { width:92px; height:104px; border-radius:14px; background:#fff; color:#2B2340; font:600 46px/104px "Fredoka"; text-align:center; box-shadow:0 4px 0 #9CA0AE; }
+.tc-esp { width:520px; font-size:36px; color:#8A8FA8; }
+
+/* Celular grande com like */
+.cel { width:100%; height:100%; background:#2B2F4A; border:10px solid #2B2340; border-radius:56px; padding:22px 16px; box-shadow:0 14px 0 rgba(0,0,0,.3); }
+.cel-tela { position:relative; width:100%; height:100%; border-radius:32px; overflow:hidden; }
+.cel-video { position:absolute; left:8%; right:8%; top:10%; height:46%; border-radius:22px; background:linear-gradient(135deg,#FFD21F,#FF7AB8); border:6px solid #2B2340; display:flex; align-items:center; justify-content:center; }
+.cel-play { font-size:90px; color:#fff; -webkit-text-stroke:6px #2B2340; paint-order:stroke fill; }
+.cel-like { position:absolute; left:50%; bottom:9%; transform:translateX(-50%); display:flex; align-items:center; gap:14px; background:#fff; border:7px solid #2B2340; border-radius:60px; padding:10px 34px; box-shadow:0 8px 0 #2B2340; }
+.cel-like span { font-size:96px; line-height:1; }
+.cel-like b { font:700 64px/1 "Fredoka"; color:#2B2340; }
+/* Relógio 0:10 */
+.relogio { position:relative; width:100%; padding-top:18%; }
+.rel-sino { position:absolute; top:0; width:34%; height:30%; background:#E8403A; border:8px solid #2B2340; border-radius:50% 50% 10px 10px; }
+.rel-sino.e { left:2%; transform:rotate(-20deg); } .rel-sino.d { right:2%; transform:rotate(20deg); }
+.rel-vis { position:relative; background:#E8403A; border:10px solid #2B2340; border-radius:40px; padding:22px 0; text-align:center; font:700 120px/1 "IBM Plex Mono"; color:#FFE3E0; box-shadow:inset 0 0 0 14px #B92D28, 0 12px 0 rgba(0,0,0,.3); }
+/* Gelo */
+.gelo { position:relative; width:100%; height:100%; background:linear-gradient(160deg,rgba(190,240,255,.72),rgba(110,200,255,.55)); box-shadow:inset 0 0 120px 40px rgba(255,255,255,.85); }
+.gelo span { position:absolute; font-size:170px; }
+.gelo span:nth-child(1) { left:30px; top:60px; } .gelo span:nth-child(2) { right:30px; top:200px; }
+.gelo span:nth-child(3) { left:60px; bottom:240px; } .gelo span:nth-child(4) { right:50px; bottom:120px; }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="65.78" data-width="1080" data-height="1920">
+<div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="1.58" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="g-gigante" data-composition-id="g-gigante" data-composition-src="compositions/g-gigante.html" data-start="1.58" data-duration="2.492" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="mia1" data-composition-id="mia1" data-composition-src="compositions/mia1.html" data-start="4.072" data-duration="0.72" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="sumiu" data-composition-id="sumiu" data-composition-src="compositions/sumiu.html" data-start="4.792" data-duration="1.32" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="mia2" data-composition-id="mia2" data-composition-src="compositions/mia2.html" data-start="6.112" data-duration="0.804" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="eu-nao" data-composition-id="eu-nao" data-composition-src="compositions/eu-nao.html" data-start="6.916" data-duration="0.84" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="nunca" data-composition-id="nunca" data-composition-src="compositions/nunca.html" data-start="7.756" data-duration="1.964" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="toquei" data-composition-id="toquei" data-composition-src="compositions/toquei.html" data-start="9.72" data-duration="1.06" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="uma-vez" data-composition-id="uma-vez" data-composition-src="compositions/uma-vez.html" data-start="10.78" data-duration="1.849" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="ta-bom" data-composition-id="ta-bom" data-composition-src="compositions/ta-bom.html" data-start="12.629" data-duration="0.92" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="nao-roubei" data-composition-id="nao-roubei" data-composition-src="compositions/nao-roubei.html" data-start="13.549" data-duration="2.207" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="quem" data-composition-id="quem" data-composition-src="compositions/quem.html" data-start="15.756" data-duration="1.192" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="16.948" data-duration="1.662" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="por-favor" data-composition-id="por-favor" data-composition-src="compositions/por-favor.html" data-start="18.61" data-duration="0.72" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="nunca-perco" data-composition-id="nunca-perco" data-composition-src="compositions/nunca-perco.html" data-start="19.33" data-duration="1.398" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="carro3d" data-composition-id="carro3d" data-composition-src="compositions/carro3d.html" data-start="20.728" data-duration="1.324" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="e-tenho" data-composition-id="e-tenho" data-composition-src="compositions/e-tenho.html" data-start="22.052" data-duration="0.76" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="amigos" data-composition-id="amigos" data-composition-src="compositions/amigos.html" data-start="22.812" data-duration="0.909" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="balao3d" data-composition-id="balao3d" data-composition-src="compositions/balao3d.html" data-start="23.721" data-duration="1.63" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="25.351" data-duration="1.378" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="fui-eu" data-composition-id="fui-eu" data-composition-src="compositions/fui-eu.html" data-start="26.729" data-duration="1.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="ladrao" data-composition-id="ladrao" data-composition-src="compositions/ladrao.html" data-start="27.729" data-duration="1.702" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="hein" data-composition-id="hein" data-composition-src="compositions/hein.html" data-start="29.431" data-duration="1.378" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="ajudar" data-composition-id="ajudar" data-composition-src="compositions/ajudar.html" data-start="30.809" data-duration="1.458" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="entrou" data-composition-id="entrou" data-composition-src="compositions/entrou.html" data-start="32.267" data-duration="0.46" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="ops-mae" data-composition-id="ops-mae" data-composition-src="compositions/ops-mae.html" data-start="32.727" data-duration="1.186" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="rewind-" data-composition-id="rewind-" data-composition-src="compositions/rewind-.html" data-start="33.913" data-duration="1.02" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="licao" data-composition-id="licao" data-composition-src="compositions/licao.html" data-start="34.933" data-duration="1.572" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="sim" data-composition-id="sim" data-composition-src="compositions/sim.html" data-start="36.505" data-duration="0.678" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="casa3d" data-composition-id="casa3d" data-composition-src="compositions/casa3d.html" data-start="37.183" data-duration="1.505" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="dentes" data-composition-id="dentes" data-composition-src="compositions/dentes.html" data-start="38.688" data-duration="1.22" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="dentes2" data-composition-id="dentes2" data-composition-src="compositions/dentes2.html" data-start="39.908" data-duration="1.448" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="todo0" data-composition-id="todo0" data-composition-src="compositions/todo0.html" data-start="41.356" data-duration="0.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="todo1" data-composition-id="todo1" data-composition-src="compositions/todo1.html" data-start="41.856" data-duration="0.86" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="todo2" data-composition-id="todo2" data-composition-src="compositions/todo2.html" data-start="42.716" data-duration="0.577" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="mapa3d" data-composition-id="mapa3d" data-composition-src="compositions/mapa3d.html" data-start="43.293" data-duration="1.664" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="mia3" data-composition-id="mia3" data-composition-src="compositions/mia3.html" data-start="44.957" data-duration="0.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="gosta" data-composition-id="gosta" data-composition-src="compositions/gosta.html" data-start="45.557" data-duration="1.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="que" data-composition-id="que" data-composition-src="compositions/que.html" data-start="46.557" data-duration="1.18" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="so-amigos" data-composition-id="so-amigos" data-composition-src="compositions/so-amigos.html" data-start="47.737" data-duration="1.276" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="lua3d" data-composition-id="lua3d" data-composition-src="compositions/lua3d.html" data-start="49.013" data-duration="1.806" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="bem" data-composition-id="bem" data-composition-src="compositions/bem.html" data-start="50.819" data-duration="0.48" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="procurei" data-composition-id="procurei" data-composition-src="compositions/procurei.html" data-start="51.299" data-duration="2.515" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="espera" data-composition-id="espera" data-composition-src="compositions/espera.html" data-start="53.814" data-duration="0.42" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="voce" data-composition-id="voce" data-composition-src="compositions/voce.html" data-start="54.234" data-duration="0.932" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="cai3d" data-composition-id="cai3d" data-composition-src="compositions/cai3d.html" data-start="55.166" data-duration="1.955" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="estava" data-composition-id="estava" data-composition-src="compositions/estava.html" data-start="57.121" data-duration="0.64" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="prova1" data-composition-id="prova1" data-composition-src="compositions/prova1.html" data-start="57.761" data-duration="0.68" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="prova2" data-composition-id="prova2" data-composition-src="compositions/prova2.html" data-start="58.441" data-duration="0.787" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="volta" data-composition-id="volta" data-composition-src="compositions/volta.html" data-start="59.228" data-duration="1.003" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="comenta" data-composition-id="comenta" data-composition-src="compositions/comenta.html" data-start="60.231" data-duration="2.647" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="final" data-composition-id="final" data-composition-src="compositions/final.html" data-start="62.878" data-duration="2.202" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html" data-start="0" data-duration="65.78" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:40"></div>
+<div id="rewind" data-composition-id="rewind" data-composition-src="compositions/rewind.html" data-start="65.08" data-duration="0.7" data-track-index="3" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:70"></div>
+<audio id="narracao" src="assets/voice/narracao.mp3" data-start="0" data-duration="65.78" data-track-index="4" data-volume="1"></audio>
+<audio id="musica" src="assets/audio/musica.mp3" data-start="0" data-duration="65.78" data-track-index="5" data-timeline-role="music" data-volume="1"></audio>
+<audio id="efeitos" src="assets/audio/efeitos.mp3" data-start="0" data-duration="65.78" data-track-index="6" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = gsap.timeline({ paused: true });
+</script>
+</body>
+</html>

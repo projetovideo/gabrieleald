@@ -1,0 +1,239 @@
+[
+ {
+  "id": "l01",
+  "papel": "narrador",
+  "texto": "What if every time Mom said NO… the lava ROSE?",
+  "pausa": 0.35
+ },
+ {
+  "id": "l02",
+  "papel": "rewind",
+  "texto": "Mom, five more minutes? Please?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l03",
+  "papel": "mom",
+  "texto": "NO.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l04",
+  "papel": "narrador",
+  "texto": "In the game, the lava jumped a floor.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l05",
+  "papel": "mia",
+  "texto": "Rewind! The lava's coming UP!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l06",
+  "papel": "oops",
+  "texto": "Oops. I linked the lava to your mom's voice.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l07",
+  "papel": "narrador",
+  "texto": "No means up. Yes means down.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l08",
+  "papel": "rewind",
+  "texto": "Easy. Just don't ask her anything.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l09",
+  "papel": "narrador",
+  "texto": "But Dad was hungry.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l10",
+  "papel": "dad",
+  "texto": "Honey, can we order pizza?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l11",
+  "papel": "mom",
+  "texto": "No.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l12",
+  "papel": "narrador",
+  "texto": "Five floors.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l13",
+  "papel": "dad",
+  "texto": "Extra cheese?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l14",
+  "papel": "mom",
+  "texto": "NO! Absolutely not!",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l15",
+  "papel": "narrador",
+  "texto": "Twenty floors. The whole server ran upstairs.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l16",
+  "papel": "dad",
+  "texto": "Can I at least have a snack?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l17",
+  "papel": "mom",
+  "texto": "No, no, NO!",
+  "pausa": 0.35
+ },
+ {
+  "id": "l18",
+  "papel": "narrador",
+  "texto": "Ninety-nine floors. And Mia was on the last one.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l19",
+  "papel": "mia",
+  "texto": "Somebody DO something!",
+  "pausa": 0.4
+ },
+ {
+  "id": "l20",
+  "papel": "rewind",
+  "texto": "I need a YES.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l21",
+  "papel": "narrador",
+  "texto": "But Mom never says yes.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l22",
+  "papel": "narrador",
+  "texto": "So you asked the RIGHT questions.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l23",
+  "papel": "rewind",
+  "texto": "Mom, can I clean my room?",
+  "pausa": 0.4
+ },
+ {
+  "id": "l24",
+  "papel": "mom",
+  "texto": "…Yes?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l25",
+  "papel": "narrador",
+  "texto": "Ten floors down.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l26",
+  "papel": "rewind",
+  "texto": "Can I do my homework? Early?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l27",
+  "papel": "mom",
+  "texto": "YES!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l28",
+  "papel": "rewind",
+  "texto": "Can I go to bed at seven?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l29",
+  "papel": "mom",
+  "texto": "Yes! Yes! YES!",
+  "pausa": 0.35
+ },
+ {
+  "id": "l30",
+  "papel": "narrador",
+  "texto": "The lava drained. Mia was saved.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l31",
+  "papel": "mia",
+  "texto": "You guys are SO weird.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l32",
+  "papel": "narrador",
+  "texto": "Then Dad tried again.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l33",
+  "papel": "dad",
+  "texto": "Pizza?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l34",
+  "papel": "mom",
+  "texto": "Yes.",
+  "pausa": 0.4
+ },
+ {
+  "id": "l35",
+  "papel": "dad",
+  "texto": "Huh. Beginner's luck.",
+  "pausa": 0.45
+ },
+ {
+  "id": "l36",
+  "papel": "narrador",
+  "texto": "And you? Room. Homework. Bed at seven.",
+  "pausa": 0.6
+ },
+ {
+  "id": "l37",
+  "papel": "narrador",
+  "texto": "Comment NO if your mom says it every day!",
+  "pausa": 0.35
+ },
+ {
+  "id": "l38",
+  "papel": "rewind",
+  "texto": "Mom… five more minutes?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l39",
+  "papel": "mom",
+  "texto": "NO.",
+  "pausa": 0.2
+ }
+]

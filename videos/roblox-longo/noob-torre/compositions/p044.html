@@ -1,0 +1,20 @@
+<template>
+<style>
+#p044 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p044" data-composition-id="p044" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p044-palco"><div class="pulo" id="p044-pulo"><div class="mov" id="p044-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#151C46"/></svg></div>
+<div id="p044-obj1" class="clip peca" data-start="0.0" data-duration="1.499" data-track-index="1" style="z-index:8;left:700.0px;top:240px;width:520px;height:520px;"><div id="p044-obj1-in" class="in"><div style="width:100%;height:100%;border-radius:40px;background:rgba(21,28,70,.92);border:12px solid #fff;box-shadow:0 14px 0 rgba(0,0,0,.35);padding:50px;box-sizing:border-box"></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p044-mov",{scale:1,x:0},{scale:1.0,x:0,duration:1.499,ease:"none"},0);
+tl.fromTo("#p044-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+window.__timelines = window.__timelines || {};
+window.__timelines["p044"] = tl;
+})();
+</script>
+</template>

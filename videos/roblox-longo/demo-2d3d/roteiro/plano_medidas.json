@@ -1,0 +1,10 @@
+{
+ "planos": 5,
+ "cortes_min": 15.8,
+ "plano_mediano_s": 3.03,
+ "corte_na_palavra_pct": 0,
+ "avisos": [
+  "cortes/min 15.8 (referência ~30)",
+  "só 0% dos cortes na palavra (alvo ≥ 55%)"
+ ]
+}

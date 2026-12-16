@@ -1,0 +1,28 @@
+# DDU3CQE9BBU
+
+- ` 0.00– 2.22` What if your dad became the noob king?
+- ` 3.16– 6.02` Dad, you have to change your avatar!
+- ` 6.80– 7.06` Nope!
+- ` 7.52– 9.58` Yellow head, blue shirt, green legs.
+- ` 9.98–10.36` Classic!
+- `10.96–11.50` Day 1!
+- `12.00–15.20` Dad can't even jump, but every noob in the server follows him!
+- `15.50–15.96` Day 2.
+- `16.42–18.10` A golden crown drops from the sky.
+- `18.52–19.02` Noob king!
+- `19.56–20.16` Day 3!
+- `20.56–22.32` One million noobs join his army!
+- `22.78–23.52` Day 4!
+- `23.94–26.56` They take over every obby in every server!
+- `26.94–29.22` Everyone who subscribes joins the noob army!
+- `30.02–31.04` Day 5.
+- `31.68–33.58` The king points at you.
+- `34.14–36.28` Kneel before the noob king!
+- `36.84–37.68` Dad, no!
+- `38.02–40.46` I spent all my robux on this skin!
+- `40.90–42.64` One bonk with the royal scepter.
+- `43.06–44.76` And your skin is a noob now.
+- `46.40–47.72` My robux!
+- `48.22–49.98` Now, who knows how to jump?
+- `50.60–52.42` Comment noob if your dad's a noob too!
+- `52.84–54.76` Wait, which button goes back?

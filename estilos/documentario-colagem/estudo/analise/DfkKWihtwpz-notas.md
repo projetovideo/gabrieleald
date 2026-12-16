@@ -1,0 +1,43 @@
+# DfkKWihtwpz (moka) — notas visuais
+- 0-4s: PERGUNTA-TÍTULO fixa no topo (y≈0,1) em branco bold, 2 linhas: "Why does every Italian home have a moka pot?" — fica até ~5 s, inclusive sobre o objeto.
+- 0-1s apresentador (jaqueta verde, mesmo cenário) → 2s objeto recortado (moka) com zoom-in até o logo ("a little man with a mustache") em 4 s.
+- 5-8s: comparação: máquina de espresso vs moka, dois copos (expresso real x moka) lado a lado.
+- 9-11s: vídeo real da moka no fogão (cor, quente).
+- 12-14s: vídeo P&B de arquivo (italiana na cozinha).
+- 15-18s apresentador: "This is Episode 98 and today at the moka pot" (formato de série com número de episódio).
+- 19-24s: homem P&B recortado (foto antiga) + MALA marrom EM COR (cor seletiva); ano "1918" pequeno no canto sup. dir.; rótulo do nome digitando "Alfonso Bialetti" acima do ano.
+- 24-27s: a mala ABRE e de dentro aparecem fotos de arquivo (P&B) — objeto como portal de imagens.
+- 28-31s: homem recortado ao lado de máquina a vapor de café (escala: objeto gigante, pessoa pequena), vapor animado.
+- 34-38s: máquina gigante, homem pequeno, mini fogão pequeno → contraste de escala "kitchen counter?".
+- 39-41s: cartaz antigo (Lessiveuse) em cor, levemente inclinado; 42-45s: DESENHO DE PATENTE (papel bege, traço) sobreposto, zoom, setas do fluxo "up the pipe".
+- 46-47s: foto real da caldeira em moldura (foto impressa).
+## 48-95 s
+- 50-55s: DIAGRAMA EM CORTE (desenho técnico colorido em papel bege): água sobe, café passa pelo funil e sai no topo — animado em sincronia com "boiling water / up through / and out a pipe". Papel entra deslizando da direita sobre o desenho anterior.
+- 56s: vídeo real (café subindo dentro da moka).
+- 57-59s: produto recortado + ficha no canto sup. esq. ("1933" / "Moka Express"); zoom no rótulo, nome do produto com destaque amarelo sobre o objeto.
+- 60-61s: boneco + mini fogão (cena de papel).
+- 64-68s: BONECOS DE PAPELÃO: rosto = foto antiga P&B, corpo = recorte chapado (roupa lisa); diorama de feira com bancas de panelas; entram de lado deslizando.
+- 70-76s: fotos de arquivo P&B em faixa central; ano "1943" pequeno no canto sup. esq.; segunda foto desliza da direita sobre a primeira.
+- 77-79s: bonecos de papelão de costas (soldados) — rótulo pequeno de idade "20 years old" ao lado do personagem.
+- 80-85s: DIORAMA com luz quente lateral: homem cavando, vaso enterrado no chão em corte (vista em corte da terra!) — luz de lamparina, sombras.
+- 86-88s: vagão de trem (madeira) — bonecos dentro.
+- 89-95s: interior com janela (luz), porta abre com luz quente entrando, personagens de papelão voltam (reencontro).
+## 96-143 s
+- 96-99s: diorama de papelão (fundo laranja quente, luz única), 2 bonecos se abraçam — movimento simples de "dobradiça" (inclinar/aproximar).
+- 103-107s: campo de terra visto de cima (buracos), bonecos cavando, objeto surgindo.
+- 108-109s: foto P&B real colorizada levemente (homem com a moka) em moldura.
+- 110-113s: boneco + moka EM ESCALA GIGANTE (exagero de escala), quadro/foto na parede ao fundo.
+- 115-117s: mesa de oficina, bonecos, objetos sumindo até restar só o pote do pai (subtração).
+- 118-119s: fotos de cozinhas (antiga P&B → colorida azulejos) com a moka composta — mesmo objeto, contextos que mudam (montagem de passagem de tempo).
+- 122-124s: desenho técnico (patente 1948) + manômetro recortado grande; ponteiro gira.
+- 125-127s: vídeo real de espresso + rótulo pequeno "Crema" aparecendo ao lado do detalhe.
+- 131-133s: foto P&B em faixa com bordas desfocadas (vinheta forte).
+- 134-139s: foto colorida (retrato) com moldura; ficha "1953" canto sup. esq.; um DESENHO DE LINHA (caricatura do logo) se desenha sobre o rosto e vira o mascote → o mascote substitui a foto.
+- 140-143s: TV antiga (moldura arredondada) com desenho animado P&B dentro (Carosello).
+## 144-166 s
+- 144-148s: TV antiga desliza para fora pela esquerda e entra outra (troca horizontal).
+- 149-151s: produto isolado no centro, sem movimento além de push-in lento (respiro antes do número).
+- 152-153s: MULTIPLICAÇÃO: grade de mokas se repete e a câmera recua até virar textura ("4 million.") — número grande = zoom-out em grade.
+- 156-160s: anúncio antigo (foto em moldura) → vídeo real de café em close substitui (wipe lateral).
+- 161-162s: callback ao vídeo P&B do início (bar).
+- 163-166s: FINAL EMOCIONAL: diorama de papelão (pai e filho à mesa com fogão), vapor sobe da moka, push-in lento; termina na última palavra ("came home.").

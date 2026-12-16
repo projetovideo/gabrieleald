@@ -1,0 +1,1676 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "This elevator has one rule.",
+"pausa": 0.3
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "Never press the red button.",
+"pausa": 0.3
+},
+{
+"id": "l003",
+"papel": "elevator",
+"texto": "Red button pressed.",
+"pausa": 0.3
+},
+{
+"id": "l004",
+"papel": "mia",
+"texto": "WHO pressed it?!",
+"pausa": 0.3
+},
+{
+"id": "l005",
+"papel": "oops",
+"texto": "Not me! For once, not me!",
+"pausa": 0.3
+},
+{
+"id": "l006",
+"papel": "narrador",
+"texto": "Five players got in.",
+"pausa": 0.3
+},
+{
+"id": "l007",
+"papel": "narrador",
+"texto": "But the sign says... six.",
+"pausa": 0.3
+},
+{
+"id": "l008",
+"papel": "narrador",
+"texto": "Somebody else is in here.",
+"pausa": 0.3
+},
+{
+"id": "l009",
+"papel": "elevator",
+"texto": "Going up. Have a terrible day.",
+"pausa": 0.3
+},
+{
+"id": "l010",
+"papel": "narrador",
+"texto": "One hundred floors. Five cables.",
+"pausa": 0.3
+},
+{
+"id": "l011",
+"papel": "narrador",
+"texto": "And on every floor... one cable snaps.",
+"pausa": 0.6
+},
+{
+"id": "l012",
+"papel": "day",
+"texto": "Floor seven!",
+"pausa": 0.3
+},
+{
+"id": "l013",
+"papel": "narrador",
+"texto": "The doors opened. A kitchen.",
+"pausa": 0.3
+},
+{
+"id": "l014",
+"papel": "narrador",
+"texto": "A normal kitchen.",
+"pausa": 0.3
+},
+{
+"id": "l015",
+"papel": "narrador",
+"texto": "Except the spoon was bigger than the elevator.",
+"pausa": 0.3
+},
+{
+"id": "l016",
+"papel": "mia",
+"texto": "Why is everything so big?",
+"pausa": 0.3
+},
+{
+"id": "l017",
+"papel": "rewind",
+"texto": "It's not big. We're TINY!",
+"pausa": 0.3
+},
+{
+"id": "l018",
+"papel": "narrador",
+"texto": "And then, the floor purred.",
+"pausa": 0.3
+},
+{
+"id": "l019",
+"papel": "narrador",
+"texto": "Floors don't purr.",
+"pausa": 0.3
+},
+{
+"id": "l020",
+"papel": "narrador",
+"texto": "Cats do.",
+"pausa": 0.3
+},
+{
+"id": "l021",
+"papel": "narrador",
+"texto": "Princess Fluffy. Weight: nine thousand pounds.",
+"pausa": 0.3
+},
+{
+"id": "l022",
+"papel": "granny",
+"texto": "Here, kitty kitty!",
+"pausa": 0.3
+},
+{
+"id": "l023",
+"papel": "mia",
+"texto": "Granny, NO!",
+"pausa": 0.3
+},
+{
+"id": "l024",
+"papel": "narrador",
+"texto": "The cat didn't look at Granny.",
+"pausa": 0.3
+},
+{
+"id": "l025",
+"papel": "narrador",
+"texto": "The cat looked at Oops.",
+"pausa": 0.3
+},
+{
+"id": "l026",
+"papel": "narrador",
+"texto": "Oops was holding a tuna sandwich.",
+"pausa": 0.3
+},
+{
+"id": "l027",
+"papel": "glitch",
+"texto": "Drop the sandwich!",
+"pausa": 0.3
+},
+{
+"id": "l028",
+"papel": "oops",
+"texto": "But I'm hungry!",
+"pausa": 0.3
+},
+{
+"id": "l029",
+"papel": "narrador",
+"texto": "So was the cat.",
+"pausa": 0.3
+},
+{
+"id": "l030",
+"papel": "narrador",
+"texto": "Run!",
+"pausa": 0.3
+},
+{
+"id": "l031",
+"papel": "narrador",
+"texto": "Past the toaster. Under the spoon. Over the butter.",
+"pausa": 0.3
+},
+{
+"id": "l032",
+"papel": "narrador",
+"texto": "Never run over butter.",
+"pausa": 0.3
+},
+{
+"id": "l033",
+"papel": "narrador",
+"texto": "Wheee! Splat.",
+"pausa": 0.3
+},
+{
+"id": "l034",
+"papel": "narrador",
+"texto": "They were cornered. One giant paw went up.",
+"pausa": 0.3
+},
+{
+"id": "l035",
+"papel": "mia",
+"texto": "Rewind! Use your power!",
+"pausa": 0.3
+},
+{
+"id": "l036",
+"papel": "narrador",
+"texto": "Rewind can turn back time. Ten whole minutes.",
+"pausa": 0.3
+},
+{
+"id": "l037",
+"papel": "rewind",
+"texto": "I only get ONE a day!",
+"pausa": 0.3
+},
+{
+"id": "l038",
+"papel": "narrador",
+"texto": "The paw came down...",
+"pausa": 0.3
+},
+{
+"id": "l039",
+"papel": "narrador",
+"texto": "And then, something rolled off the top shelf.",
+"pausa": 0.3
+},
+{
+"id": "l040",
+"papel": "narrador",
+"texto": "A giant ball of yarn.",
+"pausa": 0.3
+},
+{
+"id": "l041",
+"papel": "narrador",
+"texto": "The cat forgot they existed.",
+"pausa": 0.3
+},
+{
+"id": "l042",
+"papel": "narrador",
+"texto": "Cats.",
+"pausa": 0.3
+},
+{
+"id": "l043",
+"papel": "narrador",
+"texto": "They ran back to the elevator.",
+"pausa": 0.3
+},
+{
+"id": "l044",
+"papel": "rewind",
+"texto": "Who threw that yarn?",
+"pausa": 0.3
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "Nobody answered.",
+"pausa": 0.3
+},
+{
+"id": "l046",
+"papel": "narrador",
+"texto": "Because nobody threw it.",
+"pausa": 0.3
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "Snap! Four cables left.",
+"pausa": 0.6
+},
+{
+"id": "l048",
+"papel": "day",
+"texto": "Floor twenty-three!",
+"pausa": 0.3
+},
+{
+"id": "l049",
+"papel": "narrador",
+"texto": "A toy store. At night.",
+"pausa": 0.3
+},
+{
+"id": "l050",
+"papel": "narrador",
+"texto": "And in the middle, one robot with one big eye.",
+"pausa": 0.3
+},
+{
+"id": "l051",
+"papel": "seeker",
+"texto": "I am the Seeker. I count to ten.",
+"pausa": 0.3
+},
+{
+"id": "l052",
+"papel": "seeker",
+"texto": "One. Two. TEN!",
+"pausa": 0.3
+},
+{
+"id": "l053",
+"papel": "glitch",
+"texto": "That's CHEATING!",
+"pausa": 0.3
+},
+{
+"id": "l054",
+"papel": "narrador",
+"texto": "Everybody hide!",
+"pausa": 0.3
+},
+{
+"id": "l055",
+"papel": "narrador",
+"texto": "Mia hid behind a teddy bear.",
+"pausa": 0.3
+},
+{
+"id": "l056",
+"papel": "narrador",
+"texto": "Glitch pretended to be a lamp.",
+"pausa": 0.3
+},
+{
+"id": "l057",
+"papel": "narrador",
+"texto": "Granny sat on a shelf, with a price tag.",
+"pausa": 0.3
+},
+{
+"id": "l058",
+"papel": "granny",
+"texto": "Ninety-nine cents? How rude!",
+"pausa": 0.3
+},
+{
+"id": "l059",
+"papel": "narrador",
+"texto": "Oops covered his own eyes.",
+"pausa": 0.3
+},
+{
+"id": "l060",
+"papel": "oops",
+"texto": "If I can't see him, he can't see me.",
+"pausa": 0.3
+},
+{
+"id": "l061",
+"papel": "narrador",
+"texto": "And Rewind found the perfect box.",
+"pausa": 0.3
+},
+{
+"id": "l062",
+"papel": "narrador",
+"texto": "But there was a note on it.",
+"pausa": 0.3
+},
+{
+"id": "l063",
+"papel": "narrador",
+"texto": "Not the boks.",
+"pausa": 0.3
+},
+{
+"id": "l064",
+"papel": "mia",
+"texto": "Who can't spell box?",
+"pausa": 0.3
+},
+{
+"id": "l065",
+"papel": "glitch",
+"texto": "Rewind can't spell box.",
+"pausa": 0.3
+},
+{
+"id": "l066",
+"papel": "rewind",
+"texto": "I didn't write that!",
+"pausa": 0.3
+},
+{
+"id": "l067",
+"papel": "narrador",
+"texto": "He jumped behind the curtain instead.",
+"pausa": 0.3
+},
+{
+"id": "l068",
+"papel": "narrador",
+"texto": "One second later... CRUNCH!",
+"pausa": 0.3
+},
+{
+"id": "l069",
+"papel": "narrador",
+"texto": "The Seeker sat on the box.",
+"pausa": 0.3
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "Flat. Like a pancake.",
+"pausa": 0.3
+},
+{
+"id": "l071",
+"papel": "narrador",
+"texto": "Somebody just saved him. Again.",
+"pausa": 0.3
+},
+{
+"id": "l072",
+"papel": "seeker",
+"texto": "I found you. I found you. I found the lamp.",
+"pausa": 0.3
+},
+{
+"id": "l073",
+"papel": "granny",
+"texto": "Good game! Now it's YOUR turn to hide.",
+"pausa": 0.3
+},
+{
+"id": "l074",
+"papel": "seeker",
+"texto": "Really? Nobody ever lets me hide!",
+"pausa": 0.3
+},
+{
+"id": "l075",
+"papel": "narrador",
+"texto": "The Seeker ran away, very happy.",
+"pausa": 0.3
+},
+{
+"id": "l076",
+"papel": "narrador",
+"texto": "Granny counted to ten.",
+"pausa": 0.3
+},
+{
+"id": "l077",
+"papel": "narrador",
+"texto": "And then they just... left.",
+"pausa": 0.3
+},
+{
+"id": "l078",
+"papel": "elevator",
+"texto": "Doors closing. That was mean.",
+"pausa": 0.3
+},
+{
+"id": "l079",
+"papel": "narrador",
+"texto": "Snap! Three cables left.",
+"pausa": 0.6
+},
+{
+"id": "l080",
+"papel": "day",
+"texto": "Floor forty!",
+"pausa": 0.3
+},
+{
+"id": "l081",
+"papel": "narrador",
+"texto": "This floor had one sign.",
+"pausa": 0.3
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "Do not laugh.",
+"pausa": 0.3
+},
+{
+"id": "l083",
+"papel": "glitch",
+"texto": "Easy. I never laugh.",
+"pausa": 0.3
+},
+{
+"id": "l084",
+"papel": "narrador",
+"texto": "Because on floor forty, every laugh makes your head grow.",
+"pausa": 0.3
+},
+{
+"id": "l085",
+"papel": "narrador",
+"texto": "You can play too. If you laugh, you lose.",
+"pausa": 0.3
+},
+{
+"id": "l086",
+"papel": "narrador",
+"texto": "Oops walked in. And slipped on a banana.",
+"pausa": 0.3
+},
+{
+"id": "l087",
+"papel": "mia",
+"texto": "Ha ha ha ha!",
+"pausa": 0.3
+},
+{
+"id": "l088",
+"papel": "narrador",
+"texto": "Pop! Mia's head got bigger.",
+"pausa": 0.3
+},
+{
+"id": "l089",
+"papel": "oops",
+"texto": "Your head is a watermelon!",
+"pausa": 0.3
+},
+{
+"id": "l090",
+"papel": "narrador",
+"texto": "Pop! So was his.",
+"pausa": 0.3
+},
+{
+"id": "l091",
+"papel": "granny",
+"texto": "Why did the noob bring a ladder?",
+"pausa": 0.3
+},
+{
+"id": "l092",
+"papel": "glitch",
+"texto": "Don't say it.",
+"pausa": 0.3
+},
+{
+"id": "l093",
+"papel": "granny",
+"texto": "To get to the next LEVEL!",
+"pausa": 0.3
+},
+{
+"id": "l094",
+"papel": "narrador",
+"texto": "Glitch tried to hold it in.",
+"pausa": 0.3
+},
+{
+"id": "l095",
+"papel": "narrador",
+"texto": "He held it for one second. Two seconds.",
+"pausa": 0.3
+},
+{
+"id": "l096",
+"papel": "glitch",
+"texto": "Pfff... HA HA HA!",
+"pausa": 0.3
+},
+{
+"id": "l097",
+"papel": "narrador",
+"texto": "POP! Bigger than a car.",
+"pausa": 0.3
+},
+{
+"id": "l098",
+"papel": "narrador",
+"texto": "Now everybody was laughing.",
+"pausa": 0.3
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "And nobody fit through the elevator door.",
+"pausa": 0.3
+},
+{
+"id": "l100",
+"papel": "elevator",
+"texto": "Doors closing in five seconds.",
+"pausa": 0.3
+},
+{
+"id": "l101",
+"papel": "mia",
+"texto": "We're stuck outside!",
+"pausa": 0.3
+},
+{
+"id": "l102",
+"papel": "narrador",
+"texto": "All five of them. Outside.",
+"pausa": 0.3
+},
+{
+"id": "l103",
+"papel": "narrador",
+"texto": "The elevator was empty.",
+"pausa": 0.3
+},
+{
+"id": "l104",
+"papel": "narrador",
+"texto": "Four. Three. Two.",
+"pausa": 0.3
+},
+{
+"id": "l105",
+"papel": "narrador",
+"texto": "And then, inside the empty elevator...",
+"pausa": 0.3
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "somebody pressed OPEN.",
+"pausa": 0.7
+},
+{
+"id": "l107",
+"papel": "narrador",
+"texto": "Nobody laughed anymore.",
+"pausa": 0.3
+},
+{
+"id": "l108",
+"papel": "narrador",
+"texto": "And nothing shrinks a big head like being scared.",
+"pausa": 0.3
+},
+{
+"id": "l109",
+"papel": "narrador",
+"texto": "Pop. Pop. Pop. Pop. Pop.",
+"pausa": 0.3
+},
+{
+"id": "l110",
+"papel": "narrador",
+"texto": "Snap! Two cables left.",
+"pausa": 0.6
+},
+{
+"id": "l111",
+"papel": "rewind",
+"texto": "Emergency meeting!",
+"pausa": 0.3
+},
+{
+"id": "l112",
+"papel": "narrador",
+"texto": "Somebody threw the yarn.",
+"pausa": 0.3
+},
+{
+"id": "l113",
+"papel": "narrador",
+"texto": "Somebody wrote the note.",
+"pausa": 0.3
+},
+{
+"id": "l114",
+"papel": "narrador",
+"texto": "Somebody pressed open.",
+"pausa": 0.3
+},
+{
+"id": "l115",
+"papel": "mia",
+"texto": "One of us is lying.",
+"pausa": 0.3
+},
+{
+"id": "l116",
+"papel": "narrador",
+"texto": "Everybody looked at Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l117",
+"papel": "glitch",
+"texto": "Why does everybody always look at ME?!",
+"pausa": 0.3
+},
+{
+"id": "l118",
+"papel": "mia",
+"texto": "Your name is Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l119",
+"papel": "narrador",
+"texto": "They voted.",
+"pausa": 0.3
+},
+{
+"id": "l120",
+"papel": "narrador",
+"texto": "Two votes for Glitch. Two votes for Oops.",
+"pausa": 0.3
+},
+{
+"id": "l121",
+"papel": "narrador",
+"texto": "Granny voted for the cat.",
+"pausa": 0.3
+},
+{
+"id": "l122",
+"papel": "elevator",
+"texto": "Passengers: six.",
+"pausa": 0.3
+},
+{
+"id": "l123",
+"papel": "narrador",
+"texto": "Rewind counted again.",
+"pausa": 0.3
+},
+{
+"id": "l124",
+"papel": "narrador",
+"texto": "Mia. Oops. Glitch. Granny. Me.",
+"pausa": 0.3
+},
+{
+"id": "l125",
+"papel": "rewind",
+"texto": "That's five!",
+"pausa": 0.3
+},
+{
+"id": "l126",
+"papel": "narrador",
+"texto": "Then he heard a tiny sound. Above his head.",
+"pausa": 0.3
+},
+{
+"id": "l127",
+"papel": "narrador",
+"texto": "The hatch in the ceiling was open.",
+"pausa": 0.3
+},
+{
+"id": "l128",
+"papel": "narrador",
+"texto": "Just a little.",
+"pausa": 0.3
+},
+{
+"id": "l129",
+"papel": "narrador",
+"texto": "And two eyes were looking down.",
+"pausa": 0.6
+},
+{
+"id": "l130",
+"papel": "narrador",
+"texto": "Blink.",
+"pausa": 0.3
+},
+{
+"id": "l131",
+"papel": "narrador",
+"texto": "Gone.",
+"pausa": 0.3
+},
+{
+"id": "l132",
+"papel": "narrador",
+"texto": "So who do YOU think it is?",
+"pausa": 0.6
+},
+{
+"id": "l133",
+"papel": "day",
+"texto": "Floor sixty-six!",
+"pausa": 0.3
+},
+{
+"id": "l134",
+"papel": "narrador",
+"texto": "The doors opened, and everybody fell.",
+"pausa": 0.3
+},
+{
+"id": "l135",
+"papel": "narrador",
+"texto": "Up.",
+"pausa": 0.3
+},
+{
+"id": "l136",
+"papel": "narrador",
+"texto": "Gravity was upside down.",
+"pausa": 0.3
+},
+{
+"id": "l137",
+"papel": "oops",
+"texto": "I'm standing on the ceiling!",
+"pausa": 0.3
+},
+{
+"id": "l138",
+"papel": "granny",
+"texto": "My dentures are flying!",
+"pausa": 0.3
+},
+{
+"id": "l139",
+"papel": "narrador",
+"texto": "Come back, teeth!",
+"pausa": 0.3
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "Then Rewind saw something in the dust.",
+"pausa": 0.3
+},
+{
+"id": "l141",
+"papel": "narrador",
+"texto": "Footprints. On the ceiling.",
+"pausa": 0.3
+},
+{
+"id": "l142",
+"papel": "narrador",
+"texto": "Somebody was here before them.",
+"pausa": 0.3
+},
+{
+"id": "l143",
+"papel": "narrador",
+"texto": "He put his shoe next to one.",
+"pausa": 0.3
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "Same size.",
+"pausa": 0.3
+},
+{
+"id": "l145",
+"papel": "narrador",
+"texto": "Same shape.",
+"pausa": 0.3
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "Same chewing gum, on the same heel.",
+"pausa": 0.3
+},
+{
+"id": "l147",
+"papel": "rewind",
+"texto": "Okay. That's creepy.",
+"pausa": 0.3
+},
+{
+"id": "l148",
+"papel": "narrador",
+"texto": "But now they had a bigger problem.",
+"pausa": 0.3
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "The elevator was all the way up there. On the floor.",
+"pausa": 0.3
+},
+{
+"id": "l150",
+"papel": "glitch",
+"texto": "How do we jump DOWN to go UP?",
+"pausa": 0.3
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "And then, a rope came out of the hatch.",
+"pausa": 0.3
+},
+{
+"id": "l152",
+"papel": "narrador",
+"texto": "Already tied. Perfect knot.",
+"pausa": 0.3
+},
+{
+"id": "l153",
+"papel": "narrador",
+"texto": "They climbed. One by one.",
+"pausa": 0.3
+},
+{
+"id": "l154",
+"papel": "oops",
+"texto": "Thanks, rope!",
+"pausa": 0.3
+},
+{
+"id": "l155",
+"papel": "rewind",
+"texto": "You're welcome!",
+"pausa": 0.3
+},
+{
+"id": "l156",
+"papel": "narrador",
+"texto": "Oops stopped.",
+"pausa": 0.3
+},
+{
+"id": "l157",
+"papel": "oops",
+"texto": "Guys? The rope said you're welcome.",
+"pausa": 0.3
+},
+{
+"id": "l158",
+"papel": "mia",
+"texto": "Ropes don't talk, Oops.",
+"pausa": 0.3
+},
+{
+"id": "l159",
+"papel": "narrador",
+"texto": "Snap! ONE cable left.",
+"pausa": 0.6
+},
+{
+"id": "l160",
+"papel": "day",
+"texto": "Floor ninety-nine!",
+"pausa": 0.3
+},
+{
+"id": "l161",
+"papel": "narrador",
+"texto": "No light.",
+"pausa": 0.3
+},
+{
+"id": "l162",
+"papel": "narrador",
+"texto": "No sound.",
+"pausa": 0.3
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "Only eyes.",
+"pausa": 0.3
+},
+{
+"id": "l164",
+"papel": "narrador",
+"texto": "Mia's eyes. Glitch's eyes.",
+"pausa": 0.3
+},
+{
+"id": "l165",
+"papel": "narrador",
+"texto": "Granny's glasses.",
+"pausa": 0.3
+},
+{
+"id": "l166",
+"papel": "narrador",
+"texto": "Oops had his eyes closed.",
+"pausa": 0.3
+},
+{
+"id": "l167",
+"papel": "oops",
+"texto": "It's less scary this way.",
+"pausa": 0.3
+},
+{
+"id": "l168",
+"papel": "narrador",
+"texto": "And right next to Rewind...",
+"pausa": 0.3
+},
+{
+"id": "l169",
+"papel": "narrador",
+"texto": "one more pair.",
+"pausa": 0.5
+},
+{
+"id": "l170",
+"papel": "rewind",
+"texto": "Who... are you?",
+"pausa": 0.3
+},
+{
+"id": "l171",
+"papel": "narrador",
+"texto": "The eyes came closer.",
+"pausa": 0.3
+},
+{
+"id": "l172",
+"papel": "narrador",
+"texto": "And they whispered.",
+"pausa": 0.3
+},
+{
+"id": "l173",
+"papel": "inverted",
+"texto": "When it falls... press rewind.",
+"pausa": 0.3
+},
+{
+"id": "l174",
+"papel": "narrador",
+"texto": "When WHAT falls?",
+"pausa": 0.3
+},
+{
+"id": "l175",
+"papel": "narrador",
+"texto": "The lights came back.",
+"pausa": 0.3
+},
+{
+"id": "l176",
+"papel": "narrador",
+"texto": "Nobody was there.",
+"pausa": 0.6
+},
+{
+"id": "l177",
+"papel": "day",
+"texto": "Floor one hundred!",
+"pausa": 0.3
+},
+{
+"id": "l178",
+"papel": "narrador",
+"texto": "The very top.",
+"pausa": 0.3
+},
+{
+"id": "l179",
+"papel": "narrador",
+"texto": "Stars. Clouds. A big golden trophy.",
+"pausa": 0.3
+},
+{
+"id": "l180",
+"papel": "mia",
+"texto": "We made it!",
+"pausa": 0.3
+},
+{
+"id": "l181",
+"papel": "elevator",
+"texto": "Maximum passengers: five.",
+"pausa": 0.3
+},
+{
+"id": "l182",
+"papel": "elevator",
+"texto": "Passengers today: six.",
+"pausa": 0.3
+},
+{
+"id": "l183",
+"papel": "elevator",
+"texto": "That is too many.",
+"pausa": 0.3
+},
+{
+"id": "l184",
+"papel": "narrador",
+"texto": "Snap.",
+"pausa": 0.6
+},
+{
+"id": "l185",
+"papel": "narrador",
+"texto": "No cables left.",
+"pausa": 0.3
+},
+{
+"id": "l186",
+"papel": "granny",
+"texto": "I left the stove on!",
+"pausa": 0.3
+},
+{
+"id": "l187",
+"papel": "narrador",
+"texto": "One hundred floors. Straight down.",
+"pausa": 0.3
+},
+{
+"id": "l188",
+"papel": "narrador",
+"texto": "Ninety. Eighty. Seventy!",
+"pausa": 0.3
+},
+{
+"id": "l189",
+"papel": "narrador",
+"texto": "When it falls, press rewind.",
+"pausa": 0.3
+},
+{
+"id": "l190",
+"papel": "narrador",
+"texto": "Rewind had one rewind. Just one.",
+"pausa": 0.3
+},
+{
+"id": "l191",
+"papel": "narrador",
+"texto": "He closed his eyes.",
+"pausa": 0.3
+},
+{
+"id": "l192",
+"papel": "narrador",
+"texto": "And he pressed it.",
+"pausa": 0.9
+},
+{
+"id": "l193",
+"papel": "narrador",
+"texto": "Ten minutes earlier.",
+"pausa": 0.3
+},
+{
+"id": "l194",
+"papel": "narrador",
+"texto": "Rewind landed on something hard. And cold.",
+"pausa": 0.3
+},
+{
+"id": "l195",
+"papel": "narrador",
+"texto": "The roof of an elevator.",
+"pausa": 0.3
+},
+{
+"id": "l196",
+"papel": "narrador",
+"texto": "He looked down, through the hatch.",
+"pausa": 0.3
+},
+{
+"id": "l197",
+"papel": "narrador",
+"texto": "Five players got in.",
+"pausa": 0.3
+},
+{
+"id": "l198",
+"papel": "narrador",
+"texto": "Mia. Oops. Glitch. Granny.",
+"pausa": 0.3
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "And... Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l200",
+"papel": "rewind",
+"texto": "Wait. That's ME!",
+"pausa": 0.3
+},
+{
+"id": "l201",
+"papel": "elevator",
+"texto": "Passengers: six.",
+"pausa": 0.3
+},
+{
+"id": "l202",
+"papel": "rewind",
+"texto": "I'm number six?!",
+"pausa": 0.3
+},
+{
+"id": "l203",
+"papel": "narrador",
+"texto": "It was him. The whole time, it was him.",
+"pausa": 0.3
+},
+{
+"id": "l204",
+"papel": "narrador",
+"texto": "And from up there, he could see something else.",
+"pausa": 0.3
+},
+{
+"id": "l205",
+"papel": "narrador",
+"texto": "The sign. The one with the rule.",
+"pausa": 0.3
+},
+{
+"id": "l206",
+"papel": "narrador",
+"texto": "A lamp was covering the last two words.",
+"pausa": 0.3
+},
+{
+"id": "l207",
+"papel": "narrador",
+"texto": "Never press the red button...",
+"pausa": 0.3
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "too late.",
+"pausa": 0.7
+},
+{
+"id": "l209",
+"papel": "rewind",
+"texto": "Too LATE?!",
+"pausa": 0.3
+},
+{
+"id": "l210",
+"papel": "narrador",
+"texto": "It wasn't a trap.",
+"pausa": 0.3
+},
+{
+"id": "l211",
+"papel": "narrador",
+"texto": "It was a checkpoint!",
+"pausa": 0.3
+},
+{
+"id": "l212",
+"papel": "narrador",
+"texto": "And somebody had to press it. Right now.",
+"pausa": 0.3
+},
+{
+"id": "l213",
+"papel": "narrador",
+"texto": "Rewind took off one shoe.",
+"pausa": 0.3
+},
+{
+"id": "l214",
+"papel": "narrador",
+"texto": "He tied it to a string.",
+"pausa": 0.3
+},
+{
+"id": "l215",
+"papel": "narrador",
+"texto": "Swing. Miss.",
+"pausa": 0.3
+},
+{
+"id": "l216",
+"papel": "narrador",
+"texto": "Swing. Miss.",
+"pausa": 0.3
+},
+{
+"id": "l217",
+"papel": "narrador",
+"texto": "Swing... BOOP!",
+"pausa": 0.3
+},
+{
+"id": "l218",
+"papel": "elevator",
+"texto": "Red button pressed.",
+"pausa": 0.3
+},
+{
+"id": "l219",
+"papel": "mia",
+"texto": "WHO pressed it?!",
+"pausa": 0.3
+},
+{
+"id": "l220",
+"papel": "rewind",
+"texto": "Sorry!",
+"pausa": 0.6
+},
+{
+"id": "l221",
+"papel": "narrador",
+"texto": "Now he knew everything that was going to happen.",
+"pausa": 0.3
+},
+{
+"id": "l222",
+"papel": "narrador",
+"texto": "And he had a lot of work to do.",
+"pausa": 0.3
+},
+{
+"id": "l223",
+"papel": "narrador",
+"texto": "Floor seven. He climbed the shelf, and pushed the yarn.",
+"pausa": 0.3
+},
+{
+"id": "l224",
+"papel": "rewind",
+"texto": "Why is yarn so HEAVY?!",
+"pausa": 0.3
+},
+{
+"id": "l225",
+"papel": "narrador",
+"texto": "Floor twenty-three. He found a pen, and wrote a note.",
+"pausa": 0.3
+},
+{
+"id": "l226",
+"papel": "rewind",
+"texto": "How do you spell box? B. O. K. S. Perfect!",
+"pausa": 0.3
+},
+{
+"id": "l227",
+"papel": "narrador",
+"texto": "Floor forty. He jumped down, and pressed open.",
+"pausa": 0.3
+},
+{
+"id": "l228",
+"papel": "narrador",
+"texto": "Floor sixty-six. He forgot about the gravity.",
+"pausa": 0.3
+},
+{
+"id": "l229",
+"papel": "rewind",
+"texto": "Aaah! Not again!",
+"pausa": 0.3
+},
+{
+"id": "l230",
+"papel": "narrador",
+"texto": "So THAT'S where the footprints came from.",
+"pausa": 0.3
+},
+{
+"id": "l231",
+"papel": "narrador",
+"texto": "Then he threw the rope.",
+"pausa": 0.3
+},
+{
+"id": "l232",
+"papel": "oops",
+"texto": "Thanks, rope!",
+"pausa": 0.3
+},
+{
+"id": "l233",
+"papel": "rewind",
+"texto": "You're welcome! Oh no. I talked.",
+"pausa": 0.3
+},
+{
+"id": "l234",
+"papel": "narrador",
+"texto": "Floor ninety-nine. In the dark.",
+"pausa": 0.3
+},
+{
+"id": "l235",
+"papel": "narrador",
+"texto": "He was face to face with himself.",
+"pausa": 0.3
+},
+{
+"id": "l236",
+"papel": "rewind",
+"texto": "Do I always look that scared?",
+"pausa": 0.3
+},
+{
+"id": "l237",
+"papel": "narrador",
+"texto": "He used his spookiest voice.",
+"pausa": 0.3
+},
+{
+"id": "l238",
+"papel": "inverted",
+"texto": "When it falls... press rewind.",
+"pausa": 0.6
+},
+{
+"id": "l239",
+"papel": "narrador",
+"texto": "Floor one hundred. Again.",
+"pausa": 0.3
+},
+{
+"id": "l240",
+"papel": "elevator",
+"texto": "Maximum passengers: five.",
+"pausa": 0.3
+},
+{
+"id": "l241",
+"papel": "elevator",
+"texto": "Passengers today: six.",
+"pausa": 0.3
+},
+{
+"id": "l242",
+"papel": "rewind",
+"texto": "Wait. I'M the extra one?",
+"pausa": 0.3
+},
+{
+"id": "l243",
+"papel": "rewind",
+"texto": "I broke the elevator?!",
+"pausa": 0.3
+},
+{
+"id": "l244",
+"papel": "narrador",
+"texto": "Snap.",
+"pausa": 0.3
+},
+{
+"id": "l245",
+"papel": "narrador",
+"texto": "Down, down, down!",
+"pausa": 0.3
+},
+{
+"id": "l246",
+"papel": "narrador",
+"texto": "The other Rewind closed his eyes. Pressed his button.",
+"pausa": 0.3
+},
+{
+"id": "l247",
+"papel": "narrador",
+"texto": "And he was gone.",
+"pausa": 0.3
+},
+{
+"id": "l248",
+"papel": "elevator",
+"texto": "Passengers: five.",
+"pausa": 0.3
+},
+{
+"id": "l249",
+"papel": "narrador",
+"texto": "Rewind dropped through the hatch.",
+"pausa": 0.3
+},
+{
+"id": "l250",
+"papel": "rewind",
+"texto": "Hi!",
+"pausa": 0.3
+},
+{
+"id": "l251",
+"papel": "mia",
+"texto": "You were just THERE!",
+"pausa": 0.3
+},
+{
+"id": "l252",
+"papel": "rewind",
+"texto": "No time! Hold on!",
+"pausa": 0.3
+},
+{
+"id": "l253",
+"papel": "narrador",
+"texto": "Thirty. Twenty. Ten!",
+"pausa": 0.3
+},
+{
+"id": "l254",
+"papel": "narrador",
+"texto": "If he was wrong about that button...",
+"pausa": 0.3
+},
+{
+"id": "l255",
+"papel": "narrador",
+"texto": "Three.",
+"pausa": 0.3
+},
+{
+"id": "l256",
+"papel": "narrador",
+"texto": "Two.",
+"pausa": 0.3
+},
+{
+"id": "l257",
+"papel": "narrador",
+"texto": "One.",
+"pausa": 1.1
+},
+{
+"id": "l258",
+"papel": "elevator",
+"texto": "Checkpoint loaded.",
+"pausa": 0.3
+},
+{
+"id": "l259",
+"papel": "narrador",
+"texto": "They were standing in the lobby.",
+"pausa": 0.3
+},
+{
+"id": "l260",
+"papel": "narrador",
+"texto": "Not one scratch.",
+"pausa": 0.3
+},
+{
+"id": "l261",
+"papel": "narrador",
+"texto": "Granny was still screaming.",
+"pausa": 0.3
+},
+{
+"id": "l262",
+"papel": "rewind",
+"texto": "Granny. We landed.",
+"pausa": 0.3
+},
+{
+"id": "l263",
+"papel": "granny",
+"texto": "I know. I'm having fun!",
+"pausa": 0.6
+},
+{
+"id": "l264",
+"papel": "mia",
+"texto": "So the yarn was you?",
+"pausa": 0.3
+},
+{
+"id": "l265",
+"papel": "rewind",
+"texto": "Yep.",
+"pausa": 0.3
+},
+{
+"id": "l266",
+"papel": "glitch",
+"texto": "And the note?",
+"pausa": 0.3
+},
+{
+"id": "l267",
+"papel": "rewind",
+"texto": "Yep.",
+"pausa": 0.3
+},
+{
+"id": "l268",
+"papel": "mia",
+"texto": "You STILL can't spell box.",
+"pausa": 0.3
+},
+{
+"id": "l269",
+"papel": "narrador",
+"texto": "Princess Fluffy kept the yarn.",
+"pausa": 0.3
+},
+{
+"id": "l270",
+"papel": "narrador",
+"texto": "Oops finally ate his sandwich.",
+"pausa": 0.3
+},
+{
+"id": "l271",
+"papel": "narrador",
+"texto": "And on floor twenty-three, the Seeker is still hiding.",
+"pausa": 0.3
+},
+{
+"id": "l272",
+"papel": "seeker",
+"texto": "I am SO good at this.",
+"pausa": 0.3
+},
+{
+"id": "l273",
+"papel": "elevator",
+"texto": "Thank you for riding. Have a... slightly less terrible day.",
+"pausa": 0.3
+},
+{
+"id": "l274",
+"papel": "narrador",
+"texto": "Five players walked out.",
+"pausa": 0.3
+},
+{
+"id": "l275",
+"papel": "narrador",
+"texto": "The doors closed on an empty elevator.",
+"pausa": 0.5
+},
+{
+"id": "l276",
+"papel": "elevator",
+"texto": "Passengers: one.",
+"pausa": 0.6
+},
+{
+"id": "l277",
+"papel": "narrador",
+"texto": "Wait. What?",
+"pausa": 0.3
+},
+{
+"id": "l278",
+"papel": "narrador",
+"texto": "Whatever you do, do not comment the word SIX.",
+"pausa": 0.3
+},
+{
+"id": "l279",
+"papel": "narrador",
+"texto": "Number six can read.",
+"pausa": 0.3
+}
+]

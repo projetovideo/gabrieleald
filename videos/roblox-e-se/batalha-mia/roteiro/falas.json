@@ -1,0 +1,194 @@
+[
+ {
+  "id": "l01",
+  "papel": "rewind",
+  "texto": "Inverted Rewind challenged ME to a battle?!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l02",
+  "papel": "inverted",
+  "texto": "Three rounds. The loser becomes a NOOB. Forever!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l03",
+  "papel": "mia",
+  "texto": "And I'm the judge. Live!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l04",
+  "papel": "rewind",
+  "texto": "Easy. I never lose.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l05",
+  "papel": "day",
+  "texto": "Round one!",
+  "pausa": 0.2
+ },
+ {
+  "id": "l06",
+  "papel": "narrador",
+  "texto": "Obby race.",
+  "pausa": 0.15
+ },
+ {
+  "id": "l07",
+  "papel": "inverted",
+  "texto": "Speed hack! Times one hundred!",
+  "pausa": 0.2
+ },
+ {
+  "id": "l08",
+  "papel": "narrador",
+  "texto": "He runs straight off the map.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l09",
+  "papel": "inverted",
+  "texto": "I meant to do that!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l10",
+  "papel": "mia",
+  "texto": "Rewind Kid, one. Inverted, zero!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l11",
+  "papel": "day",
+  "texto": "Round two!",
+  "pausa": 0.2
+ },
+ {
+  "id": "l12",
+  "papel": "narrador",
+  "texto": "Sword fight. But Oops is at Rewind Kid's house.",
+  "pausa": 0.2
+ },
+ {
+  "id": "l13",
+  "papel": "oops",
+  "texto": "Oops… was that the Wi-Fi?",
+  "pausa": 0.2
+ },
+ {
+  "id": "l14",
+  "papel": "rewind",
+  "texto": "Lag?! Right NOW?!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l15",
+  "papel": "narrador",
+  "texto": "Inverted wins the sword fight.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l16",
+  "papel": "mia",
+  "texto": "One to one!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l17",
+  "papel": "day",
+  "texto": "Round three!",
+  "pausa": 0.2
+ },
+ {
+  "id": "l18",
+  "papel": "narrador",
+  "texto": "Build battle. Glitch helps his boss.",
+  "pausa": 0.2
+ },
+ {
+  "id": "l19",
+  "papel": "glitch",
+  "texto": "Hehehe… extra BOOM!",
+  "pausa": 0.2
+ },
+ {
+  "id": "l20",
+  "papel": "narrador",
+  "texto": "The giant statue explodes… on Inverted.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l21",
+  "papel": "inverted",
+  "texto": "Glitch! You're FIRED!",
+  "pausa": 0.25
+ },
+ {
+  "id": "l22",
+  "papel": "glitch",
+  "texto": "Worth it.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l23",
+  "papel": "mia",
+  "texto": "Rewind Kid wins! Or… wait.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l24",
+  "papel": "mia",
+  "texto": "The judge plays the last round.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l25",
+  "papel": "narrador",
+  "texto": "Mia wins in three seconds.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l26",
+  "papel": "inverted",
+  "texto": "She's a PRO?!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l27",
+  "papel": "rewind",
+  "texto": "I never lose… to Mia.",
+  "pausa": 0.25
+ },
+ {
+  "id": "l28",
+  "papel": "mia",
+  "texto": "Rules are rules. You BOTH lost.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l29",
+  "papel": "narrador",
+  "texto": "Two new noobs. Forever.",
+  "pausa": 0.55
+ },
+ {
+  "id": "l30",
+  "papel": "mia",
+  "texto": "You guys are SO weird.",
+  "pausa": 0.35
+ },
+ {
+  "id": "l31",
+  "papel": "cta",
+  "texto": "Comment REMATCH if you'd beat Mia!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l32",
+  "papel": "rewind",
+  "texto": "Okay. Let me run that back.",
+  "pausa": 0.2
+ }
+]

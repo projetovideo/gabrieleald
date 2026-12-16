@@ -1,0 +1,43 @@
+Df44_BmB9JZ|0.5|Apresentador + legenda: a 1ª frase é o gancho
+Df44_BmB9JZ|3.5|Objeto recortado, fundo escuro com foco de luz
+Df44_BmB9JZ|12.9|Texto cinético: sans + palavra em serifa itálica
+Df44_BmB9JZ|15.2|Desenho de linha branca se desenhando
+Df44_BmB9JZ|17.5|Foto dessaturada, só o objeto-tema em cor
+Df44_BmB9JZ|21.5|Comparação lado a lado + contador
+Df44_BmB9JZ|37.5|Transformação no mesmo plano
+Df44_BmB9JZ|59|Ano + contador + grade que se completa
+Df44_BmB9JZ|79|Mapa com rota animada
+Df44_BmB9JZ|89|Sombras projetadas na parede
+Df44_BmB9JZ|91.5|Círculo + nome sobre foto de arquivo
+Df44_BmB9JZ|97|Etiqueta de papel com preço/dado
+Df44_BmB9JZ|110|Placar com contornos vazios
+Df44_BmB9JZ|157|Tela de notebook (prova na internet)
+Dfv0pTGPj54|7.5|Dessaturação seletiva (só a cor-tema)
+Dfv0pTGPj54|9|Lupa passeando
+Dfv0pTGPj54|26|Cena 3D simples + rótulo de lugar
+Dfv0pTGPj54|33.5|Comparação em moldura branca
+Dfv0pTGPj54|40|Mapa: círculo vira janela
+Dfv0pTGPj54|54.5|Balões de fala em objetos (humor)
+Dfv0pTGPj54|62|Cor muda a cada palavra falada
+Dfv0pTGPj54|94|Cartão de preço empilhando valores
+DfkKWihtwpz|1|Pergunta-título fixa no topo
+DfkKWihtwpz|25.5|Objeto em cor abre e revela fotos
+DfkKWihtwpz|53|Diagrama em corte animado
+DfkKWihtwpz|66|Bonecos de papelão com rosto de foto
+DfkKWihtwpz|83|Diorama com luz quente
+DfkKWihtwpz|137.5|Desenho se forma sobre a foto
+DfkKWihtwpz|152.5|Número grande = grade que multiplica
+DfaMpcwhu2Z|4.5|Contorno traçado + elementos de comparação
+DfaMpcwhu2Z|27|Lente circular revela outra imagem
+DfaMpcwhu2Z|37.5|Etiquetas datilografadas com nome
+DfaMpcwhu2Z|64|Objeto fatiado (conceito no objeto)
+DfaMpcwhu2Z|112.5|Página de livro com marca-texto
+DfaMpcwhu2Z|134.5|Pincel pinta sobre a foto
+DfUhbUThlG5|4.5|Mapa escuro + círculo com o objeto
+DfUhbUThlG5|8|Fotos como cartões inclinados
+DfUhbUThlG5|17|Título da série sobre o apresentador
+DfUhbUThlG5|32.5|Diagrama físico com setas
+DfUhbUThlG5|52|Retrato-adesivo sobre disco + ano
+DfUhbUThlG5|58.5|Gráfico de comparação com escala
+DfUhbUThlG5|117.5|Recorte de jornal com marca-texto
+DfUhbUThlG5|135|Repetição em grade (teste 10 de 10)

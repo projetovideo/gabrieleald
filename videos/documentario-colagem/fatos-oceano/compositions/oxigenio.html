@@ -1,0 +1,76 @@
+<template>
+<style>
+#oxigenio { position:absolute; inset:0; overflow:hidden; }
+#oxigenio .palco { position:absolute; inset:0; }
+#oxigenio .peca { position:absolute; }
+#oxigenio .in { width:100%; height:100%; }
+#oxigenio .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#oxigenio .cartao img { display:block; width:100%; height:auto; }
+#oxigenio .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#oxigenio .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#oxigenio .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#oxigenio .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#oxigenio svg { width:100%; height:100%; overflow:visible; }
+#oxigenio .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#oxigenio .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#oxigenio .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#oxigenio .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#oxigenio .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#oxigenio .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#oxigenio .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#oxigenio .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#oxigenio .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#oxigenio .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#oxigenio .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="oxigenio" data-composition-id="oxigenio" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="oxigenio-palco">
+<div id="oxigenio-foto1" class="clip peca" data-start="0" data-duration="3.22" data-track-index="1" style="z-index:5;left:180.0px;top:520px;width:720px;" ><div id="oxigenio-foto1-in" class="in"><div class="cartao"><img src="assets/img/beebe.jpg"></div><div class="foto-leg">BATISFERA, 1932</div></div></div>
+<div id="oxigenio-dado2" class="clip peca" data-start="1.48" data-duration="1.74" data-track-index="2" style="z-index:9;left:140px;top:330px;" ><div id="oxigenio-dado2-in" class="in"><div class="dado-p">A MAIS RECENTE</div><div class="dado-g" id="oxigenio-dado2-n">2000</div></div></div>
+<div id="oxigenio-lin3" class="clip peca" data-start="3.22" data-duration="5.664" data-track-index="3" style="z-index:6;left:185.0px;top:590.0px;width:230px;height:540px;--cor:#F3EBDD;--larg:6;" ><div id="oxigenio-lin3-in" class="in"><svg viewBox="0 0 300 720"><line class="ln" pathLength="1" x1="150" y1="40" x2="150" y2="680"/><line class="ln" pathLength="1" x1="150" y1="40" x2="190" y2="40"/><line class="ln" pathLength="1" x1="150" y1="120" x2="175" y2="120"/><line class="ln" pathLength="1" x1="150" y1="200" x2="190" y2="200"/><line class="ln" pathLength="1" x1="150" y1="280" x2="175" y2="280"/><line class="ln" pathLength="1" x1="150" y1="360" x2="190" y2="360"/><line class="ln" pathLength="1" x1="150" y1="440" x2="175" y2="440"/><line class="ln" pathLength="1" x1="150" y1="520" x2="190" y2="520"/><line class="ln" pathLength="1" x1="150" y1="600" x2="175" y2="600"/><line class="ln" pathLength="1" x1="150" y1="680" x2="190" y2="680"/><path class="ln" pathLength="1" d="M120 650 L150 690 L180 650"/></svg></div></div>
+<div id="oxigenio-etq4" class="clip peca" data-start="3.96" data-duration="4.924" data-track-index="4" style="z-index:8;left:560px;top:700px;" ><div id="oxigenio-etq4-in" class="in"><div class="etq" style="font-size:90px">O₂</div></div></div>
+<div id="oxigenio-dado5" class="clip peca" data-start="5.48" data-duration="3.404" data-track-index="5" style="z-index:9;left:140px;top:330px;" ><div id="oxigenio-dado5-in" class="in"><div class="dado-p">DE PROFUNDIDADE</div><div class="dado-g" id="oxigenio-dado5-n">0 M</div></div></div>
+<div id="oxigenio-cam6" class="clip peca" data-start="7.46" data-duration="6.596" data-track-index="6" style="z-index:4;left:0;top:0;width:1080px;height:1920px;" ><div id="oxigenio-cam6-in" class="in"><div style="width:100%;height:100%;background:rgba(4,6,10,1)"></div></div></div>
+<div id="oxigenio-etq7" class="clip peca" data-start="7.74" data-duration="1.144" data-track-index="7" style="z-index:8;left:230px;top:1060px;" ><div id="oxigenio-etq7-in" class="in"><div class="etq" style="font-size:38px">sem luz, sem fotossíntese</div></div></div>
+<div id="oxigenio-cin8" class="clip peca" data-start="8.864" data-duration="0.7" data-track-index="8" style="z-index:12;left:150px;width:780px;top:820px;" ><div id="oxigenio-cin8-in" class="in"><div class="cin" style="font-size:100px"><span class="kn" id="oxigenio-cin8-w0">A</span> <span class="kw" id="oxigenio-cin8-w1">hipótese?</span> </div></div></div>
+<div id="oxigenio-lin9" class="clip peca" data-start="9.544" data-duration="4.512" data-track-index="1" style="z-index:6;left:90.0px;top:459.0px;width:900px;height:522px;--cor:#F3EBDD;--larg:8;" ><div id="oxigenio-lin9-in" class="in"><svg viewBox="0 0 620 360"><line class="ln" pathLength="1" x1="10" y1="320" x2="610" y2="320"/><path class="ln" pathLength="1" d="M50 320 C 50 278.87319516108903, 115.57254237224255 270.87319516108903, 115.57254237224255 320 Z"/><path class="ln" pathLength="1" d="M135 320 C 135 275.86324574334424, 204.8798391391424 267.86324574334424, 204.8798391391424 320 Z"/><path class="ln" pathLength="1" d="M220 320 C 220 276.16512505001873, 288.4974643684983 268.16512505001873, 288.4974643684983 320 Z"/><path class="ln" pathLength="1" d="M305 320 C 305 283.0156601843284, 355.7251307070904 275.0156601843284, 355.7251307070904 320 Z"/><path class="ln" pathLength="1" d="M390 320 C 390 280.2653817029461, 463.58391792495786 272.2653817029461, 463.58391792495786 320 Z"/><path class="ln" pathLength="1" d="M475 320 C 475 288.30191053020286, 547.5225122937655 280.30191053020286, 547.5225122937655 320 Z"/><circle class="ln" pathLength="1" cx="90" cy="220" r="10"/><circle class="ln" pathLength="1" cx="190" cy="170" r="14"/><circle class="ln" pathLength="1" cx="250" cy="120" r="18"/><circle class="ln" pathLength="1" cx="350" cy="220" r="10"/><circle class="ln" pathLength="1" cx="410" cy="170" r="14"/><circle class="ln" pathLength="1" cx="510" cy="120" r="18"/></svg></div></div>
+<div id="oxigenio-etq10" class="clip peca" data-start="9.924" data-duration="1.7" data-track-index="2" style="z-index:8;left:260px;top:420px;" ><div id="oxigenio-etq10-in" class="in"><div class="etq" style="font-size:44px">nódulos metálicos</div></div></div>
+<div id="oxigenio-lin11" class="clip peca" data-start="11.604" data-duration="2.452" data-track-index="3" style="z-index:9;left:360.0px;top:371.0px;width:360px;height:198px;--cor:#F8DC00;--larg:8;" ><div id="oxigenio-lin11-in" class="in"><svg viewBox="0 0 400 220"><rect class="ln" pathLength="1" x="40" y="50" width="300" height="130" rx="14"/><rect class="ln" pathLength="1" x="340" y="90" width="26" height="50" rx="4"/>
+<line class="ln" pathLength="1" x1="90" y1="115" x2="130" y2="115"/><line class="ln" pathLength="1" x1="270" y1="95" x2="270" y2="135"/><line class="ln" pathLength="1" x1="250" y1="115" x2="290" y2="115"/></svg></div></div>
+<div id="oxigenio-carimbo12" class="clip peca" data-start="13.364" data-duration="0.692" data-track-index="4" style="z-index:14;left:290px;top:1000px;" ><div id="oxigenio-carimbo12-in" class="in"><div class="carimbo" style="color:#C8352B;border-color:#C8352B">EM DEBATE</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#oxigenio-palco",{scale:1},{scale:1.035,duration:14.056,ease:"none"},0);
+tl.fromTo("#oxigenio-foto1-in",{opacity:0,scale:1.1,rotation:10},{opacity:1,scale:1,rotation:2,duration:0.25,ease:"power3.out"},0);
+tl.fromTo("#oxigenio-foto1",{scale:1,x:0},{scale:1.04,x:0,duration:3.22,ease:"none"},0);
+tl.fromTo("#oxigenio-dado2-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},1.48);
+(function(){var o={v:2000};var e=document.querySelector("#oxigenio-dado2-n");tl.fromTo(o,{v:2000},{v:2024,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||2024==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+""}},1.58);})();
+tl.fromTo("#oxigenio-lin3-in",{opacity:0},{opacity:1,duration:0.05},3.22);
+tl.fromTo("#oxigenio-lin3 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.0,stagger:0.04,ease:"power2.out"},3.22);
+tl.fromTo("#oxigenio-lin3",{scale:1,x:0},{scale:1.03,x:0,duration:5.664,ease:"none"},3.22);
+tl.fromTo("#oxigenio-etq4-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(2)"},3.96);
+tl.fromTo("#oxigenio-etq4-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.21);
+tl.fromTo("#oxigenio-dado5-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},5.48);
+(function(){var o={v:0};var e=document.querySelector("#oxigenio-dado5-n");tl.fromTo(o,{v:0},{v:4000,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||4000==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+" M"}},5.58);})();
+tl.fromTo("#oxigenio-cam6-in",{opacity:0.0},{opacity:0.55,duration:0.55,ease:"power1.inOut"},7.5);
+tl.fromTo("#oxigenio-etq7-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(25)"},7.74);
+tl.fromTo("#oxigenio-etq7-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},7.99);
+tl.fromTo("#oxigenio-cin8-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},8.844);
+tl.fromTo("#oxigenio-cin8-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},9.044);
+tl.fromTo("#oxigenio-cin8",{scale:1,x:0},{scale:1.03,x:0,duration:0.7,ease:"none"},8.864);
+tl.fromTo("#oxigenio-lin9-in",{opacity:0},{opacity:1,duration:0.05},9.544);
+tl.fromTo("#oxigenio-lin9 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.9,stagger:0.04,ease:"power2.out"},9.544);
+tl.fromTo("#oxigenio-lin9",{scale:1,x:0},{scale:1.03,x:0,duration:4.512,ease:"none"},9.544);
+tl.fromTo("#oxigenio-etq10-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(17)"},9.924);
+tl.fromTo("#oxigenio-etq10-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},10.174);
+tl.fromTo("#oxigenio-lin11-in",{opacity:0},{opacity:1,duration:0.05},11.604);
+tl.fromTo("#oxigenio-lin11 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},11.604);
+tl.fromTo("#oxigenio-lin11",{scale:1,x:0},{scale:1.03,x:0,duration:2.452,ease:"none"},11.604);
+tl.fromTo("#oxigenio-carimbo12-in",{opacity:0,scale:1.8,rotation:-8},{opacity:1,scale:1,rotation:-8,duration:0.18,ease:"power4.in"},13.184);
+window.__timelines["oxigenio"] = tl;
+})();
+</script>
+</template>

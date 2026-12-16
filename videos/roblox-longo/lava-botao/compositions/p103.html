@@ -1,0 +1,20 @@
+<template>
+<style>
+#p103 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p103" data-composition-id="p103" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p103-palco"><div class="pulo" id="p103-pulo"><div class="mov" id="p103-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#241A4A"/><ellipse cx="960" cy="520" rx="900" ry="420" fill="#3A2C70"/><path d="M200 -20 L 600 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M700 -20 L 400 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1100 -20 L 1600 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1500 -20 L 1100 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M1800 -20 L 2000 1100" stroke="#FF2A2A" stroke-width="10" opacity=".85"/><path d="M-40 760 L 1960 760 L 1960 1100 L -40 1100 Z" fill="#2A2C5A" stroke="#2B2340" stroke-linejoin="round" stroke-linecap="round" stroke-width="6"/></svg></div>
+<div id="p103-obj1" class="clip peca" data-start="0.0" data-duration="3.014" data-track-index="1" style="z-index:8;left:360.0px;top:200px;width:1200px;height:692px;"><div id="p103-obj1-in" class="in"><svg viewBox="0 0 520 300" style="width:100%;height:100%;overflow:visible"><path d="M40 0 L 200 300" stroke="#FF2A2A" stroke-width="14" stroke-linecap="round"/><path d="M40 0 L 200 300" stroke="#FFB0B0" stroke-width="4"/><path d="M200 0 L 140 300" stroke="#FF2A2A" stroke-width="14" stroke-linecap="round"/><path d="M200 0 L 140 300" stroke="#FFB0B0" stroke-width="4"/><path d="M300 0 L 420 300" stroke="#FF2A2A" stroke-width="14" stroke-linecap="round"/><path d="M300 0 L 420 300" stroke="#FFB0B0" stroke-width="4"/><path d="M480 0 L 340 300" stroke="#FF2A2A" stroke-width="14" stroke-linecap="round"/><path d="M480 0 L 340 300" stroke="#FFB0B0" stroke-width="4"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p103-mov",{scale:1,x:0},{scale:1.08,x:0,duration:3.014,ease:"none"},0);
+tl.set("#p103-pulo",{scale:1.16,transformOrigin:"45% 45%"},1.52);
+window.__timelines = window.__timelines || {};
+window.__timelines["p103"] = tl;
+})();
+</script>
+</template>

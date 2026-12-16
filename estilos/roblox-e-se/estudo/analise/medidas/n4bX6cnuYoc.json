@@ -1,0 +1,49 @@
+{
+ "video": "n4bX6cnuYoc.mp4",
+ "duracao": 56.7,
+ "eventos_10s": 15.2,
+ "eventos_por_janela_10s": [
+  14,
+  17,
+  17,
+  16,
+  16,
+  6
+ ],
+ "cortes_10s": 6.9,
+ "plano_medio_s": 1.42,
+ "palavras": 122,
+ "ppm": 129,
+ "queda_mediana_db": 10.7,
+ "queda_p90_db": 20.7,
+ "quedas_acima_10db_pct": 52,
+ "piores_quedas": [
+  [
+   2.58,
+   0.58,
+   25.4
+  ],
+  [
+   47.66,
+   0.82,
+   23.6
+  ],
+  [
+   30.86,
+   0.32,
+   21.4
+  ],
+  [
+   7.8,
+   1.12,
+   20.5
+  ],
+  [
+   13.38,
+   0.56,
+   20.1
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -0.6
+}

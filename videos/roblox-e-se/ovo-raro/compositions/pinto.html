@@ -1,0 +1,23 @@
+<template>
+<style>
+#pinto { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="pinto" data-composition-id="pinto" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="pinto-palco"><div class="pulo" id="pinto-pulo"><div class="mov" id="pinto-mov">
+<div class="fundo"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" class="cenario"><defs></defs><rect width="1080" height="1920" fill="#FFD21F"/><path d="M540 860 L 3540.0 860.0 L 3494.423259036624 1380.9445330007911 Z" fill="#FFB000"/><path d="M540 860 L 3359.0778623577253 1886.0604299770062 L 3138.076211353316 2360.0 Z" fill="#FFB000"/><path d="M540 860 L 2838.133329356934 2788.362829059618 L 2468.362829059618 3158.133329356934 Z" fill="#FFB000"/><path d="M540 860 L 2040.0000000000002 3458.076211353316 L 1566.0604299770064 3679.077862357725 Z" fill="#FFB000"/><path d="M540 860 L 1060.9445330007911 3814.423259036624 L 540.0000000000002 3860.0 Z" fill="#FFB000"/><path d="M540 860 L 19.055466999209102 3814.423259036624 L -486.06042997700615 3679.0778623577253 Z" fill="#FFB000"/><path d="M540 860 L -959.9999999999993 3458.076211353316 L -1388.362829059617 3158.133329356935 Z" fill="#FFB000"/><path d="M540 860 L -1758.1333293569337 2788.3628290596184 L -2058.0762113533156 2360.000000000001 Z" fill="#FFB000"/><path d="M540 860 L -2279.077862357725 1886.0604299770066 L -2414.423259036624 1380.944533000792 Z" fill="#FFB000"/><path d="M540 860 L -2460.0 860.0000000000003 L -2414.4232590366246 339.0554669992099 Z" fill="#FFB000"/><path d="M540 860 L -2279.0778623577253 -166.06042997700592 L -2058.0762113533165 -639.9999999999991 Z" fill="#FFB000"/><path d="M540 860 L -1758.133329356935 -1068.3628290596168 L -1388.3628290596184 -1438.1333293569337 Z" fill="#FFB000"/><path d="M540 860 L -960.0000000000014 -1738.0762113533156 L -486.0604299770082 -1959.0778623577248 Z" fill="#FFB000"/><path d="M540 860 L 19.05546699920899 -2094.423259036624 L 539.9999999999994 -2140.0 Z" fill="#FFB000"/><path d="M540 860 L 1060.9445330007898 -2094.4232590366246 L 1566.0604299770046 -1959.0778623577257 Z" fill="#FFB000"/><path d="M540 860 L 2039.999999999998 -1738.076211353317 L 2468.3628290596157 -1438.133329356936 Z" fill="#FFB000"/><path d="M540 860 L 2838.1333293569332 -1068.3628290596187 L 3138.076211353315 -640.0000000000014 Z" fill="#FFB000"/><path d="M540 860 L 3359.0778623577253 -166.0604299770057 L 3494.423259036624 339.0554669992089 Z" fill="#FFB000"/><circle cx="540" cy="860" r="420" fill="#FFD21F" opacity=".55"/></svg></div>
+<div id="pinto-fl1" class="clip peca" data-start="0.02" data-duration="0.25" data-track-index="1" style="z-index:60;left:0;top:0;width:1080px;height:1920px;"><div id="pinto-fl1-in" class="in"><div style="width:100%;height:100%;background:#FFFFFF"></div></div></div>
+<div id="pinto-obj2" class="clip peca" data-start="0.0" data-duration="0.88" data-track-index="2" style="z-index:12;left:210.0px;top:560px;width:660px;"><div id="pinto-obj2-in" class="in"><svg viewBox="0 0 300 300" width="100%" style="display:block;overflow:visible"><g stroke="#1A1030" stroke-width="9" stroke-linejoin="round"><rect x="96" y="262" width="26" height="32" rx="6" fill="#FF8A1F"/><rect x="178" y="262" width="26" height="32" rx="6" fill="#FF8A1F"/><path d="M134 34 L150 4 L166 34Z" fill="#FFB000"/><rect x="2" y="140" width="50" height="78" rx="20" fill="#FFC61F"/><rect x="248" y="140" width="50" height="78" rx="20" fill="#FFC61F"/><rect x="32" y="30" width="236" height="236" rx="46" fill="#FFE04A"/></g><g fill="#1A1030"><circle cx="100" cy="128" r="34"/><circle cx="200" cy="128" r="34"/></g><g fill="#fff"><circle cx="112" cy="114" r="13"/><circle cx="212" cy="114" r="13"/><circle cx="90" cy="142" r="6"/><circle cx="190" cy="142" r="6"/></g><ellipse cx="62" cy="176" rx="18" ry="11" fill="#FF8FA0"/><ellipse cx="238" cy="176" rx="18" ry="11" fill="#FF8FA0"/><path d="M124 168 L176 168 L150 200Z" fill="#FF8A1F" stroke="#1A1030" stroke-width="8" stroke-linejoin="round"/></svg></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#pinto-mov",{scale:1,x:0},{scale:1.1,x:0,duration:0.88,ease:"none"},0);
+tl.fromTo("#pinto-fl1-in",{opacity:0.6},{opacity:0,duration:0.22,ease:"power1.out"},0.02);
+tl.fromTo("#pinto-obj2-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#pinto-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},0.45);tl.to("#pinto-pulo",{scale:1,duration:0.25,ease:"power2.out"},0.55);
+window.__timelines = window.__timelines || {};
+window.__timelines["pinto"] = tl;
+})();
+</script>
+</template>

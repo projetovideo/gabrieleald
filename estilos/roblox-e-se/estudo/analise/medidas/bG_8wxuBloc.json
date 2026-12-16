@@ -1,0 +1,48 @@
+{
+ "video": "bG_8wxuBloc.mp4",
+ "duracao": 50.73,
+ "eventos_10s": 15.4,
+ "eventos_por_janela_10s": [
+  11,
+  16,
+  20,
+  16,
+  15
+ ],
+ "cortes_10s": 5.9,
+ "plano_medio_s": 1.64,
+ "palavras": 123,
+ "ppm": 145,
+ "queda_mediana_db": 7.1,
+ "queda_p90_db": 16.6,
+ "quedas_acima_10db_pct": 20,
+ "piores_quedas": [
+  [
+   33.98,
+   0.34,
+   39.2
+  ],
+  [
+   40.42,
+   0.46,
+   37.4
+  ],
+  [
+   5.26,
+   0.96,
+   18.2
+  ],
+  [
+   2.38,
+   0.5,
+   14.2
+  ],
+  [
+   12.22,
+   1.0,
+   10.4
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -0.5
+}

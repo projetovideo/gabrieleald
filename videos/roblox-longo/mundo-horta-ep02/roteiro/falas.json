@@ -1,0 +1,1400 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "What if the whole world turned into Grow a Garden?",
+"pausa": 0.5
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "You plant one tiny seed in your backyard.",
+"pausa": 0.5
+},
+{
+"id": "l003",
+"papel": "narrador",
+"texto": "Five seconds later...",
+"pausa": 0.5
+},
+{
+"id": "l004",
+"papel": "narrador",
+"texto": "a carrot the size of a car.",
+"pausa": 0.5
+},
+{
+"id": "l005",
+"papel": "rewind",
+"texto": "No way.",
+"pausa": 0.5
+},
+{
+"id": "l006",
+"papel": "narrador",
+"texto": "Your mom's kitchen grows pumpkins.",
+"pausa": 0.5
+},
+{
+"id": "l007",
+"papel": "narrador",
+"texto": "Your school becomes one giant garden.",
+"pausa": 0.5
+},
+{
+"id": "l008",
+"papel": "narrador",
+"texto": "And your whole town turns into a million little plots.",
+"pausa": 0.5
+},
+{
+"id": "l009",
+"papel": "narrador",
+"texto": "You'll find a golden fruit worth one million coins,",
+"pausa": 0.5
+},
+{
+"id": "l010",
+"papel": "narrador",
+"texto": "survive a thunderstorm that zaps everything you own,",
+"pausa": 0.5
+},
+{
+"id": "l011",
+"papel": "narrador",
+"texto": "and climb a beanstalk taller than the clouds.",
+"pausa": 0.5
+},
+{
+"id": "l012",
+"papel": "narrador",
+"texto": "But by day five,",
+"pausa": 0.5
+},
+{
+"id": "l013",
+"papel": "narrador",
+"texto": "you'll want one thing more than anything.",
+"pausa": 0.5
+},
+{
+"id": "l014",
+"papel": "narrador",
+"texto": "A slow, boring, normal little flower.",
+"pausa": 1.4
+},
+{
+"id": "l015",
+"papel": "narrador",
+"texto": "This is you. Rewind Kid.",
+"pausa": 0.5
+},
+{
+"id": "l016",
+"papel": "narrador",
+"texto": "You play Grow a Garden every single day.",
+"pausa": 0.5
+},
+{
+"id": "l017",
+"papel": "rewind",
+"texto": "Plant. Pop. Harvest. Easy money!",
+"pausa": 0.5
+},
+{
+"id": "l018",
+"papel": "narrador",
+"texto": "But your real backyard?",
+"pausa": 0.5
+},
+{
+"id": "l019",
+"papel": "narrador",
+"texto": "Just dirt.",
+"pausa": 0.5
+},
+{
+"id": "l020",
+"papel": "narrador",
+"texto": "And one tiny sunflower.",
+"pausa": 0.5
+},
+{
+"id": "l021",
+"papel": "narrador",
+"texto": "Granny planted it forty days ago.",
+"pausa": 0.5
+},
+{
+"id": "l022",
+"papel": "narrador",
+"texto": "It's still the size of your thumb.",
+"pausa": 0.5
+},
+{
+"id": "l023",
+"papel": "granny",
+"texto": "Some things take time, sweetie.",
+"pausa": 0.5
+},
+{
+"id": "l024",
+"papel": "rewind",
+"texto": "Time is boring, Granny.",
+"pausa": 0.5
+},
+{
+"id": "l025",
+"papel": "mom",
+"texto": "Vegetables. Eat them. Now.",
+"pausa": 0.5
+},
+{
+"id": "l026",
+"papel": "rewind",
+"texto": "Ugh. Vegetables.",
+"pausa": 0.5
+},
+{
+"id": "l027",
+"papel": "narrador",
+"texto": "Then there's Mia. She waters her plants twice a day.",
+"pausa": 0.5
+},
+{
+"id": "l028",
+"papel": "mia",
+"texto": "Look! A new leaf!",
+"pausa": 0.5
+},
+{
+"id": "l029",
+"papel": "narrador",
+"texto": "One leaf. After a whole week.",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l030",
+"papel": "narrador",
+"texto": "And Oops.",
+"pausa": 0.5
+},
+{
+"id": "l031",
+"papel": "oops",
+"texto": "I planted a bean in my shoe!",
+"pausa": 0.5
+},
+{
+"id": "l032",
+"papel": "narrador",
+"texto": "Nothing grew. Except the smell.",
+"pausa": 1.4
+},
+{
+"id": "l033",
+"papel": "narrador",
+"texto": "One night, the shop in your game restocks.",
+"pausa": 0.5
+},
+{
+"id": "l034",
+"papel": "narrador",
+"texto": "Eleven fifty-nine.",
+"pausa": 0.5
+},
+{
+"id": "l035",
+"papel": "narrador",
+"texto": "There's a seed you've never seen before.",
+"pausa": 0.5
+},
+{
+"id": "l036",
+"papel": "narrador",
+"texto": "The World Seed.",
+"pausa": 0.5
+},
+{
+"id": "l037",
+"papel": "narrador",
+"texto": "Price: zero coins.",
+"pausa": 0.5
+},
+{
+"id": "l038",
+"papel": "narrador",
+"texto": "You tap it.",
+"pausa": 0.5
+},
+{
+"id": "l039",
+"papel": "narrador",
+"texto": "A window pops up.",
+"pausa": 0.5
+},
+{
+"id": "l040",
+"papel": "narrador",
+"texto": "Plant in: the whole world?",
+"pausa": 0.5
+},
+{
+"id": "l041",
+"papel": "rewind",
+"texto": "Uh... yes?",
+"pausa": 0.5
+},
+{
+"id": "l042",
+"papel": "narrador",
+"texto": "Your screen flashes green.",
+"pausa": 0.5
+},
+{
+"id": "l043",
+"papel": "narrador",
+"texto": "And the lights go out.",
+"pausa": 1.4
+},
+{
+"id": "l044",
+"papel": "narrador",
+"texto": "The next morning, your backyard looks different.",
+"pausa": 0.5
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "It's made of perfect little squares.",
+"pausa": 0.5
+},
+{
+"id": "l046",
+"papel": "narrador",
+"texto": "And there's a seed shop on your street.",
+"pausa": 0.5
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "Restock in five minutes.",
+"pausa": 0.5
+},
+{
+"id": "l048",
+"papel": "narrador",
+"texto": "You grab a carrot seed.",
+"pausa": 0.5
+},
+{
+"id": "l049",
+"papel": "narrador",
+"texto": "You push it into the dirt.",
+"pausa": 0.5
+},
+{
+"id": "l050",
+"papel": "narrador",
+"texto": "One.",
+"pausa": 0.5
+},
+{
+"id": "l051",
+"papel": "narrador",
+"texto": "Two.",
+"pausa": 0.5
+},
+{
+"id": "l052",
+"papel": "narrador",
+"texto": "Three.",
+"pausa": 0.5
+},
+{
+"id": "l053",
+"papel": "narrador",
+"texto": "Four.",
+"pausa": 0.5
+},
+{
+"id": "l054",
+"papel": "narrador",
+"texto": "Five.",
+"pausa": 0.5
+},
+{
+"id": "l055",
+"papel": "narrador",
+"texto": "Pop!",
+"pausa": 0.5
+},
+{
+"id": "l056",
+"papel": "rewind",
+"texto": "IT WORKS!",
+"pausa": 0.5
+},
+{
+"id": "l057",
+"papel": "narrador",
+"texto": "The rule is simple.",
+"pausa": 0.5
+},
+{
+"id": "l058",
+"papel": "narrador",
+"texto": "Plant it. Wait five seconds. Harvest.",
+"pausa": 0.5
+},
+{
+"id": "l059",
+"papel": "narrador",
+"texto": "Plus fifty coins.",
+"pausa": 0.5
+},
+{
+"id": "l060",
+"papel": "narrador",
+"texto": "Mom takes one bite.",
+"pausa": 0.5
+},
+{
+"id": "l061",
+"papel": "mom",
+"texto": "This is the best carrot I've ever had.",
+"pausa": 0.5
+},
+{
+"id": "l062",
+"papel": "rewind",
+"texto": "Mom. You said vegetables.",
+"pausa": 0.5
+},
+{
+"id": "l063",
+"papel": "mom",
+"texto": "Shh. Give me another one.",
+"pausa": 1.4
+},
+{
+"id": "l064",
+"papel": "day",
+"texto": "Day one.",
+"pausa": 0.5
+},
+{
+"id": "l065",
+"papel": "narrador",
+"texto": "You plant everything you can find.",
+"pausa": 0.5
+},
+{
+"id": "l066",
+"papel": "narrador",
+"texto": "Tomatoes. Pop.",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l067",
+"papel": "narrador",
+"texto": "Watermelons. Pop.",
+"pausa": 0.5
+},
+{
+"id": "l068",
+"papel": "narrador",
+"texto": "A pineapple taller than Dad.",
+"pausa": 0.5
+},
+{
+"id": "l069",
+"papel": "dad",
+"texto": "Who put a pineapple on my car?",
+"pausa": 0.5
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "You sell to the whole street.",
+"pausa": 0.5
+},
+{
+"id": "l071",
+"papel": "narrador",
+"texto": "Ten coins.",
+"pausa": 0.5
+},
+{
+"id": "l072",
+"papel": "narrador",
+"texto": "A hundred.",
+"pausa": 0.5
+},
+{
+"id": "l073",
+"papel": "narrador",
+"texto": "Ten thousand coins.",
+"pausa": 0.5
+},
+{
+"id": "l074",
+"papel": "narrador",
+"texto": "Oops tries again.",
+"pausa": 0.5
+},
+{
+"id": "l075",
+"papel": "oops",
+"texto": "Bean. Shoe. Five seconds.",
+"pausa": 0.5
+},
+{
+"id": "l076",
+"papel": "narrador",
+"texto": "Pop.",
+"pausa": 0.5
+},
+{
+"id": "l077",
+"papel": "narrador",
+"texto": "A whole tree comes out of his sneaker.",
+"pausa": 0.5
+},
+{
+"id": "l078",
+"papel": "oops",
+"texto": "Best. Day. Ever.",
+"pausa": 0.5
+},
+{
+"id": "l079",
+"papel": "narrador",
+"texto": "Even Mia is impressed.",
+"pausa": 0.5
+},
+{
+"id": "l080",
+"papel": "mia",
+"texto": "My tomatoes took a week. Yours took five seconds.",
+"pausa": 0.5
+},
+{
+"id": "l081",
+"papel": "rewind",
+"texto": "Welcome to the future.",
+"pausa": 0.5
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "Mia smiles. But only a little.",
+"pausa": 1.4
+},
+{
+"id": "l083",
+"papel": "day",
+"texto": "Day two.",
+"pausa": 0.5
+},
+{
+"id": "l084",
+"papel": "narrador",
+"texto": "It's not just your backyard anymore.",
+"pausa": 0.5
+},
+{
+"id": "l085",
+"papel": "narrador",
+"texto": "The school field is plots.",
+"pausa": 0.5
+},
+{
+"id": "l086",
+"papel": "narrador",
+"texto": "The parking lot is plots.",
+"pausa": 0.5
+},
+{
+"id": "l087",
+"papel": "narrador",
+"texto": "The whole town is one giant garden.",
+"pausa": 0.5
+},
+{
+"id": "l088",
+"papel": "narrador",
+"texto": "And everyone's playing.",
+"pausa": 0.5
+},
+{
+"id": "l089",
+"papel": "narrador",
+"texto": "Your teacher grows apples instead of grading tests.",
+"pausa": 0.5
+},
+{
+"id": "l090",
+"papel": "glitch",
+"texto": "I hacked the sprinklers! Free water for everyone!",
+"pausa": 0.5
+},
+{
+"id": "l091",
+"papel": "narrador",
+"texto": "Then, at night, you hear footsteps.",
+"pausa": 0.5
+},
+{
+"id": "l092",
+"papel": "narrador",
+"texto": "Someone is in your garden.",
+"pausa": 0.5
+},
+{
+"id": "l093",
+"papel": "narrador",
+"texto": "Inverted Rewind.",
+"pausa": 0.5
+},
+{
+"id": "l094",
+"papel": "inverted",
+"texto": "Your garden. My coins.",
+"pausa": 0.5
+},
+{
+"id": "l095",
+"papel": "narrador",
+"texto": "He steals every single watermelon.",
+"pausa": 0.5
+},
+{
+"id": "l096",
+"papel": "rewind",
+"texto": "Hey! Those are mine!",
+"pausa": 0.5
+},
+{
+"id": "l097",
+"papel": "inverted",
+"texto": "In this game, stealing is allowed.",
+"pausa": 0.5
+},
+{
+"id": "l098",
+"papel": "narrador",
+"texto": "He's right. It is.",
+"pausa": 0.5
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "So Glitch builds you a trap.",
+"pausa": 0.5
+},
+{
+"id": "l100",
+"papel": "narrador",
+"texto": "A sprinkler. Pointing straight up.",
+"pausa": 0.5
+},
+{
+"id": "l101",
+"papel": "narrador",
+"texto": "Splash.",
+"pausa": 0.5
+},
+{
+"id": "l102",
+"papel": "inverted",
+"texto": "My cape!",
+"pausa": 1.4
+},
+{
+"id": "l103",
+"papel": "day",
+"texto": "Day three.",
+"pausa": 0.5
+},
+{
+"id": "l104",
+"papel": "narrador",
+"texto": "There's a rumor going around town.",
+"pausa": 0.5
+},
+{
+"id": "l105",
+"papel": "mia",
+"texto": "Someone saw a golden fruit by the old water tower!",
+"pausa": 0.5
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "Golden fruit is the rarest mutation in the game.",
+"pausa": 0.5
+},
+{
+"id": "l107",
+"papel": "narrador",
+"texto": "It's worth one million coins.",
+"pausa": 0.5
+},
+{
+"id": "l108",
+"papel": "narrador",
+"texto": "Everyone runs.",
+"pausa": 0.5
+},
+{
+"id": "l109",
+"papel": "narrador",
+"texto": "Inverted runs faster.",
+"pausa": 0.5
+},
+{
+"id": "l110",
+"papel": "narrador",
+"texto": "But you know a shortcut.",
+"pausa": 0.5
+},
+{
+"id": "l111",
+"papel": "narrador",
+"texto": "Through Granny's backyard.",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l112",
+"papel": "narrador",
+"texto": "There it is.",
+"pausa": 0.5
+},
+{
+"id": "l113",
+"papel": "narrador",
+"texto": "A golden apple, glowing in the sun.",
+"pausa": 0.5
+},
+{
+"id": "l114",
+"papel": "rewind",
+"texto": "One. Million. Coins.",
+"pausa": 0.5
+},
+{
+"id": "l115",
+"papel": "narrador",
+"texto": "You buy Mom a car made of pumpkin.",
+"pausa": 0.5
+},
+{
+"id": "l116",
+"papel": "narrador",
+"texto": "You buy Dad a pineapple that doesn't land on his car.",
+"pausa": 0.5
+},
+{
+"id": "l117",
+"papel": "narrador",
+"texto": "You buy Oops new shoes. Seed-free.",
+"pausa": 0.5
+},
+{
+"id": "l118",
+"papel": "narrador",
+"texto": "You're the richest kid in town.",
+"pausa": 1.4
+},
+{
+"id": "l119",
+"papel": "narrador",
+"texto": "But something feels wrong.",
+"pausa": 0.5
+},
+{
+"id": "l120",
+"papel": "narrador",
+"texto": "It's Mia's birthday.",
+"pausa": 0.5
+},
+{
+"id": "l121",
+"papel": "narrador",
+"texto": "You grow her a cake.",
+"pausa": 0.5
+},
+{
+"id": "l122",
+"papel": "narrador",
+"texto": "Five seconds. Pop.",
+"pausa": 0.5
+},
+{
+"id": "l123",
+"papel": "mia",
+"texto": "Thanks.",
+"pausa": 0.5
+},
+{
+"id": "l124",
+"papel": "narrador",
+"texto": "She doesn't even look at it.",
+"pausa": 0.5
+},
+{
+"id": "l125",
+"papel": "mia",
+"texto": "When everything grows in five seconds, nothing is special.",
+"pausa": 0.5
+},
+{
+"id": "l126",
+"papel": "narrador",
+"texto": "And Granny is sitting in the backyard.",
+"pausa": 0.5
+},
+{
+"id": "l127",
+"papel": "narrador",
+"texto": "Next to her tiny sunflower.",
+"pausa": 0.5
+},
+{
+"id": "l128",
+"papel": "narrador",
+"texto": "The only thing in the world that won't grow fast.",
+"pausa": 0.5
+},
+{
+"id": "l129",
+"papel": "granny",
+"texto": "It doesn't belong in a game, sweetie.",
+"pausa": 0.5
+},
+{
+"id": "l130",
+"papel": "rewind",
+"texto": "Then I'll make it belong.",
+"pausa": 0.5
+},
+{
+"id": "l131",
+"papel": "narrador",
+"texto": "You plant one last seed in your golden plot.",
+"pausa": 0.5
+},
+{
+"id": "l132",
+"papel": "narrador",
+"texto": "A Giant Bean.",
+"pausa": 0.5
+},
+{
+"id": "l133",
+"papel": "narrador",
+"texto": "Grow time: five seconds.",
+"pausa": 0.5
+},
+{
+"id": "l134",
+"papel": "narrador",
+"texto": "Size: unknown.",
+"pausa": 1.4
+},
+{
+"id": "l135",
+"papel": "day",
+"texto": "Day four.",
+"pausa": 0.5
+},
+{
+"id": "l136",
+"papel": "narrador",
+"texto": "The sky turns dark.",
+"pausa": 0.5
+},
+{
+"id": "l137",
+"papel": "narrador",
+"texto": "A message appears over the whole town.",
+"pausa": 0.5
+},
+{
+"id": "l138",
+"papel": "narrador",
+"texto": "Weather event: thunderstorm.",
+"pausa": 0.5
+},
+{
+"id": "l139",
+"papel": "narrador",
+"texto": "Lightning hits the plots.",
+"pausa": 0.5
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "Zap.",
+"pausa": 0.5
+},
+{
+"id": "l141",
+"papel": "narrador",
+"texto": "Every plant that gets hit turns electric.",
+"pausa": 0.5
+},
+{
+"id": "l142",
+"papel": "narrador",
+"texto": "Shocked mutation.",
+"pausa": 0.5
+},
+{
+"id": "l143",
+"papel": "narrador",
+"texto": "Worth more coins.",
+"pausa": 0.5
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "So everyone stands in the rain, waiting to get zapped.",
+"pausa": 0.5
+},
+{
+"id": "l145",
+"papel": "oops",
+"texto": "Zap me! Zap me!",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "Then lightning hits your golden plot.",
+"pausa": 0.5
+},
+{
+"id": "l147",
+"papel": "narrador",
+"texto": "The Giant Bean.",
+"pausa": 0.5
+},
+{
+"id": "l148",
+"papel": "narrador",
+"texto": "It doesn't grow in five seconds.",
+"pausa": 0.5
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "It grows in one.",
+"pausa": 0.5
+},
+{
+"id": "l150",
+"papel": "narrador",
+"texto": "Up.",
+"pausa": 0.5
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "And up.",
+"pausa": 0.5
+},
+{
+"id": "l152",
+"papel": "narrador",
+"texto": "And UP.",
+"pausa": 0.5
+},
+{
+"id": "l153",
+"papel": "narrador",
+"texto": "Right under Granny's house.",
+"pausa": 0.5
+},
+{
+"id": "l154",
+"papel": "mia",
+"texto": "Rewind! Granny's still inside!",
+"pausa": 0.5
+},
+{
+"id": "l155",
+"papel": "narrador",
+"texto": "The beanstalk lifts the whole house into the clouds.",
+"pausa": 0.5
+},
+{
+"id": "l156",
+"papel": "granny",
+"texto": "Rewind? Is it supposed to do this?",
+"pausa": 0.5
+},
+{
+"id": "l157",
+"papel": "narrador",
+"texto": "There's no ladder.",
+"pausa": 0.5
+},
+{
+"id": "l158",
+"papel": "narrador",
+"texto": "There's no item in the shop for this.",
+"pausa": 0.5
+},
+{
+"id": "l159",
+"papel": "narrador",
+"texto": "There's only you.",
+"pausa": 0.5
+},
+{
+"id": "l160",
+"papel": "narrador",
+"texto": "And a thousand hours of obby practice.",
+"pausa": 0.5
+},
+{
+"id": "l161",
+"papel": "rewind",
+"texto": "Okay. It's just an obby.",
+"pausa": 0.5
+},
+{
+"id": "l162",
+"papel": "narrador",
+"texto": "Leaf one. Jump.",
+"pausa": 0.5
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "Leaf two. Jump.",
+"pausa": 0.5
+},
+{
+"id": "l164",
+"papel": "narrador",
+"texto": "The wind pushes you sideways.",
+"pausa": 0.5
+},
+{
+"id": "l165",
+"papel": "narrador",
+"texto": "You hold on to the stem.",
+"pausa": 0.5
+},
+{
+"id": "l166",
+"papel": "narrador",
+"texto": "Leaf ten.",
+"pausa": 0.5
+},
+{
+"id": "l167",
+"papel": "narrador",
+"texto": "Leaf twenty.",
+"pausa": 0.5
+},
+{
+"id": "l168",
+"papel": "narrador",
+"texto": "And there's Inverted Rewind.",
+"pausa": 0.5
+},
+{
+"id": "l169",
+"papel": "narrador",
+"texto": "Climbing the other side.",
+"pausa": 0.5
+},
+{
+"id": "l170",
+"papel": "inverted",
+"texto": "The golden bean at the top is mine!",
+"pausa": 0.5
+},
+{
+"id": "l171",
+"papel": "narrador",
+"texto": "At the top, there are two things.",
+"pausa": 0.5
+},
+{
+"id": "l172",
+"papel": "narrador",
+"texto": "A golden bean worth ten million coins.",
+"pausa": 0.5
+},
+{
+"id": "l173",
+"papel": "narrador",
+"texto": "And Granny's house, sliding off the edge.",
+"pausa": 0.5
+},
+{
+"id": "l174",
+"papel": "narrador",
+"texto": "You don't even think.",
+"pausa": 0.5
+},
+{
+"id": "l175",
+"papel": "narrador",
+"texto": "You grab Granny's hand.",
+"pausa": 0.5
+},
+{
+"id": "l176",
+"papel": "narrador",
+"texto": "Inverted grabs the bean.",
+"pausa": 0.5
+},
+{
+"id": "l177",
+"papel": "narrador",
+"texto": "The house tips.",
+"pausa": 0.5
+},
+{
+"id": "l178",
+"papel": "narrador",
+"texto": "You pull Granny onto the biggest leaf.",
+"pausa": 0.5
+},
+{
+"id": "l179",
+"papel": "narrador",
+"texto": "And you ride it down like a slide.",
+"pausa": 0.5
+},
+{
+"id": "l180",
+"papel": "narrador",
+"texto": "Through the clouds.",
+"pausa": 0.5
+},
+{
+"id": "l181",
+"papel": "narrador",
+"texto": "Through the rain.",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l182",
+"papel": "narrador",
+"texto": "Right back into the backyard.",
+"pausa": 0.5
+},
+{
+"id": "l183",
+"papel": "granny",
+"texto": "Best ride since nineteen eighty-five.",
+"pausa": 0.5
+},
+{
+"id": "l184",
+"papel": "narrador",
+"texto": "Somewhere above you, Inverted is still holding his bean.",
+"pausa": 0.5
+},
+{
+"id": "l185",
+"papel": "inverted",
+"texto": "Uh... how do I get down?",
+"pausa": 1.4
+},
+{
+"id": "l186",
+"papel": "day",
+"texto": "Day five.",
+"pausa": 0.5
+},
+{
+"id": "l187",
+"papel": "narrador",
+"texto": "You know this world has to end.",
+"pausa": 0.5
+},
+{
+"id": "l188",
+"papel": "narrador",
+"texto": "But there's no undo button.",
+"pausa": 0.5
+},
+{
+"id": "l189",
+"papel": "narrador",
+"texto": "No settings.",
+"pausa": 0.5
+},
+{
+"id": "l190",
+"papel": "narrador",
+"texto": "No way out.",
+"pausa": 0.5
+},
+{
+"id": "l191",
+"papel": "narrador",
+"texto": "Then you remember what Granny said.",
+"pausa": 0.5
+},
+{
+"id": "l192",
+"papel": "granny",
+"texto": "Some things take time, sweetie.",
+"pausa": 0.5
+},
+{
+"id": "l193",
+"papel": "narrador",
+"texto": "The game makes everything grow in five seconds.",
+"pausa": 0.5
+},
+{
+"id": "l194",
+"papel": "narrador",
+"texto": "But what if you plant something that can't?",
+"pausa": 0.5
+},
+{
+"id": "l195",
+"papel": "narrador",
+"texto": "You dig up Granny's tiny sunflower.",
+"pausa": 0.5
+},
+{
+"id": "l196",
+"papel": "narrador",
+"texto": "The only real plant left.",
+"pausa": 0.5
+},
+{
+"id": "l197",
+"papel": "narrador",
+"texto": "And you put it in your plot.",
+"pausa": 0.5
+},
+{
+"id": "l198",
+"papel": "narrador",
+"texto": "One.",
+"pausa": 0.5
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "Two.",
+"pausa": 0.5
+},
+{
+"id": "l200",
+"papel": "narrador",
+"texto": "Five.",
+"pausa": 0.5
+},
+{
+"id": "l201",
+"papel": "narrador",
+"texto": "Nothing.",
+"pausa": 0.5
+},
+{
+"id": "l202",
+"papel": "narrador",
+"texto": "Ten.",
+"pausa": 0.5
+},
+{
+"id": "l203",
+"papel": "narrador",
+"texto": "Nothing.",
+"pausa": 0.5
+},
+{
+"id": "l204",
+"papel": "narrador",
+"texto": "A window pops up.",
+"pausa": 0.5
+},
+{
+"id": "l205",
+"papel": "narrador",
+"texto": "Error. Grow time: forever?",
+"pausa": 0.5,
+"seed": 11
+},
+{
+"id": "l206",
+"papel": "narrador",
+"texto": "The game freezes.",
+"pausa": 0.5
+},
+{
+"id": "l207",
+"papel": "narrador",
+"texto": "The squares melt back into grass.",
+"pausa": 0.5
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "The shop disappears.",
+"pausa": 0.5
+},
+{
+"id": "l209",
+"papel": "narrador",
+"texto": "No plots. No coins. No glow.",
+"pausa": 0.5
+},
+{
+"id": "l210",
+"papel": "narrador",
+"texto": "Just dirt.",
+"pausa": 0.5
+},
+{
+"id": "l211",
+"papel": "narrador",
+"texto": "And one tiny sunflower.",
+"pausa": 1.4
+},
+{
+"id": "l212",
+"papel": "narrador",
+"texto": "So you and Granny water it.",
+"pausa": 0.5
+},
+{
+"id": "l213",
+"papel": "narrador",
+"texto": "Every day.",
+"pausa": 0.5
+},
+{
+"id": "l214",
+"papel": "narrador",
+"texto": "Mia helps.",
+"pausa": 0.5
+},
+{
+"id": "l215",
+"papel": "narrador",
+"texto": "Oops helps. Mostly with his shoes off.",
+"pausa": 0.5
+},
+{
+"id": "l216",
+"papel": "narrador",
+"texto": "And forty days later...",
+"pausa": 0.5
+},
+{
+"id": "l217",
+"papel": "narrador",
+"texto": "it blooms.",
+"pausa": 0.5
+},
+{
+"id": "l218",
+"papel": "rewind",
+"texto": "It's the best flower I've ever seen.",
+"pausa": 0.5
+},
+{
+"id": "l219",
+"papel": "granny",
+"texto": "Because you waited for it.",
+"pausa": 0.5
+},
+{
+"id": "l220",
+"papel": "mom",
+"texto": "Vegetables. Eat them.",
+"pausa": 0.5
+},
+{
+"id": "l221",
+"papel": "rewind",
+"texto": "Okay, okay. Just one carrot.",
+"pausa": 0.5
+},
+{
+"id": "l222",
+"papel": "narrador",
+"texto": "Comment GARDEN if you'd still plant the World Seed.",
+"pausa": 1.4
+},
+{
+"id": "l223",
+"papel": "narrador",
+"texto": "The next morning, Glitch finds something in the trash.",
+"pausa": 0.5
+},
+{
+"id": "l224",
+"papel": "narrador",
+"texto": "An empty seed packet.",
+"pausa": 0.5
+},
+{
+"id": "l225",
+"papel": "narrador",
+"texto": "The World Seed.",
+"pausa": 0.5
+},
+{
+"id": "l226",
+"papel": "glitch",
+"texto": "There's one seed left inside.",
+"pausa": 0.5
+},
+{
+"id": "l227",
+"papel": "narrador",
+"texto": "Across town, Inverted Rewind finally gets down from the beanstalk.",
+"pausa": 0.5
+},
+{
+"id": "l228",
+"papel": "narrador",
+"texto": "He opens his tablet.",
+"pausa": 0.5
+},
+{
+"id": "l229",
+"papel": "narrador",
+"texto": "The shop restocks.",
+"pausa": 0.5
+},
+{
+"id": "l230",
+"papel": "narrador",
+"texto": "New item.",
+"pausa": 0.5
+},
+{
+"id": "l231",
+"papel": "narrador",
+"texto": "The Rewind Seed.",
+"pausa": 0.5
+},
+{
+"id": "l232",
+"papel": "inverted",
+"texto": "Wait. What does this one do?",
+"pausa": 0.5
+}
+]

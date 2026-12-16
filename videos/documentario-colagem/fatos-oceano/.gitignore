@@ -1,0 +1,7 @@
+.hyperframes/
+renders/
+*.mp4
+assets/voice/l*.wav
+assets/voice/narracao.wav
+assets/audio/*.wav
+__pycache__/

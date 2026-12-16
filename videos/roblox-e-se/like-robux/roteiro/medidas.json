@@ -1,0 +1,49 @@
+{
+ "video": "like-robux.mp4",
+ "duracao": 53.57,
+ "eventos_10s": 15.7,
+ "eventos_por_janela_10s": [
+  14,
+  15,
+  17,
+  13,
+  16,
+  9
+ ],
+ "cortes_10s": 6.9,
+ "plano_medio_s": 1.41,
+ "palavras": 150,
+ "ppm": 168,
+ "queda_mediana_db": 7.1,
+ "queda_p90_db": 12.9,
+ "quedas_acima_10db_pct": 17,
+ "piores_quedas": [
+  [
+   36.16,
+   0.3,
+   36.7
+  ],
+  [
+   21.56,
+   0.55,
+   25.5
+  ],
+  [
+   20.37,
+   0.46,
+   13.0
+  ],
+  [
+   13.59,
+   0.51,
+   12.9
+  ],
+  [
+   33.85,
+   0.66,
+   11.0
+  ]
+ ],
+ "lufs": -13.9,
+ "pico_dbfs": -2.2
+}

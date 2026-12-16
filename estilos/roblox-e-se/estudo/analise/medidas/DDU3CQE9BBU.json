@@ -1,0 +1,49 @@
+{
+ "video": "DDU3CQE9BBU.mp4",
+ "duracao": 55.95,
+ "eventos_10s": 17.2,
+ "eventos_por_janela_10s": [
+  16,
+  18,
+  20,
+  17,
+  18,
+  7
+ ],
+ "cortes_10s": 8.8,
+ "plano_medio_s": 1.12,
+ "palavras": 129,
+ "ppm": 138,
+ "queda_mediana_db": 11.8,
+ "queda_p90_db": 20.3,
+ "quedas_acima_10db_pct": 61,
+ "piores_quedas": [
+  [
+   40.46,
+   0.44,
+   35.3
+  ],
+  [
+   42.64,
+   0.42,
+   28.6
+  ],
+  [
+   44.76,
+   1.64,
+   21.1
+  ],
+  [
+   6.02,
+   0.78,
+   20.3
+  ],
+  [
+   19.02,
+   0.54,
+   20.1
+  ]
+ ],
+ "lufs": -14.0,
+ "pico_dbfs": -0.3
+}

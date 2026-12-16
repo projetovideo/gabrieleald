@@ -1,0 +1,22 @@
+<template>
+<style>
+#p216 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p216" data-composition-id="p216" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p216-palco"><div class="pulo" id="p216-pulo"><div class="mov" id="p216-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#2A1E5C"/><ellipse cx="960" cy="560" rx="900" ry="460" fill="#4B37A0" opacity=".8"/></svg></div>
+<div id="p216-sfx1" class="clip peca" data-start="0.46" data-duration="0.6" data-track-index="1" style="z-index:55;left:660px;top:280px;width:600px;height:240px;"><div id="p216-sfx1-in" class="in"><div class="sfx" style="color:#fff;font-size:220px;transform:rotate(-10deg)"><span class="sfx-estrela"></span>THUD!</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p216-mov",{scale:1,x:0},{scale:1.05,x:0,duration:1.446,ease:"none"},0);
+tl.fromTo("#p216-sfx1-in",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.15,ease:"back.out(3)"},0.46);
+tl.to("#p216-sfx1-in",{opacity:0,duration:0.1},0.96);
+tl.fromTo("#p216-palco",{x:0,y:0},{x:14,y:-8.4,duration:0.04,ease:"none",yoyo:true,repeat:10},0.46);tl.set("#p216-palco",{x:0,y:0},0.9);
+window.__timelines = window.__timelines || {};
+window.__timelines["p216"] = tl;
+})();
+</script>
+</template>

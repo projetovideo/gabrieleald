@@ -1,0 +1,20 @@
+<template>
+<style>
+#p177 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p177" data-composition-id="p177" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p177-palco"><div class="pulo" id="p177-pulo"><div class="mov" id="p177-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#000"/></svg></div>
+<video id="p177-v3" class="clip" src="assets/3d/mar.mp4" muted playsinline data-start="0" data-duration="1.247" data-track-index="9" data-media-start="1.0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2"></video>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p177-mov",{scale:1,x:0},{scale:1.0,x:0,duration:1.247,ease:"none"},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["p177"] = tl;
+})();
+</script>
+</template>

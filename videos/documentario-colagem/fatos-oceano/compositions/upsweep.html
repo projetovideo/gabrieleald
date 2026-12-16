@@ -1,0 +1,78 @@
+<template>
+<style>
+#upsweep { position:absolute; inset:0; overflow:hidden; }
+#upsweep .palco { position:absolute; inset:0; }
+#upsweep .peca { position:absolute; }
+#upsweep .in { width:100%; height:100%; }
+#upsweep .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#upsweep .cartao img { display:block; width:100%; height:auto; }
+#upsweep .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#upsweep .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#upsweep .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#upsweep .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#upsweep svg { width:100%; height:100%; overflow:visible; }
+#upsweep .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#upsweep .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#upsweep .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#upsweep .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#upsweep .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#upsweep .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#upsweep .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#upsweep .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#upsweep .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#upsweep .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#upsweep .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="upsweep" data-composition-id="upsweep" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="upsweep-palco">
+<div id="upsweep-dado1" class="clip peca" data-start="0" data-duration="4.72" data-track-index="1" style="z-index:9;left:140px;top:330px;" ><div id="upsweep-dado1-in" class="in"><div class="dado-p">OCEANO PACÍFICO</div><div class="dado-g" id="upsweep-dado1-n">1960</div></div></div>
+<div id="upsweep-foto2" class="clip peca" data-start="0" data-duration="1.9" data-track-index="2" style="z-index:5;left:60.0px;top:540px;width:960px;" ><div id="upsweep-foto2-in" class="in"><div class="cartao"><img src="assets/img/mapa1875.jpg"></div></div></div>
+<div id="upsweep-lin3" class="clip peca" data-start="0.5" data-duration="1.4" data-track-index="3" style="z-index:8;left:180.0px;top:630.0px;width:300px;height:260px;--cor:#F8DC00;--larg:10;" ><div id="upsweep-lin3-in" class="in"><svg viewBox="0 0 400 400"><path class="ln" pathLength="1" d="M200 40 C 330 36, 380 140, 360 230 C 340 330, 220 372, 130 350 C 40 326, 20 210, 60 130 C 90 70, 170 44, 240 52"/></svg></div></div>
+<div id="upsweep-lin4" class="clip peca" data-start="1.9" data-duration="2.82" data-track-index="4" style="z-index:6;left:375.0px;top:485.0px;width:330px;height:550px;--cor:#F3EBDD;--larg:7;" ><div id="upsweep-lin4-in" class="in"><svg viewBox="0 0 300 500">
+<line class="ln" pathLength="1" x1="10" y1="60" x2="290" y2="60"/><path class="ln" pathLength="1" d="M120 60 L130 30 L170 30 L180 60"/>
+<line class="ln" pathLength="1" x1="150" y1="60" x2="150" y2="380"/><rect class="ln" pathLength="1" x="128" y="380" width="44" height="80" rx="18"/>
+<line class="ln" pathLength="1" x1="128" y1="405" x2="172" y2="405"/><line class="ln" pathLength="1" x1="128" y1="430" x2="172" y2="430"/>
+</svg></div></div>
+<div id="upsweep-etq5" class="clip peca" data-start="2.04" data-duration="2.68" data-track-index="5" style="z-index:8;left:200px;top:1060px;" ><div id="upsweep-etq5-in" class="in"><div class="etq" style="font-size:40px">hidrofones dos EUA</div></div></div>
+<div id="upsweep-etq6" class="clip peca" data-start="3.5" data-duration="1.22" data-track-index="6" style="z-index:8;left:520px;top:560px;" ><div id="upsweep-etq6-in" class="in"><div class="etq" style="font-size:34px">um som desconhecido</div></div></div>
+<div id="upsweep-lin7" class="clip peca" data-start="4.72" data-duration="6.789" data-track-index="7" style="z-index:6;left:90.0px;top:439.0px;width:900px;height:522px;--cor:#F8DC00;--larg:8;" ><div id="upsweep-lin7-in" class="in"><svg viewBox="0 0 620 360"><line class="ln" pathLength="1" x1="20" y1="340" x2="600" y2="340"/><line class="ln" pathLength="1" x1="20" y1="340" x2="20" y2="60"/>
+<path class="ln" pathLength="1" d="M40.0 320.0 L42.7 319.7 L45.3 319.0 L48.0 318.2 L50.7 317.1 L53.3 315.9 L56.0 314.5 L58.7 312.9 L61.3 311.2 L64.0 309.4 L66.7 307.5 L69.3 305.4 L72.0 303.2 L74.7 301.0 L77.3 298.6 L80.0 296.1 L82.7 293.5 L85.3 290.8 L88.0 288.0 L90.7 285.1 L93.3 282.1 L96.0 279.0 L98.7 275.8 L101.3 272.6 L104.0 269.2 L106.7 265.8 L109.3 262.3 L112.0 258.7 L114.7 255.0 L117.3 251.3 L120.0 247.4 L122.7 243.5 L125.3 239.5 L128.0 235.5 L130.7 231.3 L133.3 227.1 L136.0 222.8 L138.7 218.5 L141.3 214.1 L144.0 209.6 L146.7 205.0 L149.3 200.4 L152.0 195.7 L154.7 190.9 L157.3 186.1 L160.0 181.2 L162.7 176.2 L165.3 171.2 L168.0 166.1 L170.7 160.9 L173.3 155.7 L176.0 150.4 L178.7 145.0 L181.3 139.6 L184.0 134.1 L186.7 128.6 L189.3 123.0 L192.0 117.3 L194.7 111.6 L197.3 105.8 L200.0 100.0"/><path class="ln" pathLength="1" d="M230.0 320.0 L232.7 319.7 L235.3 319.0 L238.0 318.2 L240.7 317.1 L243.3 315.9 L246.0 314.5 L248.7 312.9 L251.3 311.2 L254.0 309.4 L256.7 307.5 L259.3 305.4 L262.0 303.2 L264.7 301.0 L267.3 298.6 L270.0 296.1 L272.7 293.5 L275.3 290.8 L278.0 288.0 L280.7 285.1 L283.3 282.1 L286.0 279.0 L288.7 275.8 L291.3 272.6 L294.0 269.2 L296.7 265.8 L299.3 262.3 L302.0 258.7 L304.7 255.0 L307.3 251.3 L310.0 247.4 L312.7 243.5 L315.3 239.5 L318.0 235.5 L320.7 231.3 L323.3 227.1 L326.0 222.8 L328.7 218.5 L331.3 214.1 L334.0 209.6 L336.7 205.0 L339.3 200.4 L342.0 195.7 L344.7 190.9 L347.3 186.1 L350.0 181.2 L352.7 176.2 L355.3 171.2 L358.0 166.1 L360.7 160.9 L363.3 155.7 L366.0 150.4 L368.7 145.0 L371.3 139.6 L374.0 134.1 L376.7 128.6 L379.3 123.0 L382.0 117.3 L384.7 111.6 L387.3 105.8 L390.0 100.0"/><path class="ln" pathLength="1" d="M420.0 320.0 L422.7 319.7 L425.3 319.0 L428.0 318.2 L430.7 317.1 L433.3 315.9 L436.0 314.5 L438.7 312.9 L441.3 311.2 L444.0 309.4 L446.7 307.5 L449.3 305.4 L452.0 303.2 L454.7 301.0 L457.3 298.6 L460.0 296.1 L462.7 293.5 L465.3 290.8 L468.0 288.0 L470.7 285.1 L473.3 282.1 L476.0 279.0 L478.7 275.8 L481.3 272.6 L484.0 269.2 L486.7 265.8 L489.3 262.3 L492.0 258.7 L494.7 255.0 L497.3 251.3 L500.0 247.4 L502.7 243.5 L505.3 239.5 L508.0 235.5 L510.7 231.3 L513.3 227.1 L516.0 222.8 L518.7 218.5 L521.3 214.1 L524.0 209.6 L526.7 205.0 L529.3 200.4 L532.0 195.7 L534.7 190.9 L537.3 186.1 L540.0 181.2 L542.7 176.2 L545.3 171.2 L548.0 166.1 L550.7 160.9 L553.3 155.7 L556.0 150.4 L558.7 145.0 L561.3 139.6 L564.0 134.1 L566.7 128.6 L569.3 123.0 L572.0 117.3 L574.7 111.6 L577.3 105.8 L580.0 100.0"/>
+</svg></div></div>
+<div id="upsweep-etq8" class="clip peca" data-start="4.96" data-duration="2.24" data-track-index="8" style="z-index:8;left:150px;top:420px;" ><div id="upsweep-etq8-in" class="in"><div class="etq" style="font-size:40px">sobe de tom</div></div></div>
+<div id="upsweep-etq9" class="clip peca" data-start="7.2" data-duration="0.748" data-track-index="1" style="z-index:8;left:130px;top:1020px;" ><div id="upsweep-etq9-in" class="in"><div class="etq" style="font-size:30px">mais forte na primavera e no outono</div></div></div>
+<div id="upsweep-etq10" class="clip peca" data-start="8.768" data-duration="2.741" data-track-index="2" style="z-index:8;left:360px;top:400px;" ><div id="upsweep-etq10-in" class="in"><div class="etq" style="font-size:70px">UPSWEEP</div></div></div>
+<div id="upsweep-carimbo11" class="clip peca" data-start="10.588" data-duration="0.921" data-track-index="3" style="z-index:14;left:300px;top:1000px;" ><div id="upsweep-carimbo11-in" class="in"><div class="carimbo" style="color:#C8352B;border-color:#C8352B">ORIGEM: ?</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#upsweep-palco",{scale:1},{scale:1.035,duration:11.509,ease:"none"},0);
+tl.fromTo("#upsweep-dado1-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},0);
+(function(){var o={v:1960};var e=document.querySelector("#upsweep-dado1-n");tl.fromTo(o,{v:1960},{v:1991,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||1991==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+""}},0.2);})();
+tl.fromTo("#upsweep-foto2-in",{opacity:0,scale:1.1,rotation:6},{opacity:1,scale:1,rotation:-2,duration:0.25,ease:"power3.out"},0);
+tl.fromTo("#upsweep-foto2",{scale:1,x:0},{scale:1.04,x:0,duration:1.9,ease:"none"},0);
+tl.fromTo("#upsweep-lin3-in",{opacity:0},{opacity:1,duration:0.05},0.5);
+tl.fromTo("#upsweep-lin3 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.5,stagger:0.04,ease:"power2.out"},0.5);
+tl.fromTo("#upsweep-lin3",{scale:1,x:0},{scale:1.03,x:0,duration:1.4,ease:"none"},0.5);
+tl.fromTo("#upsweep-lin4-in",{opacity:0},{opacity:1,duration:0.05},1.9);
+tl.fromTo("#upsweep-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,stagger:0.04,ease:"power2.out"},1.9);
+tl.fromTo("#upsweep-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:2.82,ease:"none"},1.9);
+tl.fromTo("#upsweep-etq5-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(18)"},2.04);
+tl.fromTo("#upsweep-etq5-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.29);
+tl.fromTo("#upsweep-etq6-in",{rotation:3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(19)"},3.5);
+tl.fromTo("#upsweep-etq6-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},3.75);
+tl.fromTo("#upsweep-lin7-in",{opacity:0},{opacity:1,duration:0.05},4.72);
+tl.fromTo("#upsweep-lin7 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.8,stagger:0.5,ease:"power2.out"},4.72);
+tl.fromTo("#upsweep-lin7",{scale:1,x:0},{scale:1.03,x:0,duration:6.789,ease:"none"},4.72);
+tl.fromTo("#upsweep-etq8-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(11)"},4.96);
+tl.fromTo("#upsweep-etq8-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},5.21);
+tl.fromTo("#upsweep-etq9-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(35)"},7.2);
+tl.fromTo("#upsweep-etq9-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},7.45);
+tl.fromTo("#upsweep-etq10-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(7)"},8.768);
+tl.fromTo("#upsweep-etq10-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},9.018);
+tl.fromTo("#upsweep-carimbo11-in",{opacity:0,scale:1.8,rotation:-8},{opacity:1,scale:1,rotation:-8,duration:0.18,ease:"power4.in"},10.408);
+window.__timelines["upsweep"] = tl;
+})();
+</script>
+</template>

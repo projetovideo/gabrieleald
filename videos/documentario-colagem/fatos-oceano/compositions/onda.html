@@ -1,0 +1,72 @@
+<template>
+<style>
+#onda { position:absolute; inset:0; overflow:hidden; }
+#onda .palco { position:absolute; inset:0; }
+#onda .peca { position:absolute; }
+#onda .in { width:100%; height:100%; }
+#onda .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#onda .cartao img { display:block; width:100%; height:auto; }
+#onda .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#onda .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#onda .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#onda .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#onda svg { width:100%; height:100%; overflow:visible; }
+#onda .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#onda .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#onda .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#onda .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#onda .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#onda .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#onda .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#onda .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#onda .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#onda .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#onda .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="onda" data-composition-id="onda" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="onda-palco">
+<div id="onda-foto1" class="clip peca" data-start="0" data-duration="2.88" data-track-index="1" style="z-index:5;left:60.0px;top:420px;width:960px;" ><div id="onda-foto1-in" class="in"><div class="cartao"><img src="assets/img/onda.jpg"></div><div class="foto-leg">HOKUSAI, c. 1830</div></div></div>
+<div id="onda-etq2" class="clip peca" data-start="1.44" data-duration="1.44" data-track-index="2" style="z-index:8;left:250px;top:1030px;" ><div id="onda-etq2-in" class="in"><div class="etq" style="font-size:44px">papo de marinheiro</div></div></div>
+<div id="onda-dado3" class="clip peca" data-start="2.88" data-duration="3.48" data-track-index="3" style="z-index:9;left:140px;top:330px;" ><div id="onda-dado3-in" class="in"><div class="dado-p">MAR DO NORTE</div><div class="dado-g" id="onda-dado3-n">1970</div></div></div>
+<div id="onda-lin4" class="clip peca" data-start="4.42" data-duration="1.94" data-track-index="4" style="z-index:6;left:340.0px;top:510.0px;width:400px;height:500px;--cor:#F3EBDD;--larg:7;" ><div id="onda-lin4-in" class="in"><svg viewBox="0 0 400 500">
+<line class="ln" pathLength="1" x1="0" y1="330" x2="400" y2="330"/>
+<line class="ln" pathLength="1" x1="110" y1="200" x2="90" y2="490"/><line class="ln" pathLength="1" x1="290" y1="200" x2="310" y2="490"/><line class="ln" pathLength="1" x1="200" y1="200" x2="200" y2="490"/>
+<line class="ln" pathLength="1" x1="100" y1="300" x2="300" y2="300"/><line class="ln" pathLength="1" x1="95" y1="400" x2="305" y2="400"/>
+<rect class="ln" pathLength="1" x="80" y="170" width="240" height="30"/><path class="ln" pathLength="1" d="M150 170 L180 40 L210 170"/><line class="ln" pathLength="1" x1="160" y1="120" x2="200" y2="120"/>
+<rect class="ln" pathLength="1" x="240" y="130" width="60" height="40"/>
+</svg></div></div>
+<div id="onda-etq5" class="clip peca" data-start="4.66" data-duration="1.7" data-track-index="5" style="z-index:8;left:250px;top:1060px;" ><div id="onda-etq5-in" class="in"><div class="etq" style="font-size:40px">plataforma Draupner</div></div></div>
+<div id="onda-lin6" class="clip peca" data-start="6.36" data-duration="3.483" data-track-index="6" style="z-index:6;left:90.0px;top:503.0px;width:900px;height:514px;--cor:#F3EBDD;--larg:8;" ><div id="onda-lin6-in" class="in"><svg viewBox="0 0 700 400">
+<line class="ln" pathLength="1" x1="20" y1="330" x2="20" y2="70"/><line class="ln" pathLength="1" x1="10" y1="330" x2="30" y2="330"/><line class="ln" pathLength="1" x1="10" y1="200" x2="30" y2="200"/><line class="ln" pathLength="1" x1="10" y1="70" x2="30" y2="70"/>
+<path class="ln" pathLength="1" d="M40 330 Q 70 300, 100 330 Q 130 300, 160 330 Q 190 300, 220 330 Q 250 300, 280 330 Q 360 330, 400 230 Q 430 60, 470 70 Q 520 80, 500 150 Q 540 300, 600 330 Q 630 300, 660 330"/>
+</svg></div></div>
+<div id="onda-dado7" class="clip peca" data-start="6.8" data-duration="3.043" data-track-index="7" style="z-index:9;left:140px;top:330px;" ><div id="onda-dado7-in" class="in"><div class="dado-p">ALTURA DA ONDA</div><div class="dado-g" id="onda-dado7-n">0 M</div></div></div>
+<div id="onda-etq8" class="clip peca" data-start="8.7" data-duration="1.143" data-track-index="8" style="z-index:8;left:240px;top:1060px;" ><div id="onda-etq8-in" class="in"><div class="etq" style="font-size:40px">ondas em volta: 12 m</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#onda-palco",{scale:1},{scale:1.035,duration:9.843,ease:"none"},0);
+tl.fromTo("#onda-foto1-in",{opacity:0,scale:1.1,rotation:6},{opacity:1,scale:1,rotation:-2,duration:0.25,ease:"power3.out"},0);
+tl.fromTo("#onda-foto1",{scale:1,x:0},{scale:1.04,x:0,duration:2.88,ease:"none"},0);
+tl.fromTo("#onda-etq2-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(18)"},1.44);
+tl.fromTo("#onda-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},1.69);
+tl.fromTo("#onda-dado3-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},2.88);
+(function(){var o={v:1970};var e=document.querySelector("#onda-dado3-n");tl.fromTo(o,{v:1970},{v:1995,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||1995==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+""}},3.06);})();
+tl.fromTo("#onda-lin4-in",{opacity:0},{opacity:1,duration:0.05},4.42);
+tl.fromTo("#onda-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,stagger:0.04,ease:"power2.out"},4.42);
+tl.fromTo("#onda-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:1.94,ease:"none"},4.42);
+tl.fromTo("#onda-etq5-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(19)"},4.66);
+tl.fromTo("#onda-etq5-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.91);
+tl.fromTo("#onda-lin6-in",{opacity:0},{opacity:1,duration:0.05},6.36);
+tl.fromTo("#onda-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.0,stagger:0.04,ease:"power2.out"},6.36);
+tl.fromTo("#onda-lin6",{scale:1,x:0},{scale:1.03,x:0,duration:3.483,ease:"none"},6.36);
+tl.fromTo("#onda-dado7-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},6.8);
+(function(){var o={v:0};var e=document.querySelector("#onda-dado7-n");tl.fromTo(o,{v:0},{v:25,duration:0.5,ease:"power2.out",onUpdate:function(){var n=Math.round(o.v);e.textContent=(n>=10000||25==4000?String(n).replace(/\B(?=(\d{3})+(?!\d))/g,"."):String(n))+" M"}},6.9);})();
+tl.fromTo("#onda-etq8-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(20)"},8.7);
+tl.fromTo("#onda-etq8-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},8.95);
+window.__timelines["onda"] = tl;
+})();
+</script>
+</template>

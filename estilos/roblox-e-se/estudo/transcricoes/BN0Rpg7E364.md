@@ -1,0 +1,32 @@
+# BN0Rpg7E364
+
+- ` 0.00– 2.70` What if your best friend didn't want to play Roblox anymore?
+- ` 3.16– 4.30` Roblox is for babies.
+- ` 4.90– 5.44` I quit.
+- ` 5.92– 7.14` You what?!
+- ` 7.14– 7.74` Day 1.
+- ` 8.02– 9.04` You send a game invite.
+- ` 9.40– 9.90` Declined.
+- `10.38–10.80` Day 2.
+- `11.26–12.88` You gift a legendary dragon pet.
+- `13.22–14.02` Return to sender.
+- `14.56–15.14` Day 3.
+- `15.42–17.58` You build a giant sign across the whole map.
+- `17.90–18.82` Please come back!
+- `19.20–20.08` Day 4.
+- `20.42–22.12` The whole server joins in.
+- `22.30–24.44` A thousand players spamming, COME BACK!
+- `24.82–27.96` Everyone who subscribes gets a best friend who never quits.
+- `28.78–29.76` Day 5.
+- `30.34–31.74` You peek through their window.
+- `32.22–33.38` They're playing Roblox.
+- `33.74–34.92` On a secret account.
+- `35.70–37.70` Totally not me 1, 2, 3!
+- `38.16–39.02` Okay, okay!
+- `39.40–40.36` I didn't quit!
+- `40.74–44.06` I've been stuck on the same obby jump for a whole month!
+- `44.42–45.36` It's the first jump.
+- `45.78–46.66` The tutorial one.
+- `47.78–50.04` Bro, I'll carry you!
+- `50.46–52.36` Comment carry if you'd help your friend too!
+- `52.64–53.74` I fell again!

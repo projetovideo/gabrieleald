@@ -1,0 +1,23 @@
+<template>
+<style>
+#p131 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p131" data-composition-id="p131" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p131-palco"><div class="pulo" id="p131-pulo"><div class="mov" id="p131-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs><linearGradient id="luz-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".16"/></linearGradient><radialGradient id="luz-r" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#1A1440" stop-opacity="0"/><stop offset="1" stop-color="#1A1440" stop-opacity=".22"/></radialGradient></defs><rect width="1920" height="1080" fill="#FFD6E6"/><rect x="0" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="160" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="320" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="480" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="640" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="800" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="960" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="1120" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="1280" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="1440" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="1600" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="1760" y="0" width="70" height="840" fill="#fff" opacity=".22"/><rect x="610" y="130" width="700" height="720" rx="20" fill="#8E9DAD" stroke="#2B2340" stroke-width="6" /><rect x="660" y="190" width="600" height="650" rx="0" fill="#E0A63E" stroke="#2B2340" stroke-width="6" /><rect x="720" y="230" width="480" height="590" rx="6" fill="#F7CE74" stroke="#2B2340" stroke-width="4" /><g transform="translate(1110 420) scale(0.42)"><circle cx="100" cy="100" r="92" fill="#3A4256" stroke="#2B2340" stroke-width="9"/><circle cx="100" cy="106" r="66" fill="#8E0F0F" stroke="#2B2340" stroke-width="7"/><circle cx="100" cy="94" r="64" fill="#FF2A2A" stroke="#2B2340" stroke-width="7"/><ellipse cx="78" cy="68" rx="26" ry="13" fill="#fff" opacity=".6" transform="rotate(-24 78 68)"/></g><rect x="660" y="190" width="40.0" height="650" rx="0" fill="#C9D3E0" stroke="#2B2340" stroke-width="6" /><rect x="1220.0" y="190" width="40.0" height="650" rx="0" fill="#C9D3E0" stroke="#2B2340" stroke-width="6" /><rect x="780" y="40" width="360" height="110" rx="18" fill="#14122B" stroke="#2B2340" stroke-width="6" /><text x="960" y="116" text-anchor="middle" font-family="Luckiest Guy" font-size="70" fill="#FF5D3A" stroke="#2B2340" stroke-width="0" paint-order="stroke fill" stroke-linejoin="round">▲ 40 ▲</text><path d="M-10 840 H 1930 V 1090 H -10 Z" fill="#FFB8D4" stroke="#2B2340" stroke-width="7"/><rect width="1920" height="1080" fill="url(#luz-v)"/><rect width="1920" height="1080" fill="url(#luz-r)"/></svg></div>
+<div id="p131-sfx1" class="clip peca" data-start="0.0" data-duration="0.6" data-track-index="1" style="z-index:55;left:1260px;top:200px;width:600px;height:240px;"><div id="p131-sfx1-in" class="in"><div class="sfx" style="color:#3BE07A;font-size:190px;transform:rotate(-10deg)"><span class="sfx-estrela"></span>OPEN</div></div></div>
+<div id="p131-fl2" class="clip peca" data-start="0.0" data-duration="0.25" data-track-index="2" style="z-index:60;left:0;top:0;width:1920px;height:1080px;"><div id="p131-fl2-in" class="in"><div style="width:100%;height:100%;background:#FFFFFF"></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p131-mov",{scale:1,x:0},{scale:1.04,x:0,duration:1.162,ease:"none"},0);
+tl.fromTo("#p131-sfx1-in",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.15,ease:"back.out(3)"},0.0);
+tl.to("#p131-sfx1-in",{opacity:0,duration:0.1},0.5);
+tl.fromTo("#p131-fl2-in",{opacity:0.6},{opacity:0,duration:0.22,ease:"power1.out"},0.0);
+window.__timelines = window.__timelines || {};
+window.__timelines["p131"] = tl;
+})();
+</script>
+</template>

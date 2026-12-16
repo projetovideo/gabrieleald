@@ -1,0 +1,56 @@
+<template>
+<style>
+#catorzebis { position:absolute; inset:0; overflow:hidden; }
+#catorzebis .palco { position:absolute; inset:0; }
+#catorzebis .peca { position:absolute; }
+#catorzebis .in { width:100%; height:100%; }
+#catorzebis .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#catorzebis .cartao img { display:block; width:100%; height:auto; }
+#catorzebis .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#catorzebis .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#catorzebis .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#catorzebis .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#catorzebis svg { width:100%; height:100%; overflow:visible; }
+#catorzebis .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#catorzebis .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#catorzebis .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#catorzebis .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#catorzebis .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#catorzebis .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#catorzebis .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#catorzebis .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#catorzebis .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#catorzebis .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#catorzebis .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="catorzebis" data-composition-id="catorzebis" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="catorzebis-palco">
+<div id="catorzebis-dado1" class="clip peca" data-start="0" data-duration="6.047" data-track-index="1" style="z-index:9;left:140px;top:330px;" ><div id="catorzebis-dado1-in" class="in"><div class="dado-p">DOIS ANOS DEPOIS</div><div class="dado-g" id="catorzebis-dado1-n">1904</div></div></div>
+<div id="catorzebis-foto2" class="clip peca" data-start="1.28" data-duration="4.767" data-track-index="2" style="z-index:5;left:70.0px;top:520px;width:940px;" ><div id="catorzebis-foto2-in" class="in"><div class="cartao"><img src="assets/img/14bis_voo.jpg"></div></div></div>
+<div id="catorzebis-etq3" class="clip peca" data-start="1.42" data-duration="1.34" data-track-index="3" style="z-index:8;left:640px;top:440px;" ><div id="catorzebis-etq3-in" class="in"><div class="etq" style="font-size:56px">14-bis</div></div></div>
+<div id="catorzebis-lin4" class="clip peca" data-start="3.86" data-duration="0.76" data-track-index="4" style="z-index:9;left:370.0px;top:875.0px;width:200px;height:170px;--cor:#F8DC00;--larg:10;" ><div id="catorzebis-lin4-in" class="in"><svg viewBox="0 0 400 400"><path class="ln" pathLength="1" d="M200 40 C 330 36, 380 140, 360 230 C 340 330, 220 372, 130 350 C 40 326, 20 210, 60 130 C 90 70, 170 44, 240 52"/></svg></div></div>
+<div id="catorzebis-etq5" class="clip peca" data-start="2.72" data-duration="1.9" data-track-index="5" style="z-index:8;left:560px;top:580px;" ><div id="catorzebis-etq5-in" class="in"><div class="etq" style="font-size:40px">decolou sozinho</div></div></div>
+<div id="catorzebis-etq6" class="clip peca" data-start="4.72" data-duration="1.327" data-track-index="6" style="z-index:8;left:400px;top:580px;" ><div id="catorzebis-etq6-in" class="in"><div class="etq" style="font-size:40px">diante de uma multidão</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#catorzebis-palco",{scale:1},{scale:1.035,duration:6.047,ease:"none"},0);
+tl.fromTo("#catorzebis-dado1-in",{opacity:0},{opacity:1,duration:0.15,ease:"power1.out"},0);
+(function(){var o={v:1904};var e=document.querySelector("#catorzebis-dado1-n");tl.fromTo(o,{v:1904},{v:1906,duration:0.5,ease:"power2.out",onUpdate:function(){e.textContent=Math.round(o.v)}},0);})();
+tl.fromTo("#catorzebis-foto2-in",{opacity:0,scale:1.1,rotation:9},{opacity:1,scale:1,rotation:1,duration:0.25,ease:"power3.out"},1.28);
+tl.fromTo("#catorzebis-foto2",{scale:1,x:0},{scale:1.04,x:0,duration:4.767,ease:"none"},1.28);
+tl.fromTo("#catorzebis-etq3-in",{rotation:3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(6)"},1.42);
+tl.fromTo("#catorzebis-etq3-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},1.67);
+tl.fromTo("#catorzebis-lin4-in",{opacity:0},{opacity:1,duration:0.05},3.86);
+tl.fromTo("#catorzebis-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.5,stagger:0.04,ease:"power2.out"},3.86);
+tl.fromTo("#catorzebis-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:0.76,ease:"none"},3.86);
+tl.fromTo("#catorzebis-etq5-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(15)"},2.72);
+tl.fromTo("#catorzebis-etq5-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.97);
+tl.fromTo("#catorzebis-etq6-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(22)"},4.72);
+tl.fromTo("#catorzebis-etq6-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},4.97);
+window.__timelines["catorzebis"] = tl;
+})();
+</script>
+</template>

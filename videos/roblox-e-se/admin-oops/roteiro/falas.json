@@ -1,0 +1,200 @@
+[
+{
+"id": "l01",
+"papel": "narrador",
+"texto": "What if the UNLUCKIEST kid in school got ADMIN commands?",
+"pausa": 0.3
+},
+{
+"id": "l02",
+"papel": "oops",
+"texto": "I got admin! I'm finally LUCKY!",
+"pausa": 0.3
+},
+{
+"id": "l03",
+"papel": "rewind",
+"texto": "Oops, give me that phone. You'll break the WHOLE server.",
+"pausa": 0.3
+},
+{
+"id": "l04",
+"papel": "oops",
+"texto": "Relax! What could go wrong?",
+"pausa": 0.4
+},
+{
+"id": "l05",
+"papel": "day",
+"texto": "Day one!",
+"pausa": 0.25
+},
+{
+"id": "l06",
+"papel": "narrador",
+"texto": "Oops tries to type FLY.",
+"pausa": 0.2
+},
+{
+"id": "l07",
+"papel": "narrador",
+"texto": "But he types FRY.",
+"pausa": 0.25
+},
+{
+"id": "l08",
+"papel": "server",
+"texto": "Everyone is now a french fry.",
+"pausa": 0.35
+},
+{
+"id": "l09",
+"papel": "rewind",
+"texto": "Let me run that back. Slash UNDO!",
+"pausa": 0.4
+},
+{
+"id": "l10",
+"papel": "day",
+"texto": "Day two!",
+"pausa": 0.25
+},
+{
+"id": "l11",
+"papel": "oops",
+"texto": "I'll give Mia a cute PET!",
+"pausa": 0.2
+},
+{
+"id": "l12",
+"papel": "narrador",
+"texto": "He types PEST.",
+"pausa": 0.25
+},
+{
+"id": "l13",
+"papel": "mia",
+"texto": "Is that a GIANT cockroach?!",
+"pausa": 0.3
+},
+{
+"id": "l14",
+"papel": "rewind",
+"texto": "Don't worry, Mia. I got you.",
+"pausa": 0.4
+},
+{
+"id": "l15",
+"papel": "day",
+"texto": "Day three!",
+"pausa": 0.25
+},
+{
+"id": "l16",
+"papel": "inverted",
+"texto": "Hand over the admin, or be INVERTED!",
+"pausa": 0.25
+},
+{
+"id": "l17",
+"papel": "glitch",
+"texto": "Hehehe! CHAOS!",
+"pausa": 0.25
+},
+{
+"id": "l18",
+"papel": "narrador",
+"texto": "Glitch steals the phone and swaps everyone's NAME TAGS.",
+"pausa": 0.4
+},
+{
+"id": "l19",
+"papel": "day",
+"texto": "Day four!",
+"pausa": 0.25
+},
+{
+"id": "l20",
+"papel": "inverted",
+"texto": "Now I'M the admin. Ban Rewind Kid!",
+"pausa": 0.25
+},
+{
+"id": "l21",
+"papel": "narrador",
+"texto": "But Inverted is wearing Rewind Kid's name tag.",
+"pausa": 0.25
+},
+{
+"id": "l22",
+"papel": "server",
+"texto": "Inverted Rewind has been banned.",
+"pausa": 0.25
+},
+{
+"id": "l23",
+"papel": "inverted",
+"texto": "NOOO! I've been INVERTED!",
+"pausa": 0.4
+},
+{
+"id": "l24",
+"papel": "day",
+"texto": "Day five!",
+"pausa": 0.25
+},
+{
+"id": "l25",
+"papel": "narrador",
+"texto": "Then the whole server CRASHES.",
+"pausa": 0.3
+},
+{
+"id": "l26",
+"papel": "mom",
+"texto": "Phones down. NOW!",
+"pausa": 0.5
+},
+{
+"id": "l27",
+"papel": "narrador",
+"texto": "But Granny picks up the admin phone.",
+"pausa": 0.25
+},
+{
+"id": "l28",
+"papel": "granny",
+"texto": "Oh dear, which button is admin?",
+"pausa": 0.3
+},
+{
+"id": "l29",
+"papel": "narrador",
+"texto": "She fixes the WHOLE server in three seconds.",
+"pausa": 0.25
+},
+{
+"id": "l30",
+"papel": "granny",
+"texto": "And now, Granny is the OWNER.",
+"pausa": 0.3
+},
+{
+"id": "l31",
+"papel": "rewind",
+"texto": "GRANNY?!",
+"pausa": 0.4
+},
+{
+"id": "l32",
+"papel": "cta",
+"texto": "Comment UNDO if you'd fix Oops' mess too!",
+"pausa": 0.35
+},
+{
+"id": "l33",
+"papel": "oops",
+"texto": "Hey guys, what does RESET do?",
+"pausa": 0.1
+}
+]

@@ -1,0 +1,22 @@
+<template>
+<style>
+#like { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="like" data-composition-id="like" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="like-palco"><div class="pulo" id="like-pulo"><div class="mov" id="like-mov">
+<div class="fundo"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" class="cenario"><defs></defs><rect width="1080" height="1920" fill="#36C8FF"/><path d="M540 860 L 3540.0 860.0 L 3494.423259036624 1380.9445330007911 Z" fill="#2C8FD8"/><path d="M540 860 L 3359.0778623577253 1886.0604299770062 L 3138.076211353316 2360.0 Z" fill="#2C8FD8"/><path d="M540 860 L 2838.133329356934 2788.362829059618 L 2468.362829059618 3158.133329356934 Z" fill="#2C8FD8"/><path d="M540 860 L 2040.0000000000002 3458.076211353316 L 1566.0604299770064 3679.077862357725 Z" fill="#2C8FD8"/><path d="M540 860 L 1060.9445330007911 3814.423259036624 L 540.0000000000002 3860.0 Z" fill="#2C8FD8"/><path d="M540 860 L 19.055466999209102 3814.423259036624 L -486.06042997700615 3679.0778623577253 Z" fill="#2C8FD8"/><path d="M540 860 L -959.9999999999993 3458.076211353316 L -1388.362829059617 3158.133329356935 Z" fill="#2C8FD8"/><path d="M540 860 L -1758.1333293569337 2788.3628290596184 L -2058.0762113533156 2360.000000000001 Z" fill="#2C8FD8"/><path d="M540 860 L -2279.077862357725 1886.0604299770066 L -2414.423259036624 1380.944533000792 Z" fill="#2C8FD8"/><path d="M540 860 L -2460.0 860.0000000000003 L -2414.4232590366246 339.0554669992099 Z" fill="#2C8FD8"/><path d="M540 860 L -2279.0778623577253 -166.06042997700592 L -2058.0762113533165 -639.9999999999991 Z" fill="#2C8FD8"/><path d="M540 860 L -1758.133329356935 -1068.3628290596168 L -1388.3628290596184 -1438.1333293569337 Z" fill="#2C8FD8"/><path d="M540 860 L -960.0000000000014 -1738.076211353315 L -486.0604299770082 -1959.0778623577248 Z" fill="#2C8FD8"/><path d="M540 860 L 19.05546699920899 -2094.423259036624 L 539.9999999999994 -2140.0 Z" fill="#2C8FD8"/><path d="M540 860 L 1060.9445330007898 -2094.4232590366246 L 1566.0604299770046 -1959.0778623577257 Z" fill="#2C8FD8"/><path d="M540 860 L 2039.999999999998 -1738.076211353317 L 2468.3628290596157 -1438.133329356936 Z" fill="#2C8FD8"/><path d="M540 860 L 2838.1333293569332 -1068.3628290596187 L 3138.076211353315 -640.0000000000014 Z" fill="#2C8FD8"/><path d="M540 860 L 3359.0778623577253 -166.0604299770057 L 3494.423259036624 339.0554669992089 Z" fill="#2C8FD8"/><circle cx="540" cy="860" r="420" fill="#36C8FF" opacity=".55"/></svg></div>
+<div id="like-obj1" class="clip peca" data-start="0.0" data-duration="0.6" data-track-index="1" style="z-index:10;left:230.0px;top:330px;width:620px;height:1180px;"><div id="like-obj1-in" class="in"><div class="cel"><div class="cel-tela" style="background:#7CC8FF"><div class="cel-video"><span class="cel-play">▶</span></div><div class="cel-like"><span>👍</span><b>1</b></div></div></div></div></div>
+<div id="like-obj2" class="clip peca" data-start="0.16" data-duration="0.44" data-track-index="2" style="z-index:30;left:430.0px;top:1150px;width:260px;"><div id="like-obj2-in" class="in"><div style="font-size:220px;line-height:1;text-align:center">👆</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#like-mov",{scale:1,x:0},{scale:1.08,x:0,duration:0.6,ease:"none"},0);
+tl.fromTo("#like-obj2-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.16);
+tl.fromTo("#like-pulo",{scale:1},{scale:1.12,duration:0.1,ease:"power2.out"},0.19);tl.to("#like-pulo",{scale:1,duration:0.25,ease:"power2.out"},0.29);
+window.__timelines = window.__timelines || {};
+window.__timelines["like"] = tl;
+})();
+</script>
+</template>

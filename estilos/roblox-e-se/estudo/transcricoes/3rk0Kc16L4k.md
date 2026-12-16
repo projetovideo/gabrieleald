@@ -1,0 +1,29 @@
+# 3rk0Kc16L4k
+
+- ` 0.00– 2.04` What if your dad played Roblox?
+- ` 2.84– 4.66` Dad, Roblox is for kids!
+- ` 5.12– 7.36` Kiddo, I was gaming before you were born!
+- ` 7.68– 8.20` Day 1!
+- ` 8.52–12.18` His username is CoolDad1975 and he tells a joke in the chat.
+- `12.50–13.76` Why did the noob bring a ladder?
+- `13.92–15.24` To reach the next level!
+- `15.90–17.52` The whole server leaves.
+- `18.06–18.56` Day 2!
+- `18.92–20.20` Dad starts a lawn tycoon.
+- `20.48–22.30` He mows every lawn in Roblox.
+- `22.68–23.16` Day 3!
+- `23.38–27.18` He fires up the grill and feeds the whole server 1 million burgers!
+- `27.18–28.34` Day 4!
+- `28.58–31.62` 10 ,000 players follow him everywhere, calling him dad.
+- `31.88–34.14` Everyone who subscribes gets a dad high five!
+- `34.84–35.84` Day 5!
+- `36.20–39.58` The hardest obby in Roblox, a tower of lava.
+- `39.84–41.42` You've failed 99 times.
+- `42.02–42.98` It's impossible!
+- `43.32–44.60` The lava's too hot!
+- `44.96–45.52` Too hot?
+- `45.60–46.72` Who touched the thermostat?
+- `46.86–49.56` He turns it down and the lava freezes solid.
+- `49.84–51.46` Dad, you're a legend!
+- `52.14–54.18` Comment dad if your dad's a legend too!
+- `54.66–56.08` Wanna hear my joke again?

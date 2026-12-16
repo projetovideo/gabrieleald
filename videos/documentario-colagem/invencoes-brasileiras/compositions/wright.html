@@ -1,0 +1,95 @@
+<template>
+<style>
+#wright { position:absolute; inset:0; overflow:hidden; }
+#wright .palco { position:absolute; inset:0; }
+#wright .peca { position:absolute; }
+#wright .in { width:100%; height:100%; }
+#wright .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#wright .cartao img { display:block; width:100%; height:auto; }
+#wright .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#wright .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#wright .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#wright .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#wright svg { width:100%; height:100%; overflow:visible; }
+#wright .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#wright .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#wright .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#wright .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#wright .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#wright .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#wright .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#wright .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#wright .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#wright .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#wright .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="wright" data-composition-id="wright" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="wright-palco">
+<div id="wright-foto1" class="clip peca" data-start="0.14" data-duration="2.99" data-track-index="1" style="z-index:5;left:190.0px;top:400px;width:700px;" ><div id="wright-foto1-in" class="in"><div class="cartao"><img src="assets/img/wright_irmaos.jpg"></div><div class="foto-leg">IRMÃOS WRIGHT, EUA</div></div></div>
+<div id="wright-etq2" class="clip peca" data-start="2.08" data-duration="1.05" data-track-index="2" style="z-index:8;left:300px;top:1010px;" ><div id="wright-etq2-in" class="in"><div class="etq" style="font-size:46px">“voaram antes”</div></div></div>
+<div id="wright-cin3" class="clip peca" data-start="3.18" data-duration="0.78" data-track-index="3" style="z-index:12;left:150px;width:780px;top:820px;" ><div id="wright-cin3-in" class="in"><div class="cin" style="font-size:100px"><span class="kn" id="wright-cin3-w0">E</span> <span class="kw" id="wright-cin3-w1">voaram.</span> </div></div></div>
+<div id="wright-foto4" class="clip peca" data-start="3.94" data-duration="2.07" data-track-index="4" style="z-index:5;left:70.0px;top:400px;width:940px;" ><div id="wright-foto4-in" class="in"><div class="cartao"><img src="assets/img/wright_flyer_1903.jpg"></div><div class="foto-leg">KITTY HAWK, EUA, 1903</div></div></div>
+<div id="wright-etq5" class="clip peca" data-start="5.54" data-duration="0.47" data-track-index="5" style="z-index:8;left:640px;top:960px;" ><div id="wright-etq5-in" class="in"><div class="etq" style="font-size:52px">trilho</div></div></div>
+<div id="wright-lin6" class="clip peca" data-start="5.48" data-duration="0.53" data-track-index="6" style="z-index:9;left:427.0px;top:717.0px;width:160px;height:160px;--cor:#F8DC00;--larg:9;" ><div id="wright-lin6-in" class="in"><svg viewBox="0 0 400 400"><path class="ln" pathLength="1" d="M40 340 C 120 320, 250 260, 330 110"/><path class="ln" pathLength="1" d="M282 128 L332 104 L338 160"/></svg></div></div>
+<div id="wright-lin7" class="clip peca" data-start="6.22" data-duration="2.586" data-track-index="7" style="z-index:6;left:90.0px;top:420.0px;width:900px;height:600px;--cor:#F3EBDD;--larg:6;" ><div id="wright-lin7-in" class="in"><svg viewBox="0 0 600 400">
+<path class="ln" pathLength="1" d="M60 380 L120 60 L180 380"/><line class="ln" pathLength="1" x1="80" y1="280" x2="160" y2="280"/><line class="ln" pathLength="1" x1="98" y1="180" x2="142" y2="180"/>
+<line class="ln" pathLength="1" x1="72" y1="320" x2="152" y2="230"/><line class="ln" pathLength="1" x1="168" y1="320" x2="88" y2="230"/>
+<circle class="ln" pathLength="1" cx="120" cy="60" r="12"/>
+<rect class="ln" pathLength="1" x="100" y="200" width="40" height="50"/><line class="ln" pathLength="1" x1="120" y1="72" x2="120" y2="200"/>
+<path class="ln" pathLength="1" d="M132 62 L190 380 L590 380"/>
+<line class="ln" pathLength="1" x1="20" y1="388" x2="590" y2="388"/>
+</svg></div></div>
+<div id="wright-lin8" class="clip peca" data-start="6.82" data-duration="1.986" data-track-index="8" style="z-index:7;left:630.0px;top:825.0px;width:300px;height:150px;--cor:#F3EBDD;--larg:7;" ><div id="wright-lin8-in" class="in"><svg viewBox="0 0 400 200">
+<line class="ln" pathLength="1" x1="60" y1="70" x2="340" y2="70"/><line class="ln" pathLength="1" x1="60" y1="130" x2="340" y2="130"/>
+<line class="ln" pathLength="1" x1="110" y1="70" x2="110" y2="130"/><line class="ln" pathLength="1" x1="200" y1="70" x2="200" y2="130"/><line class="ln" pathLength="1" x1="290" y1="70" x2="290" y2="130"/>
+<path class="ln" pathLength="1" d="M340 100 L390 100"/><rect class="ln" pathLength="1" x="370" y="86" width="16" height="28"/>
+<path class="ln" pathLength="1" d="M60 100 L10 100"/><rect class="ln" pathLength="1" x="8" y="80" width="10" height="40"/>
+<line class="ln" pathLength="1" x1="150" y1="130" x2="150" y2="160"/><line class="ln" pathLength="1" x1="250" y1="130" x2="250" y2="160"/><line class="ln" pathLength="1" x1="140" y1="160" x2="260" y2="160"/>
+</svg></div></div>
+<div id="wright-etq9" class="clip peca" data-start="7.58" data-duration="1.226" data-track-index="1" style="z-index:8;left:140px;top:340px;" ><div id="wright-etq9-in" class="in"><div class="etq" style="font-size:56px">catapulta</div></div></div>
+<div id="wright-lin10" class="clip peca" data-start="9.786" data-duration="1.582" data-track-index="2" style="z-index:8;left:180.0px;top:850.0px;width:300px;height:300px;--cor:#F3EBDD;--larg:8;" ><div id="wright-lin10-in" class="in"><svg viewBox="0 0 400 400">
+<rect class="ln" pathLength="1" x="130" y="40" width="140" height="320" rx="14"/><line class="ln" pathLength="1" x1="130" y1="150" x2="270" y2="150"/>
+<line class="ln" pathLength="1" x1="250" y1="80" x2="250" y2="120"/><line class="ln" pathLength="1" x1="250" y1="180" x2="250" y2="250"/>
+<line class="ln" pathLength="1" x1="150" y1="360" x2="150" y2="378"/><line class="ln" pathLength="1" x1="250" y1="360" x2="250" y2="378"/>
+</svg></div></div>
+<div id="wright-lin11" class="clip peca" data-start="10.546" data-duration="0.822" data-track-index="3" style="z-index:7;left:30.0px;top:900.0px;width:200px;height:200px;--cor:#F3EBDD;--larg:8;" ><div id="wright-lin11-in" class="in"><svg viewBox="0 0 400 400"><line class="ln" pathLength="1" x1="20" y1="140" x2="160" y2="140"/><line class="ln" pathLength="1" x1="0" y1="200" x2="170" y2="200"/><line class="ln" pathLength="1" x1="30" y1="260" x2="160" y2="260"/></svg></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#wright-palco",{scale:1},{scale:1.035,duration:11.368,ease:"none"},0);
+tl.fromTo("#wright-foto1-in",{opacity:0,scale:1.1,rotation:6},{opacity:1,scale:1,rotation:-2,duration:0.25,ease:"power3.out"},0.14);
+tl.fromTo("#wright-foto1",{scale:1,x:0},{scale:1.04,x:0,duration:2.99,ease:"none"},0.14);
+tl.fromTo("#wright-etq2-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(14)"},2.08);
+tl.fromTo("#wright-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.33);
+tl.fromTo("#wright-cin3-w0",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},3.16);
+tl.fromTo("#wright-cin3-w1",{opacity:0,y:14},{opacity:1,y:0,duration:0.12,ease:"power2.out"},3.34);
+tl.fromTo("#wright-cin3",{scale:1,x:0},{scale:1.03,x:0,duration:0.78,ease:"none"},3.18);
+tl.fromTo("#wright-foto4-in",{opacity:0,scale:1.1,rotation:9},{opacity:1,scale:1,rotation:1,duration:0.25,ease:"power3.out"},3.94);
+tl.fromTo("#wright-foto4",{scale:1,x:0},{scale:1.04,x:0,duration:2.07,ease:"none"},3.94);
+tl.fromTo("#wright-etq5-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(6)"},5.54);
+tl.fromTo("#wright-etq5-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},5.79);
+tl.fromTo("#wright-lin6-in",{opacity:0},{opacity:1,duration:0.05},5.48);
+tl.fromTo("#wright-lin6 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.3,stagger:0.04,ease:"power2.out"},5.48);
+tl.fromTo("#wright-lin6",{scale:1,x:0},{scale:1.03,x:0,duration:0.53,ease:"none"},5.48);
+tl.fromTo("#wright-lin7-in",{opacity:0},{opacity:1,duration:0.05},6.22);
+tl.fromTo("#wright-lin7 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.9,stagger:0.04,ease:"power2.out"},6.22);
+tl.fromTo("#wright-lin7",{scale:1,x:0},{scale:1.03,x:0,duration:2.586,ease:"none"},6.22);
+tl.fromTo("#wright-lin8-in",{opacity:0},{opacity:1,duration:0.05},6.82);
+tl.fromTo("#wright-lin8 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.4,stagger:0.04,ease:"power2.out"},6.82);
+tl.fromTo("#wright-lin8",{scale:1,x:0},{scale:1.03,x:0,duration:1.986,ease:"none"},6.82);
+tl.to("#wright-lin8-in",{x:260,y:-520,rotation:-18,duration:0.45,ease:"power2.inOut"},7.72);
+tl.fromTo("#wright-etq9-in",{rotation:-3,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-3,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(9)"},7.58);
+tl.fromTo("#wright-etq9-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},7.83);
+tl.fromTo("#wright-lin10-in",{opacity:0},{opacity:1,duration:0.05},9.786);
+tl.fromTo("#wright-lin10 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.35,stagger:0.04,ease:"power2.out"},9.786);
+tl.fromTo("#wright-lin10",{scale:1,x:0},{scale:1.03,x:0,duration:1.582,ease:"none"},9.786);
+tl.fromTo("#wright-lin11-in",{opacity:0},{opacity:1,duration:0.05},10.546);
+tl.fromTo("#wright-lin11 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.2,stagger:0.04,ease:"power2.out"},10.546);
+tl.fromTo("#wright-lin11",{scale:1,x:0},{scale:1.03,x:0,duration:0.822,ease:"none"},10.546);
+tl.to("#wright-lin10-in",{x:460,y:-560,rotation:28,duration:0.7,ease:"power2.inOut"},10.516);
+window.__timelines["wright"] = tl;
+})();
+</script>
+</template>

@@ -1,0 +1,45 @@
+{
+ "video": "teste-kit-grandma.mp4",
+ "duracao": 17.67,
+ "eventos_10s": 18.7,
+ "eventos_por_janela_10s": [
+  18,
+  15
+ ],
+ "cortes_10s": 8.5,
+ "plano_medio_s": 1.1,
+ "palavras": 47,
+ "ppm": 160,
+ "queda_mediana_db": 7.1,
+ "queda_p90_db": 8.6,
+ "quedas_acima_10db_pct": 0,
+ "piores_quedas": [
+  [
+   14.07,
+   0.35,
+   8.7
+  ],
+  [
+   1.25,
+   0.65,
+   8.5
+  ],
+  [
+   8.19,
+   0.47,
+   7.9
+  ],
+  [
+   5.8,
+   0.41,
+   7.4
+  ],
+  [
+   3.09,
+   0.55,
+   6.8
+  ]
+ ],
+ "lufs": -13.8,
+ "pico_dbfs": -2.8
+}

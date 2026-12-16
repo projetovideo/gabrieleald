@@ -1,0 +1,1526 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "This egg cost one Robux.",
+"pausa": 0.3
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "This is level one.",
+"pausa": 0.3
+},
+{
+"id": "l003",
+"papel": "narrador",
+"texto": "This is level twenty-five.",
+"pausa": 0.3
+},
+{
+"id": "l004",
+"papel": "narrador",
+"texto": "This is level fifty.",
+"pausa": 0.3
+},
+{
+"id": "l005",
+"papel": "narrador",
+"texto": "And THIS... is level one hundred.",
+"pausa": 0.3
+},
+{
+"id": "l006",
+"papel": "rewind",
+"texto": "It's LOOKING at me!",
+"pausa": 0.3
+},
+{
+"id": "l007",
+"papel": "narrador",
+"texto": "Nobody knew what was inside.",
+"pausa": 0.3
+},
+{
+"id": "l008",
+"papel": "narrador",
+"texto": "And nobody saw the one word missing on the tag.",
+"pausa": 0.3
+},
+{
+"id": "l009",
+"papel": "narrador",
+"texto": "Can YOU find it before level one hundred?",
+"pausa": 0.6
+},
+{
+"id": "l010",
+"papel": "day",
+"texto": "Level one!",
+"pausa": 0.3
+},
+{
+"id": "l011",
+"papel": "narrador",
+"texto": "A sunny garden. A picnic. A big cake.",
+"pausa": 0.3
+},
+{
+"id": "l012",
+"papel": "narrador",
+"texto": "And Dad's egg shop.",
+"pausa": 0.3
+},
+{
+"id": "l013",
+"papel": "inverted",
+"texto": "The golden one! One MILLION Robux!",
+"pausa": 0.3
+},
+{
+"id": "l014",
+"papel": "narrador",
+"texto": "It was gold. It was shiny. And it smelled like chocolate.",
+"pausa": 0.3
+},
+{
+"id": "l015",
+"papel": "rewind",
+"texto": "I have... one Robux.",
+"pausa": 0.3
+},
+{
+"id": "l016",
+"papel": "dad",
+"texto": "Then you get that one.",
+"pausa": 0.3
+},
+{
+"id": "l017",
+"papel": "narrador",
+"texto": "Dad picked it up with kitchen tongs.",
+"pausa": 0.3
+},
+{
+"id": "l018",
+"papel": "mia",
+"texto": "Why the tongs?",
+"pausa": 0.3
+},
+{
+"id": "l019",
+"papel": "dad",
+"texto": "No refunds.",
+"pausa": 0.3
+},
+{
+"id": "l020",
+"papel": "rewind",
+"texto": "The tag says... it GETS bigger every level!",
+"pausa": 0.3
+},
+{
+"id": "l021",
+"papel": "mia",
+"texto": "There's coffee on that word.",
+"pausa": 0.3
+},
+{
+"id": "l022",
+"papel": "rewind",
+"texto": "It's fine! I can read!",
+"pausa": 0.3
+},
+{
+"id": "l023",
+"papel": "oops",
+"texto": "I'm naming it Nugget!",
+"pausa": 0.3
+},
+{
+"id": "l024",
+"papel": "mia",
+"texto": "You can't name an egg Nugget.",
+"pausa": 0.3
+},
+{
+"id": "l025",
+"papel": "oops",
+"texto": "It was that or Ketchup.",
+"pausa": 0.3
+},
+{
+"id": "l026",
+"papel": "inverted",
+"texto": "Ugly egg! Poke. Poke. Poke.",
+"pausa": 0.3
+},
+{
+"id": "l027",
+"papel": "narrador",
+"texto": "Everybody touched the egg. Everybody except Dad.",
+"pausa": 0.3
+},
+{
+"id": "l028",
+"papel": "narrador",
+"texto": "And on the egg, there was one gray button.",
+"pausa": 0.3
+},
+{
+"id": "l029",
+"papel": "mia",
+"texto": "Rebirth. Locked until level one hundred.",
+"pausa": 0.3
+},
+{
+"id": "l030",
+"papel": "oops",
+"texto": "What does it do?",
+"pausa": 0.3
+},
+{
+"id": "l031",
+"papel": "rewind",
+"texto": "Nothing! It's locked! Now... level UP!",
+"pausa": 0.3
+},
+{
+"id": "l032",
+"papel": "narrador",
+"texto": "Rewind gave it a hug. Level two!",
+"pausa": 0.3
+},
+{
+"id": "l033",
+"papel": "narrador",
+"texto": "Mia sang a song. Level three!",
+"pausa": 0.3
+},
+{
+"id": "l034",
+"papel": "narrador",
+"texto": "Oops dropped it on his foot. Level TEN!",
+"pausa": 0.3
+},
+{
+"id": "l035",
+"papel": "narrador",
+"texto": "And the whole world went white.",
+"pausa": 0.6
+},
+{
+"id": "l036",
+"papel": "day",
+"texto": "Level ten!",
+"pausa": 0.3
+},
+{
+"id": "l037",
+"papel": "mia",
+"texto": "Whoa. Where are we?",
+"pausa": 0.3
+},
+{
+"id": "l038",
+"papel": "narrador",
+"texto": "The garden was gone. This was a jungle.",
+"pausa": 0.3
+},
+{
+"id": "l039",
+"papel": "narrador",
+"texto": "Green trees, taller than a house.",
+"pausa": 0.3
+},
+{
+"id": "l040",
+"papel": "rewind",
+"texto": "A new map! I unlocked a NEW MAP!",
+"pausa": 0.3
+},
+{
+"id": "l041",
+"papel": "narrador",
+"texto": "And the egg was as tall as Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l042",
+"papel": "oops",
+"texto": "Nugget! You got so BIG!",
+"pausa": 0.3
+},
+{
+"id": "l043",
+"papel": "mia",
+"texto": "These trees have no branches.",
+"pausa": 0.3
+},
+{
+"id": "l044",
+"papel": "narrador",
+"texto": "Mia opened her notebook. Weird thing number one.",
+"pausa": 0.3
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "Then they heard a helicopter.",
+"pausa": 0.3
+},
+{
+"id": "l046",
+"papel": "inverted",
+"texto": "Finally! My private helicopter!",
+"pausa": 0.3
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "It was not a helicopter.",
+"pausa": 0.3
+},
+{
+"id": "l048",
+"papel": "narrador",
+"texto": "It had wings. And stripes. And a tail like a SWORD.",
+"pausa": 0.3
+},
+{
+"id": "l049",
+"papel": "rewind",
+"texto": "RUN!",
+"pausa": 0.3
+},
+{
+"id": "l050",
+"papel": "narrador",
+"texto": "A bee! As big as a cow!",
+"pausa": 0.3
+},
+{
+"id": "l051",
+"papel": "oops",
+"texto": "Nice cow. Niiice cow.",
+"pausa": 0.3
+},
+{
+"id": "l052",
+"papel": "narrador",
+"texto": "It landed on Oops. It sniffed him.",
+"pausa": 0.3
+},
+{
+"id": "l053",
+"papel": "narrador",
+"texto": "And it licked the ketchup off his face.",
+"pausa": 0.3
+},
+{
+"id": "l054",
+"papel": "oops",
+"texto": "I think... she's my best friend now.",
+"pausa": 0.3
+},
+{
+"id": "l055",
+"papel": "rewind",
+"texto": "This game has AMAZING graphics!",
+"pausa": 0.3
+},
+{
+"id": "l056",
+"papel": "narrador",
+"texto": "Now YOU look. One thing in this jungle does not belong here.",
+"pausa": 0.3
+},
+{
+"id": "l057",
+"papel": "narrador",
+"texto": "Look behind the trees. It's orange.",
+"pausa": 0.7
+},
+{
+"id": "l058",
+"papel": "narrador",
+"texto": "Did you see it? They didn't.",
+"pausa": 0.3
+},
+{
+"id": "l059",
+"papel": "narrador",
+"texto": "One giant drop of water fell on the egg.",
+"pausa": 0.3
+},
+{
+"id": "l060",
+"papel": "narrador",
+"texto": "Ding! Ding! Ding!",
+"pausa": 0.6
+},
+{
+"id": "l061",
+"papel": "day",
+"texto": "Level twenty-five!",
+"pausa": 0.3
+},
+{
+"id": "l062",
+"papel": "narrador",
+"texto": "Now the egg was as big as a car.",
+"pausa": 0.3
+},
+{
+"id": "l063",
+"papel": "narrador",
+"texto": "And the ground was red. And white. In perfect squares.",
+"pausa": 0.3
+},
+{
+"id": "l064",
+"papel": "rewind",
+"texto": "The CHECKERS Desert! Legendary map!",
+"pausa": 0.3
+},
+{
+"id": "l065",
+"papel": "inverted",
+"texto": "It's soft. Why is the desert SOFT?",
+"pausa": 0.3
+},
+{
+"id": "l066",
+"papel": "mia",
+"texto": "Weird thing number two.",
+"pausa": 0.3
+},
+{
+"id": "l067",
+"papel": "narrador",
+"texto": "Then, the ground started to march.",
+"pausa": 0.3
+},
+{
+"id": "l068",
+"papel": "narrador",
+"texto": "Ants. One hundred ants. As big as dogs.",
+"pausa": 0.3
+},
+{
+"id": "l069",
+"papel": "oops",
+"texto": "Awww! Puppies!",
+"pausa": 0.3
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "The puppies picked up the egg.",
+"pausa": 0.3
+},
+{
+"id": "l071",
+"papel": "rewind",
+"texto": "HEY! That's my Nugget!",
+"pausa": 0.3
+},
+{
+"id": "l072",
+"papel": "narrador",
+"texto": "And they ran.",
+"pausa": 0.3
+},
+{
+"id": "l073",
+"papel": "rewind",
+"texto": "How do you stop one hundred ants?!",
+"pausa": 0.3
+},
+{
+"id": "l074",
+"papel": "mia",
+"texto": "Ants always follow a line.",
+"pausa": 0.3
+},
+{
+"id": "l075",
+"papel": "narrador",
+"texto": "So Mia drew one. With ketchup.",
+"pausa": 0.3
+},
+{
+"id": "l076",
+"papel": "narrador",
+"texto": "The line went left. The ants went left.",
+"pausa": 0.3
+},
+{
+"id": "l077",
+"papel": "narrador",
+"texto": "The line made a circle. The ants made a circle.",
+"pausa": 0.3
+},
+{
+"id": "l078",
+"papel": "narrador",
+"texto": "And the line ended... at Inverted.",
+"pausa": 0.3
+},
+{
+"id": "l079",
+"papel": "inverted",
+"texto": "Why am I covered in KETCHUP?!",
+"pausa": 0.3
+},
+{
+"id": "l080",
+"papel": "narrador",
+"texto": "One hundred ants dropped the egg. And picked up Inverted.",
+"pausa": 0.3
+},
+{
+"id": "l081",
+"papel": "inverted",
+"texto": "You'll hear from my LAWYER!",
+"pausa": 0.3
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "And then, the egg... giggled.",
+"pausa": 0.3
+},
+{
+"id": "l083",
+"papel": "rewind",
+"texto": "Did it just LAUGH?",
+"pausa": 0.3
+},
+{
+"id": "l084",
+"papel": "narrador",
+"texto": "Ding! Ding! Ding!",
+"pausa": 0.6
+},
+{
+"id": "l085",
+"papel": "day",
+"texto": "Level forty!",
+"pausa": 0.3
+},
+{
+"id": "l086",
+"papel": "narrador",
+"texto": "The egg was as big as a house.",
+"pausa": 0.3
+},
+{
+"id": "l087",
+"papel": "narrador",
+"texto": "And in front of them... a pink mountain. With sprinkles.",
+"pausa": 0.3
+},
+{
+"id": "l088",
+"papel": "oops",
+"texto": "This is the best day of my LIFE!",
+"pausa": 0.3
+},
+{
+"id": "l089",
+"papel": "narrador",
+"texto": "On the top, there was a tower. And the tower was on fire.",
+"pausa": 0.3
+},
+{
+"id": "l090",
+"papel": "mia",
+"texto": "Who puts a candle on a mountain?",
+"pausa": 0.3
+},
+{
+"id": "l091",
+"papel": "narrador",
+"texto": "Weird thing number three.",
+"pausa": 0.3
+},
+{
+"id": "l092",
+"papel": "narrador",
+"texto": "They pushed the egg up. And up. And up.",
+"pausa": 0.3
+},
+{
+"id": "l093",
+"papel": "narrador",
+"texto": "And on the top of the mountain, somebody was waiting.",
+"pausa": 0.3
+},
+{
+"id": "l094",
+"papel": "inverted",
+"texto": "You've been... INVERTED!",
+"pausa": 0.3
+},
+{
+"id": "l095",
+"papel": "narrador",
+"texto": "He had a crown. He had one hundred ants. He had frosting in his hair.",
+"pausa": 0.3
+},
+{
+"id": "l096",
+"papel": "inverted",
+"texto": "I am the KING of this mountain!",
+"pausa": 0.3
+},
+{
+"id": "l097",
+"papel": "rewind",
+"texto": "You were gone for TWO MINUTES!",
+"pausa": 0.3
+},
+{
+"id": "l098",
+"papel": "inverted",
+"texto": "And that egg... goes DOWN!",
+"pausa": 0.3
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "He pushed the egg. The egg didn't move.",
+"pausa": 0.3
+},
+{
+"id": "l100",
+"papel": "narrador",
+"texto": "He kicked the egg. The egg didn't move.",
+"pausa": 0.3
+},
+{
+"id": "l101",
+"papel": "narrador",
+"texto": "Oops sneezed.",
+"pausa": 0.3
+},
+{
+"id": "l102",
+"papel": "oops",
+"texto": "Oops.",
+"pausa": 0.3
+},
+{
+"id": "l103",
+"papel": "narrador",
+"texto": "The egg rolled!",
+"pausa": 0.3
+},
+{
+"id": "l104",
+"papel": "narrador",
+"texto": "Down the frosting! Over the sprinkles! Faster! FASTER!",
+"pausa": 0.3
+},
+{
+"id": "l105",
+"papel": "rewind",
+"texto": "NUGGEEEET!",
+"pausa": 0.3
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "Rewind ran on top of it. Backwards. Screaming.",
+"pausa": 0.3
+},
+{
+"id": "l107",
+"papel": "narrador",
+"texto": "It jumped off the mountain...",
+"pausa": 0.3
+},
+{
+"id": "l108",
+"papel": "narrador",
+"texto": "...and it landed in something wet.",
+"pausa": 0.6
+},
+{
+"id": "l109",
+"papel": "day",
+"texto": "Level fifty!",
+"pausa": 0.3
+},
+{
+"id": "l110",
+"papel": "narrador",
+"texto": "The egg was as big as a ship.",
+"pausa": 0.3
+},
+{
+"id": "l111",
+"papel": "narrador",
+"texto": "Good. Because now they needed a ship.",
+"pausa": 0.3
+},
+{
+"id": "l112",
+"papel": "narrador",
+"texto": "All around them, there was a sea. A bright yellow sea.",
+"pausa": 0.3
+},
+{
+"id": "l113",
+"papel": "mia",
+"texto": "Nobody drinks the yellow water.",
+"pausa": 0.3
+},
+{
+"id": "l114",
+"papel": "oops",
+"texto": "Too late. It's LEMONADE!",
+"pausa": 0.3
+},
+{
+"id": "l115",
+"papel": "narrador",
+"texto": "Weird thing number four.",
+"pausa": 0.3
+},
+{
+"id": "l116",
+"papel": "narrador",
+"texto": "Inverted sailed next to them. On his golden egg.",
+"pausa": 0.3
+},
+{
+"id": "l117",
+"papel": "inverted",
+"texto": "My egg is better! My egg is... sweating?",
+"pausa": 0.3
+},
+{
+"id": "l118",
+"papel": "narrador",
+"texto": "Eggs don't sweat. Chocolate does.",
+"pausa": 0.3
+},
+{
+"id": "l119",
+"papel": "narrador",
+"texto": "Then it got cold. Very cold.",
+"pausa": 0.3
+},
+{
+"id": "l120",
+"papel": "rewind",
+"texto": "ICEBERG!",
+"pausa": 0.3
+},
+{
+"id": "l121",
+"papel": "mia",
+"texto": "Icebergs are not CUBES, Rewind!",
+"pausa": 0.3
+},
+{
+"id": "l122",
+"papel": "rewind",
+"texto": "This one is premium!",
+"pausa": 0.3
+},
+{
+"id": "l123",
+"papel": "narrador",
+"texto": "CRUNCH! The egg got its first crack.",
+"pausa": 0.3
+},
+{
+"id": "l124",
+"papel": "narrador",
+"texto": "And inside the egg... something moved.",
+"pausa": 0.4
+},
+{
+"id": "l125",
+"papel": "narrador",
+"texto": "Tap. Tap. Tap.",
+"pausa": 0.3
+},
+{
+"id": "l126",
+"papel": "rewind",
+"texto": "Hello? Nugget?",
+"pausa": 0.3
+},
+{
+"id": "l127",
+"papel": "narrador",
+"texto": "Tap. Tap.",
+"pausa": 0.3
+},
+{
+"id": "l128",
+"papel": "oops",
+"texto": "She says hi!",
+"pausa": 0.3
+},
+{
+"id": "l129",
+"papel": "narrador",
+"texto": "BOOM.",
+"pausa": 0.4
+},
+{
+"id": "l130",
+"papel": "narrador",
+"texto": "BOOM.",
+"pausa": 0.4
+},
+{
+"id": "l131",
+"papel": "narrador",
+"texto": "Something was walking. Something HUGE.",
+"pausa": 0.3
+},
+{
+"id": "l132",
+"papel": "narrador",
+"texto": "And then, somebody picked up the sea.",
+"pausa": 0.3
+},
+{
+"id": "l133",
+"papel": "mia",
+"texto": "You can't pick up a SEA!",
+"pausa": 0.3
+},
+{
+"id": "l134",
+"papel": "narrador",
+"texto": "The sea tilted. Everybody slid.",
+"pausa": 0.3
+},
+{
+"id": "l135",
+"papel": "narrador",
+"texto": "They fell for ten seconds. Into the dark.",
+"pausa": 0.6
+},
+{
+"id": "l136",
+"papel": "day",
+"texto": "Level seventy-five!",
+"pausa": 0.3
+},
+{
+"id": "l137",
+"papel": "narrador",
+"texto": "The egg was as big as a castle.",
+"pausa": 0.3
+},
+{
+"id": "l138",
+"papel": "narrador",
+"texto": "And they were in a cave. It was warm. It was soft. And...",
+"pausa": 0.3
+},
+{
+"id": "l139",
+"papel": "oops",
+"texto": "EWWW! Who did THAT?",
+"pausa": 0.3
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "The smell had a color. It was green.",
+"pausa": 0.3
+},
+{
+"id": "l141",
+"papel": "rewind",
+"texto": "It smells like... cheese.",
+"pausa": 0.3
+},
+{
+"id": "l142",
+"papel": "mia",
+"texto": "It smells like your DAD.",
+"pausa": 0.3
+},
+{
+"id": "l143",
+"papel": "narrador",
+"texto": "Inverted fainted. He woke up. He fainted again.",
+"pausa": 0.3
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "And the egg was stuck in the door.",
+"pausa": 0.3
+},
+{
+"id": "l145",
+"papel": "rewind",
+"texto": "Everybody, push!",
+"pausa": 0.3
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "One. Two. Three!",
+"pausa": 0.3
+},
+{
+"id": "l147",
+"papel": "narrador",
+"texto": "POP!",
+"pausa": 0.3
+},
+{
+"id": "l148",
+"papel": "mia",
+"texto": "Rewind. Look at the cave.",
+"pausa": 0.3
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "The cave had shoelaces.",
+"pausa": 0.3
+},
+{
+"id": "l150",
+"papel": "rewind",
+"texto": "Cool design!",
+"pausa": 0.3
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "Rewind was very good at Roblox. He was not good at clues.",
+"pausa": 0.6
+},
+{
+"id": "l152",
+"papel": "day",
+"texto": "Level ninety!",
+"pausa": 0.3
+},
+{
+"id": "l153",
+"papel": "narrador",
+"texto": "The egg was as big as a mountain.",
+"pausa": 0.3
+},
+{
+"id": "l154",
+"papel": "narrador",
+"texto": "BOOM. BOOM. BOOM.",
+"pausa": 0.3
+},
+{
+"id": "l155",
+"papel": "narrador",
+"texto": "The footsteps were back. And a shadow covered everything.",
+"pausa": 0.3
+},
+{
+"id": "l156",
+"papel": "giant",
+"texto": "WHERE... ARE... YOU?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l157",
+"papel": "inverted",
+"texto": "It's the FINAL BOSS!",
+"pausa": 0.3
+},
+{
+"id": "l158",
+"papel": "narrador",
+"texto": "The giant had legs like towers. And a metal sword as big as a bus.",
+"pausa": 0.3
+},
+{
+"id": "l159",
+"papel": "rewind",
+"texto": "We fight together! CHAAARGE!",
+"pausa": 0.3
+},
+{
+"id": "l160",
+"papel": "narrador",
+"texto": "They attacked the giant's shoe.",
+"pausa": 0.3
+},
+{
+"id": "l161",
+"papel": "narrador",
+"texto": "Punch! Kick! Bite!",
+"pausa": 0.3
+},
+{
+"id": "l162",
+"papel": "narrador",
+"texto": "The giant scratched her foot.",
+"pausa": 0.3
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "And everybody flew.",
+"pausa": 0.3
+},
+{
+"id": "l164",
+"papel": "giant",
+"texto": "REWIND... DINNER...",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l165",
+"papel": "rewind",
+"texto": "Wait. How does the boss know my NAME?",
+"pausa": 0.3
+},
+{
+"id": "l166",
+"papel": "mia",
+"texto": "And why does the boss make... dinner?",
+"pausa": 0.3
+},
+{
+"id": "l167",
+"papel": "narrador",
+"texto": "Nobody moved.",
+"pausa": 0.3
+},
+{
+"id": "l168",
+"papel": "mia",
+"texto": "Rewind. Give me the tag.",
+"pausa": 0.6
+},
+{
+"id": "l169",
+"papel": "day",
+"texto": "Level ninety-nine!",
+"pausa": 0.3
+},
+{
+"id": "l170",
+"papel": "narrador",
+"texto": "Mia opened her notebook.",
+"pausa": 0.3
+},
+{
+"id": "l171",
+"papel": "mia",
+"texto": "Trees with no branches. That was GRASS!",
+"pausa": 0.3
+},
+{
+"id": "l172",
+"papel": "mia",
+"texto": "A soft desert with red squares. The picnic blanket!",
+"pausa": 0.3
+},
+{
+"id": "l173",
+"papel": "mia",
+"texto": "A candle on a mountain. The CAKE!",
+"pausa": 0.3
+},
+{
+"id": "l174",
+"papel": "mia",
+"texto": "A yellow sea, with ice cubes. Lemonade!",
+"pausa": 0.3
+},
+{
+"id": "l175",
+"papel": "mia",
+"texto": "And that cave was your dad's SHOE!",
+"pausa": 0.3
+},
+{
+"id": "l176",
+"papel": "oops",
+"texto": "I knew it smelled like family.",
+"pausa": 0.3
+},
+{
+"id": "l177",
+"papel": "narrador",
+"texto": "Then Mia cleaned the coffee off the tag.",
+"pausa": 0.3
+},
+{
+"id": "l178",
+"papel": "narrador",
+"texto": "It did not say, it GETS bigger.",
+"pausa": 0.3
+},
+{
+"id": "l179",
+"papel": "narrador",
+"texto": "It said... it LOOKS bigger.",
+"pausa": 0.3
+},
+{
+"id": "l180",
+"papel": "rewind",
+"texto": "The egg never grew.",
+"pausa": 0.3
+},
+{
+"id": "l181",
+"papel": "mia",
+"texto": "WE got smaller.",
+"pausa": 0.3
+},
+{
+"id": "l182",
+"papel": "narrador",
+"texto": "Everybody who touched the egg. That's why Dad used tongs!",
+"pausa": 0.3
+},
+{
+"id": "l183",
+"papel": "narrador",
+"texto": "And the final boss...",
+"pausa": 0.3
+},
+{
+"id": "l184",
+"papel": "mom",
+"texto": "Rewind! Dinner! Where are those kids?",
+"pausa": 0.3
+},
+{
+"id": "l185",
+"papel": "narrador",
+"texto": "...was Mom. With a spatula.",
+"pausa": 0.3
+},
+{
+"id": "l186",
+"papel": "narrador",
+"texto": "Rewind Kid was smaller than an ant.",
+"pausa": 0.3
+},
+{
+"id": "l187",
+"papel": "inverted",
+"texto": "I'm THIS big?!",
+"pausa": 0.3
+},
+{
+"id": "l188",
+"papel": "narrador",
+"texto": "And then, behind them... crack.",
+"pausa": 0.6
+},
+{
+"id": "l189",
+"papel": "day",
+"texto": "Level one hundred!",
+"pausa": 0.3
+},
+{
+"id": "l190",
+"papel": "narrador",
+"texto": "The egg opened.",
+"pausa": 0.3
+},
+{
+"id": "l191",
+"papel": "narrador",
+"texto": "First, one eye. Bigger than a door.",
+"pausa": 0.3
+},
+{
+"id": "l192",
+"papel": "narrador",
+"texto": "Then, the teeth.",
+"pausa": 0.3
+},
+{
+"id": "l193",
+"papel": "oops",
+"texto": "Nugget is a DINOSAUR!",
+"pausa": 0.3
+},
+{
+"id": "l194",
+"papel": "oops",
+"texto": "A DINO... NUGGET!",
+"pausa": 0.3
+},
+{
+"id": "l195",
+"papel": "mia",
+"texto": "Okay. That name is perfect.",
+"pausa": 0.3
+},
+{
+"id": "l196",
+"papel": "nugget",
+"texto": "Rawr?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.1:formant=shifted"
+},
+{
+"id": "l197",
+"papel": "narrador",
+"texto": "She was a baby. She was cute. And she was hungry.",
+"pausa": 0.3
+},
+{
+"id": "l198",
+"papel": "rewind",
+"texto": "RUUUN!",
+"pausa": 0.3
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "They ran across the desert. They ran into the jungle.",
+"pausa": 0.3
+},
+{
+"id": "l200",
+"papel": "narrador",
+"texto": "Nugget thought it was a game.",
+"pausa": 0.3
+},
+{
+"id": "l201",
+"papel": "narrador",
+"texto": "And Oops tripped. Of course he did.",
+"pausa": 0.3
+},
+{
+"id": "l202",
+"papel": "oops",
+"texto": "Go without me! Tell the bee I love her!",
+"pausa": 0.3
+},
+{
+"id": "l203",
+"papel": "narrador",
+"texto": "The big mouth opened...",
+"pausa": 0.3
+},
+{
+"id": "l204",
+"papel": "narrador",
+"texto": "And somebody jumped in front of Oops.",
+"pausa": 0.3
+},
+{
+"id": "l205",
+"papel": "narrador",
+"texto": "Inverted. With his golden egg.",
+"pausa": 0.3
+},
+{
+"id": "l206",
+"papel": "inverted",
+"texto": "It cost a million Robux...",
+"pausa": 0.3
+},
+{
+"id": "l207",
+"papel": "inverted",
+"texto": "But it IS chocolate.",
+"pausa": 0.3
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "He closed his eyes. And he threw it.",
+"pausa": 0.3
+},
+{
+"id": "l209",
+"papel": "narrador",
+"texto": "Gulp.",
+"pausa": 0.3
+},
+{
+"id": "l210",
+"papel": "narrador",
+"texto": "Nugget stopped. Nugget smiled. Nugget burped.",
+"pausa": 0.3
+},
+{
+"id": "l211",
+"papel": "narrador",
+"texto": "And she licked Inverted from his shoes to his hair.",
+"pausa": 0.3
+},
+{
+"id": "l212",
+"papel": "inverted",
+"texto": "I hate this. ...Do it again.",
+"pausa": 0.6
+},
+{
+"id": "l213",
+"papel": "narrador",
+"texto": "But they were still tiny. And far away, they heard Dad.",
+"pausa": 0.3
+},
+{
+"id": "l214",
+"papel": "dad",
+"texto": "Huh. This grass is too tall.",
+"pausa": 0.3
+},
+{
+"id": "l215",
+"papel": "narrador",
+"texto": "VROOOOM!",
+"pausa": 0.3
+},
+{
+"id": "l216",
+"papel": "mia",
+"texto": "He's cutting the JUNGLE!",
+"pausa": 0.3
+},
+{
+"id": "l217",
+"papel": "rewind",
+"texto": "DAD! STOP! DOWN HERE!",
+"pausa": 0.3
+},
+{
+"id": "l218",
+"papel": "narrador",
+"texto": "To Dad, that sounded like a mosquito.",
+"pausa": 0.3
+},
+{
+"id": "l219",
+"papel": "oops",
+"texto": "Guys! The gray button isn't gray anymore!",
+"pausa": 0.3
+},
+{
+"id": "l220",
+"papel": "narrador",
+"texto": "Rebirth. Unlocked.",
+"pausa": 0.3
+},
+{
+"id": "l221",
+"papel": "mia",
+"texto": "Rebirth sends you back to level ONE!",
+"pausa": 0.3
+},
+{
+"id": "l222",
+"papel": "rewind",
+"texto": "And at level one... we were BIG!",
+"pausa": 0.3
+},
+{
+"id": "l223",
+"papel": "narrador",
+"texto": "But the button was on top of the shell. Too high to climb.",
+"pausa": 0.3
+},
+{
+"id": "l224",
+"papel": "narrador",
+"texto": "The mower was ten steps away. Five steps. Three!",
+"pausa": 0.3
+},
+{
+"id": "l225",
+"papel": "narrador",
+"texto": "And then they heard a helicopter.",
+"pausa": 0.3
+},
+{
+"id": "l226",
+"papel": "oops",
+"texto": "My BEE!",
+"pausa": 0.3
+},
+{
+"id": "l227",
+"papel": "narrador",
+"texto": "Rewind jumped on the bee. Up! Up! UP!",
+"pausa": 0.3
+},
+{
+"id": "l228",
+"papel": "rewind",
+"texto": "Let me run that back!",
+"pausa": 0.3
+},
+{
+"id": "l229",
+"papel": "narrador",
+"texto": "And he jumped.",
+"pausa": 0.4
+},
+{
+"id": "l230",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l231",
+"papel": "narrador",
+"texto": "Ninety! Seventy-five! Fifty! Forty! Twenty-five! Ten!",
+"pausa": 0.6
+},
+{
+"id": "l232",
+"papel": "day",
+"texto": "Level one!",
+"pausa": 0.3
+},
+{
+"id": "l233",
+"papel": "narrador",
+"texto": "The mower stopped. One inch from Rewind's shoe.",
+"pausa": 0.3
+},
+{
+"id": "l234",
+"papel": "dad",
+"texto": "Huh. Where did you guys come from?",
+"pausa": 0.3
+},
+{
+"id": "l235",
+"papel": "rewind",
+"texto": "You sold me a SHRINKING egg!",
+"pausa": 0.3
+},
+{
+"id": "l236",
+"papel": "dad",
+"texto": "It was one Robux.",
+"pausa": 0.3
+},
+{
+"id": "l237",
+"papel": "narrador",
+"texto": "And in Rewind's hand, there was one tiny dinosaur.",
+"pausa": 0.3
+},
+{
+"id": "l238",
+"papel": "nugget",
+"texto": "Rawr.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.1:formant=shifted"
+},
+{
+"id": "l239",
+"papel": "narrador",
+"texto": "As big as... a nugget.",
+"pausa": 0.3
+},
+{
+"id": "l240",
+"papel": "mom",
+"texto": "Who left FOOTPRINTS on my cake?!",
+"pausa": 0.3
+},
+{
+"id": "l241",
+"papel": "narrador",
+"texto": "Tiny footprints. All the way to the top.",
+"pausa": 0.3
+},
+{
+"id": "l242",
+"papel": "oops",
+"texto": "The mountain was delicious.",
+"pausa": 0.3
+},
+{
+"id": "l243",
+"papel": "mia",
+"texto": "Wait. Where is Inverted?",
+"pausa": 0.3
+},
+{
+"id": "l244",
+"papel": "tinyinv",
+"texto": "I am still the KING of this mountain!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=1.5:formant=shifted"
+},
+{
+"id": "l245",
+"papel": "narrador",
+"texto": "He missed the Rebirth. He was eating.",
+"pausa": 0.3
+},
+{
+"id": "l246",
+"papel": "oops",
+"texto": "No problem! One more click!",
+"pausa": 0.3
+},
+{
+"id": "l247",
+"papel": "mia",
+"texto": "NO! Read the back of the tag!",
+"pausa": 0.3
+},
+{
+"id": "l248",
+"papel": "narrador",
+"texto": "Never... press... Rebirth... twice.",
+"pausa": 0.3
+},
+{
+"id": "l249",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l250",
+"papel": "oops",
+"texto": "Oops.",
+"pausa": 0.3
+},
+{
+"id": "l251",
+"papel": "gigoops",
+"texto": "Guys? Why is the house so SMALL?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.68:tempo=0.9,aecho=0.8:0.7:80|150:0.35|0.2"
+},
+{
+"id": "l252",
+"papel": "narrador",
+"texto": "Whatever you do, do not comment the word NUGGET.",
+"pausa": 0.3
+},
+{
+"id": "l253",
+"papel": "narrador",
+"texto": "She will think it's dinner.",
+"pausa": 0.3
+}
+]

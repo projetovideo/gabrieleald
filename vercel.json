@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/roteiro.js": { "maxDuration": 300 },
+    "api/video.js": { "maxDuration": 300 }
+  }
+}

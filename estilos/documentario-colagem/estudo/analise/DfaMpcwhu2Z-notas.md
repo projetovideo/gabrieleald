@@ -1,0 +1,42 @@
+# DfaMpcwhu2Z (camuflagem) — notas visuais
+- 0-6s: PERGUNTA-TÍTULO no topo, aqui em SERIFA branca 2 linhas ("Why does camo / look like that?"), fica sobre o apresentador e o objeto até ~6 s.
+- 2-6s: calça camuflada (foto recortada); um CONTORNO BRANCO traça a borda de uma mancha ("hard edges"); folha e casca de árvore recortadas entram ao lado (comparação "look like leaves or bark").
+- 7-8s: foto de floresta em moldura; a calça composta dentro dela.
+- 9-14s: faixa horizontal (letterbox) de folhagem P&B-esverdeada com bordas desfocadas; a calça desliza para dentro.
+- 15-18s apresentador: "Chasing Beauty, episode 97, and today at camouflage" (abertura de série após gancho de ~15 s).
+- 19-21s: vídeo de arquivo P&B (avião) em faixa; 22-25s foto P&B de piloto com câmera + avião de papel recortado voa sobre a foto.
+- 26-28s: LENTE CIRCULAR (vinheta redonda, como luneta) revela foto aérea; zoom atravessa o círculo.
+- 29-33s: foto aérea colorida antiga; ELIPSES brancas desenhadas à mão marcando posições; FUMAÇA/explosão animada sobre o ponto marcado.
+- 34s: foto P&B com legenda impressa "September 1914" (data em etiqueta).
+- 35-38s: retrato P&B em moldura; ETIQUETAS DATILOGRAFADAS (papel branco, texto preto caixa-alta, tipo máquina de escrever) empilham o nome: "LUCIEN-VICTOR" → "GUIRAND DE SCÉVOLA".
+- 40-44s: pinturas pastel (obras do artista) entram como cartões que deslizam da direita uma sobre a outra.
+- 45-47s: foto aérea / campo com lona — tons verde-sépia.
+## 48-95 s
+- 48-49s: insígnia (camaleão) em tecido + ETIQUETA de data "FEBRUARY 1915" (etiqueta datilografada).
+- 50-55s: fotos de arquivo como cartões que entram por cima uns dos outros, levemente rotacionados, com sombra.
+- 56-57s: pintura cubista em papel envelhecido.
+- 60-61s: pintura + foto menor sobreposta (Picasso) em colagem.
+- 62-66s: violão recortado → É FATIADO em pedaços planos que se deslocam ("sharp pieces") — demonstra o conceito no objeto.
+- 67-68s: recorte de jornal antigo sobreposto.
+- 71-73s: foto aérea + FOLHA gigante recortada sobre ela (analogia de escala: camuflagem ≠ folha).
+- 75-76s: vídeo P&B (canhão) em faixa.
+- 77-82s: foto aérea + canhão com contorno/tinta azulada se destacando; depois manchas coloridas (laranja/vermelho/verde) são "pintadas" sobre o canhão; NUVENS recortadas passam e um AVIÃO cruza (ponto de vista de cima).
+- 84-90s: manchas de camuflagem se espalham pelas trincheiras na foto aérea (desenho animado sobre foto).
+- 93-95s: retrato + etiqueta "FEBRUARY 1915"; segundo retrato (militar) entra por cima.
+## 96-143 s
+- 97-101s: canhão recortado cinza é PINTADO PARTE A PARTE sincronizado às cores faladas ("yellow, green, blue") — mesma regra da cor-por-palavra do vídeo do roxo; depois pintura arlequim entra ao lado (comparação).
+- 102-108s: foto de rua de Paris (colorizada), retrato da Gertrude entra; o canhão camuflado passa pela rua (composto, deslizando da direita).
+- 109-110s: retrato P&B em close (Picasso) — push-in na reação "stopped and stared".
+- 111-113s: PÁGINA DE LIVRO (citação como prova): marca-texto amarelo aparece sobre a frase lida, zoom/pan acompanhando ("that.", "right?").
+- 118-120s: foto P&B de tanque camuflado; 121-123s: pintura cubista colorida (comparação de métodos).
+- 124-125s: fotos de arquivo empilhadas como cartões.
+- 128-131s: DESENHO TÉCNICO de navio (papel bege) com padrão dazzle colorido; rótulo do nome do pintor ("Wilkinson") com destaque amarelo na legenda.
+- 133-135s: PINCEL recortado passa sobre a foto do navio e as listras (dazzle) aparecem por onde ele passa.
+- 136-137s: vista de PERISCÓPIO (círculo com moldura) mostrando o navio listrado.
+- 138-140s: desenhos de navios em papel; 141-143s: GRADE de dezenas de desenhos de navios, câmera recua ("More than 4,000 British ships") — número = multiplicação.
+## 144-160 s
+- 144-145s: vídeo de arquivo do navio em faixa; palavra-nome "Dazzle." sozinha na legenda.
+- 148-149s: foto colorizada de soldados na trincheira em moldura.
+- 150-155s: pedaço de tecido (lona triangular) recortado; padrão de camuflagem se "imprime" sobre ele; etiqueta pequena "1931".
+- 156-158s: close do tecido real (splinter camo); CONTORNO branco traça uma mancha.
+- 159-160s: FINAL: pintura cubista (Braque) entra por cima e as manchas da camuflagem saem dela "straight out of a painting" — fecha o laço com a ideia do meio (cubismo). Termina seco.

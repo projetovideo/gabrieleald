@@ -1,0 +1,42 @@
+# Dfv0pTGPj54 (roxo tírio) — notas visuais
+- Mesma série "Chasing Beauty" (mesmo apresentador, aqui sem óculos, cachecol). Cartão de título ~21-23s sobre o apresentador: "Chasing Beauty" (sans branca) + subtítulo em serifa itálica ("Tyrian") — vem DEPOIS do gancho (~20 s).
+- 0-1s apresentador fala o gancho; 2s corte para parede de bandeiras colorida (mosaico), push-in lento.
+- 7s: DESSATURAÇÃO SELETIVA: tudo vira cinza, só o roxo permanece em cor.
+- 8-10s: LUPA (objeto recortado) passeia sobre as bandeiras cinzas.
+- 13-17s: zoom até detalhes roxos das bandeiras (papagaio, leão, arco-íris) — cada detalhe em plano próprio.
+- 20-23s apresentador + cartão de título.
+- 24-34s: CENA 3D estilizada (bonecos 3D simples, pele/roupa marrom, tanques de pedra) com fundo dessaturado; rótulo pequeno de lugar no canto sup. esq. ("Dye works"); a ação ilustra a frase (misturar vermelho+azul → marrom; túnica roxa desbota no sol).
+- 33-34s: COMPARAÇÃO lado a lado em moldura branca: amostras de tecido "In the sun / In the shade".
+- 35-38s apresentador com texto cinético "4,000 years ago, / the one *exception*." (palavra-chave serifada itálica).
+- 39-40s: MAPA (costa, azul/bege) com círculo destacando cidade + rótulo "Tyre", zoom-in no círculo que vira janela.
+- 41-42s: navios 3D com velas roxas no mar (cor-chave do vídeo = roxo).
+- 43-46s: boneco 3D + concha (murex) foto recortada em close; rótulo "Murex".
+- Regra de cor: o elemento-tema (roxo) é a ÚNICA cor saturada em cenas dessaturadas.
+## 48-95 s
+- 49-50s: FOTO IMPRESSA com borda branca cai/desliza sobre a cena 3D (inserção de prova real).
+- 51-52s: página de ilustração científica antiga (papel bege) + ELIPSE desenhada à mão destacando o detalhe ("tiny gland").
+- 53-55s: objetos recortados (concha, caracol) com BALÕES DE FALA de quadrinho ("This won't hurt." / "...can't move") — humor.
+- 60-67s: TROCA DE COR SINCRONIZADA À PALAVRA: novelo de lã muda de cor a cada palavra dita (lemon yellow → pale green → deep ocean blue → almost black). Corte seco de cor no início da palavra.
+- 68-73s: foto real em moldura branca, levemente inclinada, luz de janela passando (raio de sol) — "gleams".
+- 76-80s: retrato antigo (Fayum) pequeno + pilha de conchas recortada crescendo; contador "10,000 shells".
+- 81-82s: cena 3D (tanque aquecido, vapor).
+- 86-89s: MAPA com círculo + rótulo "Sidon" → zoom no círculo vira janela → foto sépia do monte com círculo fino.
+- 90-95s: cena 3D com CARTÃO DE PREÇO empilhando: "Purple silk, 1 lb / 150,000" depois "Gold, 1 lb / 72,000" (rótulo pequeno + número grande, número rola).
+## 96-143 s
+- 97-98s: obra de arte (mosaico de Teodora) em tela cheia, pan lento.
+- 99-100s: pigmento roxo recortado + contador pequeno "3,000 years" ao lado (rótulo + número rolando).
+- 101s: busto romano (foto recortada) com manto roxo composto.
+- 104-123s: CENAS 3D narrativas (bonecos estilizados de roupa roxa) encenando a anedota; RÓTULO de lugar/data no canto sup. esq. em duas linhas pequenas ("Rome, AD 54–68"), digitando. Câmera lenta lateral; gestos simples (apontar, arrancar o xale).
+- 117-123s: parede de tijolos/porta; enquadramentos fechados.
+- 124-125s apresentador: "Then their monopoly / *backfired.*" (palavra cinza → itálico serifado na virada).
+- 126-129s: 3D cruzados sobre pintura de fundo; ano "1204" no canto sup. dir.
+- 130-131s: muralha 3D desmoronando (transição de destruição); 132-133s cavaleiro em cavalo branco, ano "1453".
+- 134-136s: cena 3D com overlay de FOGO laranja (tudo tingido de laranja).
+- 137-138s: apresentador "Died with the *Empire*." — fecha um ato.
+- 139-143s: retrato P&B em moldura branca de papel; rótulo "London, 1856" digita no canto sup. esq. DENTRO da foto; frasco de remédio (foto recortada) entra ao lado.
+## 144-165 s
+- 146-149s: béquer (ilustração em papel bege, vinheta) muda de lodo preto → roxo brilhante na palavra "brilliant purple" (transformação no mesmo plano).
+- 153-155s: pilha de conchas (10,000 snails) VARRE para fora com desfoque de movimento, sobra só o frasco (substituição: o novo substitui o antigo).
+- 155-157s: foto antiga de fábrica entra em cima, tecido roxo sobe e cobre a tela (wipe de tecido).
+- 158-164s: CALLBACK à abertura: parede de bandeiras; documento antigo (livro de bandeiras) por cima; câmera recua.
+- 164-165s: final: bandeiras cinzas com círculos vazios marcando onde o roxo NÃO está; termina seco na última palavra ("to claim a flag").

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "historyId": "b302c197-d3bd-41dd-8e13-2ee103f6ebe0",
+  "currentRevision": "c96c7647-9515-4713-9d3c-157c9c63d252",
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/bangers-latin-400-normal.woff2": {
+      "hash": "04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\04\\04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c"
+    },
+    "assets/fonts/fredoka-latin-600-normal.woff2": {
+      "hash": "b62f2898de150f019961f4884a49f83dcd2ce74375be5e0992c594ebb8f30294",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\b6\\b62f2898de150f019961f4884a49f83dcd2ce74375be5e0992c594ebb8f30294"
+    },
+    "assets/fonts/fredoka-latin-700-normal.woff2": {
+      "hash": "ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\ee\\ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16"
+    },
+    "assets/fonts/luckiest-guy-latin-400-normal.woff2": {
+      "hash": "3877b522181765adf66ba89bd68d288ecb9f2483b441baab3424646b0c7aaa0a",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\38\\3877b522181765adf66ba89bd68d288ecb9f2483b441baab3424646b0c7aaa0a"
+    },
+    "assets/fonts/montserrat-latin-900-normal.woff2": {
+      "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\5b\\5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+    },
+    "assets/fundo.jpg": {
+      "hash": "230b717e1a549d97a5c1f12599f50cf781d591447d3b17d54e74e5c1bdc05f30",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\23\\230b717e1a549d97a5c1f12599f50cf781d591447d3b17d54e74e5c1bdc05f30"
+    },
+    "assets/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\92\\92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "compositions/legendas.html": {
+      "hash": "8abafa1b716ce66804eee77049e5f33246097a3ad14e65a7c81502f2574eb8a0",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\8a\\8abafa1b716ce66804eee77049e5f33246097a3ad14e65a7c81502f2574eb8a0"
+    },
+    "compositions/m.html": {
+      "hash": "d0b9471550341d03d0ab652f3a5c8a0089aae59b42f7565301c50761afb24646",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\d0\\d0b9471550341d03d0ab652f3a5c8a0089aae59b42f7565301c50761afb24646"
+    },
+    "index.html": {
+      "hash": "65211c02a2e9af616bd013f6c13ce59d8b2cbbd667855fad37ff6f243e056b95",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\65\\65211c02a2e9af616bd013f6c13ce59d8b2cbbd667855fad37ff6f243e056b95"
+    },
+    "montar.py": {
+      "hash": "19f16d5e7b0b7fd879a3451aa47b9f624d908cbfdfdc9699c6f48645994f33d0",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\19\\19f16d5e7b0b7fd879a3451aa47b9f624d908cbfdfdc9699c6f48645994f33d0"
+    },
+    "roteiro/eventos_som.json": {
+      "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\4f\\4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "roteiro/plano_medidas.json": {
+      "hash": "9ee414d41533128f94047afd46765a0d65c3e4d122954477e5453c4ff2698077",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\9e\\9ee414d41533128f94047afd46765a0d65c3e4d122954477e5453c4ff2698077"
+    },
+    "miniatura.jpg": {
+      "hash": "754718571ccea15624ec31e82aa91b1fb82edc4836ae7eb5ccaa8ea6396452ad",
+      "content": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\75\\754718571ccea15624ec31e82aa91b1fb82edc4836ae7eb5ccaa8ea6396452ad"
+    }
+  },
+  "revisions": {
+    "c96c7647-9515-4713-9d3c-157c9c63d252": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797051476300,
+      "endedAt": 1797051476324,
+      "files": {
+        "compositions/m.html": {
+          "before": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\13\\1365e6907355b18bea00413a9a210c9c3f8c4593e8bfaf934b8e9ba3b4e6b9b9",
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\d0\\d0b9471550341d03d0ab652f3a5c8a0089aae59b42f7565301c50761afb24646"
+        },
+        "miniatura.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\75\\754718571ccea15624ec31e82aa91b1fb82edc4836ae7eb5ccaa8ea6396452ad"
+        },
+        "montar.py": {
+          "before": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\a3\\a36ad3417d2d8eaee0015e6b80c9d75654cbaa81d36b8e837b54cbdaf54e9401",
+          "after": "C:\\Users\\Pichau\\.cache\\hyperframes\\history\\b302c197-d3bd-41dd-8e13-2ee103f6ebe0\\blobs\\19\\19f16d5e7b0b7fd879a3451aa47b9f624d908cbfdfdc9699c6f48645994f33d0"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "1675d522-fbcf-445d-b698-a231aa5cf17b-0"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "1675d522-fbcf-445d-b698-a231aa5cf17b-0",
+        "image": "C:\\Users\\Pichau\\Desktop\\gabrieleald\\videos\\roblox-longo\\noob-torre\\miniatura-torre\\snap\\frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1920,
+          "height": 1080,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797051481603,
+        "contentHash": "87d5a98a66853daa6562fc63bc674410d7d439464ef40b1f9bae5b0c499cfabf",
+        "revision": null,
+        "inputFingerprint": "faada4cac2d1e21eee0e000d11edb521d76b89f13ca6ac4fa60b49d5bae211be",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  }
+}

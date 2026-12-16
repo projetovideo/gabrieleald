@@ -1,0 +1,47 @@
+<template>
+<style>
+#legendas { position:absolute; inset:0; pointer-events:none; }
+#legendas .lg { position:absolute; left:160px; width:1600px; height:240px; display:flex; align-items:center; justify-content:center; }
+#legendas .lg-in { font-family:"Montserrat"; font-weight:900; font-size:84px; line-height:1.0; color:#fff; text-align:center;
+  -webkit-text-stroke:13px #2B2340; paint-order:stroke fill; text-shadow:0 6px 0 rgba(0,0,0,.55); letter-spacing:-0.01em; }
+</style>
+<div id="legendas" data-composition-id="legendas" data-width="1920" data-height="1080">
+<div id="lg0" class="clip lg" data-start="0.15" data-duration="0.643" data-track-index="1" style="top:650px"><div id="lg0-in" class="lg-in" style="font-size:91px">What if your</div></div>
+<div id="lg1" class="clip lg" data-start="0.793" data-duration="0.643" data-track-index="2" style="top:650px"><div id="lg1-in" class="lg-in" style="font-size:72px">whole town turned</div></div>
+<div id="lg2" class="clip lg" data-start="1.437" data-duration="0.643" data-track-index="3" style="top:650px"><div id="lg2-in" class="lg-in" style="font-size:91px">into a giant</div></div>
+<div id="lg3" class="clip lg" data-start="2.08" data-duration="0.643" data-track-index="4" style="top:650px"><div id="lg3-in" class="lg-in" style="font-size:84px">obby?</div></div>
+<div id="lg4" class="clip lg" data-start="3.023" data-duration="1.112" data-track-index="1" style="top:650px"><div id="lg4-in" class="lg-in" style="font-size:84px">You grab your</div></div>
+<div id="lg5" class="clip lg" data-start="4.136" data-duration="1.112" data-track-index="2" style="top:650px"><div id="lg5-in" class="lg-in" style="font-size:72px">tablet... and you</div></div>
+<div id="lg6" class="clip lg" data-start="5.248" data-duration="1.112" data-track-index="3" style="top:650px"><div id="lg6-in" class="lg-in" style="font-size:99px">press PLAY.</div></div>
+<div id="lg7" class="clip lg" data-start="6.611" data-duration="1.752" data-track-index="4" style="top:650px"><div id="lg7-in" class="lg-in" style="font-size:72px">Stage six. Easy.</div></div>
+<div id="lg8" class="clip lg" data-start="9.261" data-duration="1.017" data-track-index="1" style="top:650px"><div id="lg8-in" class="lg-in" style="font-size:72px">Stage seven. You</div></div>
+<div id="lg9" class="clip lg" data-start="10.278" data-duration="1.017" data-track-index="2" style="top:650px"><div id="lg9-in" class="lg-in" style="font-size:84px">jump...</div></div>
+<div id="lg10" class="clip lg" data-start="11.461" data-duration="0.698" data-track-index="3" style="top:650px"><div id="lg10-in" class="lg-in" style="font-size:72px">...and you LAND</div></div>
+<div id="lg11" class="clip lg" data-start="12.159" data-duration="0.698" data-track-index="4" style="top:650px"><div id="lg11-in" class="lg-in" style="font-size:84px">it!</div></div>
+<div id="lg12" class="clip lg" data-start="14.111" data-duration="1.656" data-track-index="1" style="top:650px"><div id="lg12-in" class="lg-in" style="font-size:72px">THAT&#x27;S MY GRANDSON!</div></div>
+<div id="lg13" class="clip lg" data-start="16.067" data-duration="1.015" data-track-index="2" style="top:650px"><div id="lg13-in" class="lg-in" style="font-size:78px">Too easy. Next</div></div>
+<div id="lg14" class="clip lg" data-start="17.082" data-duration="1.015" data-track-index="3" style="top:650px"><div id="lg14-in" class="lg-in" style="font-size:84px">stage!</div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#lg0-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},0.15);
+tl.fromTo("#lg1-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},0.793);
+tl.fromTo("#lg2-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},1.437);
+tl.fromTo("#lg3-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},2.08);
+tl.fromTo("#lg4-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},3.023);
+tl.fromTo("#lg5-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},4.136);
+tl.fromTo("#lg6-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},5.248);
+tl.fromTo("#lg7-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},6.611);
+tl.fromTo("#lg8-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},9.261);
+tl.fromTo("#lg9-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},10.278);
+tl.fromTo("#lg10-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},11.461);
+tl.fromTo("#lg11-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},12.159);
+tl.fromTo("#lg12-in",{scale:0.7},{keyframes:[{scale:1.12,duration:0.096,ease:"power2.out"},{scale:1,duration:0.064,ease:"power2.out"}]},14.111);
+tl.fromTo("#lg13-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},16.067);
+tl.fromTo("#lg14-in",{scale:0.82},{keyframes:[{scale:1.06,duration:0.072,ease:"power2.out"},{scale:1,duration:0.048,ease:"power2.out"}]},17.082);
+window.__timelines = window.__timelines || {};
+window.__timelines["legendas"] = tl;
+})();
+</script>
+</template>

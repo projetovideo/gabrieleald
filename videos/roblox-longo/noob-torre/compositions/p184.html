@@ -1,0 +1,21 @@
+<template>
+<style>
+#p184 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p184" data-composition-id="p184" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p184-palco"><div class="pulo" id="p184-pulo"><div class="mov" id="p184-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#151C46"/></svg></div>
+<div id="p184-obj1" class="clip peca" data-start="0.0" data-duration="2.716" data-track-index="1" style="z-index:8;left:360.0px;top:160px;width:1200px;height:680px;"><div id="p184-obj1-in" class="in"><div style="width:100%;height:100%;background:#000;border:10px solid #fff;border-radius:24px;position:relative"><div style="position:absolute;left:50%;top:40%;width:160px;height:160px;margin:-80px;border-radius:50%;border:18px solid rgba(255,255,255,.25);border-top-color:#fff"></div><div style="position:absolute;left:30px;right:30px;bottom:40px;height:14px;background:#555;border-radius:7px"><div style="width:38%;height:100%;background:#E8403A;border-radius:7px"></div></div><div style="position:absolute;left:30px;bottom:70px;font:700 40px/1 Fredoka;color:#fff">▶ 4:12 / 9:00</div></div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p184-mov",{scale:1,x:0},{scale:1.03,x:0,duration:2.716,ease:"none"},0);
+tl.fromTo("#p184-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.set("#p184-pulo",{scale:1.16,transformOrigin:"45% 45%"},1.58);
+window.__timelines = window.__timelines || {};
+window.__timelines["p184"] = tl;
+})();
+</script>
+</template>

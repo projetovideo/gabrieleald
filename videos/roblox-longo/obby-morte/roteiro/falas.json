@@ -1,0 +1,1560 @@
+[
+{
+"id": "l001",
+"papel": "narrador",
+"texto": "You know that obby. The one where you die on the FIRST jump.",
+"pausa": 0.3
+},
+{
+"id": "l002",
+"papel": "narrador",
+"texto": "The kill brick you didn't see.",
+"pausa": 0.3
+},
+{
+"id": "l003",
+"papel": "narrador",
+"texto": "The lag that drops you right into the lava.",
+"pausa": 0.3
+},
+{
+"id": "l004",
+"papel": "narrador",
+"texto": "Now imagine an obby that gets HARDER... every time you die.",
+"pausa": 0.3
+},
+{
+"id": "l005",
+"papel": "narrador",
+"texto": "Death one: the floor turns into lava.",
+"pausa": 0.3
+},
+{
+"id": "l006",
+"papel": "narrador",
+"texto": "Death fifty: the blocks get as small as a coin.",
+"pausa": 0.3
+},
+{
+"id": "l007",
+"papel": "narrador",
+"texto": "Death seventy-five: HIM.",
+"pausa": 0.3
+},
+{
+"id": "l008",
+"papel": "guardian",
+"texto": "NOBODY... BEATS... MY OBBY!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l009",
+"papel": "narrador",
+"texto": "How do you win an obby that never gets easier?",
+"pausa": 0.3
+},
+{
+"id": "l010",
+"papel": "narrador",
+"texto": "And why does Oops leave something behind... every time he dies?",
+"pausa": 0.6
+},
+{
+"id": "l011",
+"papel": "day",
+"texto": "Death zero!",
+"pausa": 0.3
+},
+{
+"id": "l012",
+"papel": "narrador",
+"texto": "A sunny island. Ten easy jumps. One golden button at the top.",
+"pausa": 0.3
+},
+{
+"id": "l013",
+"papel": "narrador",
+"texto": "And one sign.",
+"pausa": 0.3
+},
+{
+"id": "l014",
+"papel": "mia",
+"texto": "This obby gets HARDER every time you die.",
+"pausa": 0.3
+},
+{
+"id": "l015",
+"papel": "inverted",
+"texto": "My obby. I built it. And nobody has EVER won.",
+"pausa": 0.3
+},
+{
+"id": "l016",
+"papel": "rewind",
+"texto": "Ten jumps? I could do this with my eyes closed.",
+"pausa": 0.3
+},
+{
+"id": "l017",
+"papel": "inverted",
+"texto": "Then let's make a bet.",
+"pausa": 0.3
+},
+{
+"id": "l018",
+"papel": "inverted",
+"texto": "If you win... I wear THIS.",
+"pausa": 0.3
+},
+{
+"id": "l019",
+"papel": "narrador",
+"texto": "A pink shirt. It said: I love Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l020",
+"papel": "mia",
+"texto": "Oh, I NEED to see that.",
+"pausa": 0.3
+},
+{
+"id": "l021",
+"papel": "inverted",
+"texto": "But if I win... your name becomes NOOB. Forever.",
+"pausa": 0.3
+},
+{
+"id": "l022",
+"papel": "rewind",
+"texto": "Deal!",
+"pausa": 0.3
+},
+{
+"id": "l023",
+"papel": "narrador",
+"texto": "And next to the button, there was Glitch.",
+"pausa": 0.3
+},
+{
+"id": "l024",
+"papel": "glitch",
+"texto": "Hehehe... CHAOS!",
+"pausa": 0.3
+},
+{
+"id": "l025",
+"papel": "narrador",
+"texto": "Glitch had one job. Every time someone died, he pulled the lever.",
+"pausa": 0.3
+},
+{
+"id": "l026",
+"papel": "narrador",
+"texto": "The DIFFICULTY lever.",
+"pausa": 0.3
+},
+{
+"id": "l027",
+"papel": "oops",
+"texto": "Can I go first? Please? I'm super good at obbies!",
+"pausa": 0.3
+},
+{
+"id": "l028",
+"papel": "mia",
+"texto": "You fell off the loading screen.",
+"pausa": 0.3
+},
+{
+"id": "l029",
+"papel": "oops",
+"texto": "That was ONE time.",
+"pausa": 0.3
+},
+{
+"id": "l030",
+"papel": "narrador",
+"texto": "Every player got a free starter item.",
+"pausa": 0.3
+},
+{
+"id": "l031",
+"papel": "narrador",
+"texto": "Rewind got a speed coil. Mia got a jump boost.",
+"pausa": 0.3
+},
+{
+"id": "l032",
+"papel": "narrador",
+"texto": "Oops got a rubber chicken.",
+"pausa": 0.3
+},
+{
+"id": "l033",
+"papel": "oops",
+"texto": "I'm calling him Kevin.",
+"pausa": 0.3
+},
+{
+"id": "l034",
+"papel": "narrador",
+"texto": "Squeak.",
+"pausa": 0.3
+},
+{
+"id": "l035",
+"papel": "rewind",
+"texto": "Okay. Three... two... one... GO!",
+"pausa": 0.3
+},
+{
+"id": "l036",
+"papel": "narrador",
+"texto": "Oops took one step. His shoelace was untied.",
+"pausa": 0.3
+},
+{
+"id": "l037",
+"papel": "narrador",
+"texto": "He did not jump. He just... fell.",
+"pausa": 0.3
+},
+{
+"id": "l038",
+"papel": "oops",
+"texto": "OOF!",
+"pausa": 0.6
+},
+{
+"id": "l039",
+"papel": "day",
+"texto": "Death one!",
+"pausa": 0.3
+},
+{
+"id": "l040",
+"papel": "narrador",
+"texto": "Ding! The counter went up. Deaths: one.",
+"pausa": 0.3
+},
+{
+"id": "l041",
+"papel": "narrador",
+"texto": "Glitch pulled the lever.",
+"pausa": 0.3
+},
+{
+"id": "l042",
+"papel": "glitch",
+"texto": "Hehehe!",
+"pausa": 0.3
+},
+{
+"id": "l043",
+"papel": "narrador",
+"texto": "And the grass started to glow. Orange.",
+"pausa": 0.3
+},
+{
+"id": "l044",
+"papel": "rewind",
+"texto": "Lava. Classic. Easy.",
+"pausa": 0.3
+},
+{
+"id": "l045",
+"papel": "narrador",
+"texto": "Oops respawned at the start. Kevin too.",
+"pausa": 0.3
+},
+{
+"id": "l046",
+"papel": "mia",
+"texto": "Wait. What's that gray block?",
+"pausa": 0.3
+},
+{
+"id": "l047",
+"papel": "narrador",
+"texto": "Right where Oops fell, there was a little gray block.",
+"pausa": 0.3
+},
+{
+"id": "l048",
+"papel": "narrador",
+"texto": "With a sad face. And a name. Oops.",
+"pausa": 0.3
+},
+{
+"id": "l049",
+"papel": "inverted",
+"texto": "Decoration. Ignore it.",
+"pausa": 0.3
+},
+{
+"id": "l050",
+"papel": "narrador",
+"texto": "Remember that block. Nobody else did.",
+"pausa": 0.3
+},
+{
+"id": "l051",
+"papel": "rewind",
+"texto": "Watch and learn. Let me run that back!",
+"pausa": 0.3
+},
+{
+"id": "l052",
+"papel": "narrador",
+"texto": "Rewind jumped. One. Two. Three. Perfect.",
+"pausa": 0.3
+},
+{
+"id": "l053",
+"papel": "narrador",
+"texto": "Then Oops jumped right after him.",
+"pausa": 0.3
+},
+{
+"id": "l054",
+"papel": "oops",
+"texto": "Kevin, hold on!",
+"pausa": 0.3
+},
+{
+"id": "l055",
+"papel": "narrador",
+"texto": "He landed on Rewind's head.",
+"pausa": 0.3
+},
+{
+"id": "l056",
+"papel": "rewind",
+"texto": "Oops, get OFF!",
+"pausa": 0.3
+},
+{
+"id": "l057",
+"papel": "narrador",
+"texto": "They both fell.",
+"pausa": 0.3
+},
+{
+"id": "l058",
+"papel": "rewind",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l059",
+"papel": "oops",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l060",
+"papel": "narrador",
+"texto": "Ding. Ding. Deaths: three.",
+"pausa": 0.3
+},
+{
+"id": "l061",
+"papel": "mia",
+"texto": "Three?! We just STARTED!",
+"pausa": 0.3
+},
+{
+"id": "l062",
+"papel": "inverted",
+"texto": "Pull it, Glitch! Pull it!",
+"pausa": 0.3
+},
+{
+"id": "l063",
+"papel": "glitch",
+"texto": "Pulling! Pulling! Hehehe!",
+"pausa": 0.6
+},
+{
+"id": "l064",
+"papel": "day",
+"texto": "Death five!",
+"pausa": 0.3
+},
+{
+"id": "l065",
+"papel": "narrador",
+"texto": "The island got bigger. The jumps got longer.",
+"pausa": 0.3
+},
+{
+"id": "l066",
+"papel": "narrador",
+"texto": "And in the middle... a giant spinning bar.",
+"pausa": 0.3
+},
+{
+"id": "l067",
+"papel": "glitch",
+"texto": "Weee! Spin, spin, spin!",
+"pausa": 0.3
+},
+{
+"id": "l068",
+"papel": "mia",
+"texto": "Okay. We wait for the bar. Then we run.",
+"pausa": 0.3
+},
+{
+"id": "l069",
+"papel": "narrador",
+"texto": "Mia waited. One... two... NOW!",
+"pausa": 0.3
+},
+{
+"id": "l070",
+"papel": "narrador",
+"texto": "She made it. Mia was on the other side.",
+"pausa": 0.3
+},
+{
+"id": "l071",
+"papel": "mia",
+"texto": "You guys are SO slow.",
+"pausa": 0.3
+},
+{
+"id": "l072",
+"papel": "narrador",
+"texto": "Rewind ran. The bar came back.",
+"pausa": 0.3
+},
+{
+"id": "l073",
+"papel": "narrador",
+"texto": "BONK.",
+"pausa": 0.3
+},
+{
+"id": "l074",
+"papel": "narrador",
+"texto": "Rewind flew. Very, very far.",
+"pausa": 0.3
+},
+{
+"id": "l075",
+"papel": "rewind",
+"texto": "I meant to do that!",
+"pausa": 0.3
+},
+{
+"id": "l076",
+"papel": "narrador",
+"texto": "Oops did not run. Oops hugged the bar.",
+"pausa": 0.3
+},
+{
+"id": "l077",
+"papel": "oops",
+"texto": "Kevin! We're FLYING!",
+"pausa": 0.3
+},
+{
+"id": "l078",
+"papel": "narrador",
+"texto": "Around. And around. And around.",
+"pausa": 0.3
+},
+{
+"id": "l079",
+"papel": "narrador",
+"texto": "And into the lava.",
+"pausa": 0.3
+},
+{
+"id": "l080",
+"papel": "oops",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l081",
+"papel": "narrador",
+"texto": "Another gray block. Same sad face. Same name.",
+"pausa": 0.3
+},
+{
+"id": "l082",
+"papel": "narrador",
+"texto": "But this one was a little further. And a little higher.",
+"pausa": 0.3
+},
+{
+"id": "l083",
+"papel": "mia",
+"texto": "Hey, Oops. Do you ever die in the same place twice?",
+"pausa": 0.3
+},
+{
+"id": "l084",
+"papel": "oops",
+"texto": "I never die in the same place! I'm creative!",
+"pausa": 0.3
+},
+{
+"id": "l085",
+"papel": "narrador",
+"texto": "Ding. Ding. Ding. Deaths: ten.",
+"pausa": 0.6
+},
+{
+"id": "l086",
+"papel": "day",
+"texto": "Death ten!",
+"pausa": 0.3
+},
+{
+"id": "l087",
+"papel": "narrador",
+"texto": "Now every block was made of glass.",
+"pausa": 0.3
+},
+{
+"id": "l088",
+"papel": "narrador",
+"texto": "Step on one, and it breaks in one second.",
+"pausa": 0.3
+},
+{
+"id": "l089",
+"papel": "inverted",
+"texto": "Fun fact. Half of them are FAKE.",
+"pausa": 0.3
+},
+{
+"id": "l090",
+"papel": "rewind",
+"texto": "Which half?",
+"pausa": 0.3
+},
+{
+"id": "l091",
+"papel": "inverted",
+"texto": "That's the fun part!",
+"pausa": 0.3
+},
+{
+"id": "l092",
+"papel": "narrador",
+"texto": "Rewind looked closely. The real ones had a tiny crack.",
+"pausa": 0.3
+},
+{
+"id": "l093",
+"papel": "rewind",
+"texto": "Crack. No crack. Crack. EASY!",
+"pausa": 0.3
+},
+{
+"id": "l094",
+"papel": "narrador",
+"texto": "Jump. Jump. Jump. Rewind was almost there.",
+"pausa": 0.3
+},
+{
+"id": "l095",
+"papel": "narrador",
+"texto": "And then... the lag hit.",
+"pausa": 0.3
+},
+{
+"id": "l096",
+"papel": "narrador",
+"texto": "The whole world froze. For three seconds.",
+"pausa": 0.3
+},
+{
+"id": "l097",
+"papel": "rewind",
+"texto": "NO! Not the LAG!",
+"pausa": 0.3
+},
+{
+"id": "l098",
+"papel": "narrador",
+"texto": "Ping: nine thousand.",
+"pausa": 0.3
+},
+{
+"id": "l099",
+"papel": "narrador",
+"texto": "When the game came back, he was already in the lava.",
+"pausa": 0.3
+},
+{
+"id": "l100",
+"papel": "rewind",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l101",
+"papel": "narrador",
+"texto": "Mia laughed so hard, she fell too.",
+"pausa": 0.3
+},
+{
+"id": "l102",
+"papel": "mia",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l103",
+"papel": "oops",
+"texto": "Don't worry, guys! I'll save you!",
+"pausa": 0.3
+},
+{
+"id": "l104",
+"papel": "narrador",
+"texto": "He did not save them.",
+"pausa": 0.3
+},
+{
+"id": "l105",
+"papel": "oops",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l106",
+"papel": "narrador",
+"texto": "Now YOU look. Look at the gray blocks of Oops.",
+"pausa": 0.5
+},
+{
+"id": "l107",
+"papel": "narrador",
+"texto": "One. Then two. Then three. Each one a little higher.",
+"pausa": 0.7
+},
+{
+"id": "l108",
+"papel": "narrador",
+"texto": "Did you see it? Nobody in the game did.",
+"pausa": 0.3
+},
+{
+"id": "l109",
+"papel": "narrador",
+"texto": "Deaths: twenty-five.",
+"pausa": 0.6
+},
+{
+"id": "l110",
+"papel": "day",
+"texto": "Death twenty-five!",
+"pausa": 0.3
+},
+{
+"id": "l111",
+"papel": "narrador",
+"texto": "Now the lava doesn't wait. The lava RISES.",
+"pausa": 0.3
+},
+{
+"id": "l112",
+"papel": "narrador",
+"texto": "One block every ten seconds.",
+"pausa": 0.3
+},
+{
+"id": "l113",
+"papel": "mia",
+"texto": "We have to go UP! Fast!",
+"pausa": 0.3
+},
+{
+"id": "l114",
+"papel": "narrador",
+"texto": "Inverted went first. Of course. He knew every jump.",
+"pausa": 0.3
+},
+{
+"id": "l115",
+"papel": "inverted",
+"texto": "My obby, my rules! See you at the top, NOOB!",
+"pausa": 0.3
+},
+{
+"id": "l116",
+"papel": "rewind",
+"texto": "He's cheating! He has a golden speed coil!",
+"pausa": 0.3
+},
+{
+"id": "l117",
+"papel": "inverted",
+"texto": "It's not cheating. It's PREMIUM.",
+"pausa": 0.3
+},
+{
+"id": "l118",
+"papel": "narrador",
+"texto": "Then Glitch pulled the lever. By accident.",
+"pausa": 0.3
+},
+{
+"id": "l119",
+"papel": "glitch",
+"texto": "Oops. Wrong lever. Hehehe.",
+"pausa": 0.3
+},
+{
+"id": "l120",
+"papel": "narrador",
+"texto": "The speed coil turned into a SLOW coil.",
+"pausa": 0.3
+},
+{
+"id": "l121",
+"papel": "narrador",
+"texto": "Inverted moved like a snail. A very sad snail.",
+"pausa": 0.3
+},
+{
+"id": "l122",
+"papel": "inverted",
+"texto": "Glitch... WHY?!",
+"pausa": 0.3
+},
+{
+"id": "l123",
+"papel": "glitch",
+"texto": "Chaos doesn't pick sides, boss!",
+"pausa": 0.3
+},
+{
+"id": "l124",
+"papel": "narrador",
+"texto": "The lava touched his shoe.",
+"pausa": 0.3
+},
+{
+"id": "l125",
+"papel": "inverted",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l126",
+"papel": "rewind",
+"texto": "Ha! Now you know how it feels!",
+"pausa": 0.3
+},
+{
+"id": "l127",
+"papel": "narrador",
+"texto": "Then the lava touched Rewind's shoe.",
+"pausa": 0.3
+},
+{
+"id": "l128",
+"papel": "rewind",
+"texto": "...OOF.",
+"pausa": 0.3
+},
+{
+"id": "l129",
+"papel": "narrador",
+"texto": "Only one player was still alive. Oops.",
+"pausa": 0.3
+},
+{
+"id": "l130",
+"papel": "narrador",
+"texto": "He looked at Kevin. Kevin looked at him.",
+"pausa": 0.3
+},
+{
+"id": "l131",
+"papel": "oops",
+"texto": "Kevin. I'm scared.",
+"pausa": 0.3
+},
+{
+"id": "l132",
+"papel": "narrador",
+"texto": "Squeak.",
+"pausa": 0.3
+},
+{
+"id": "l133",
+"papel": "narrador",
+"texto": "He stepped on Kevin. He slipped.",
+"pausa": 0.3
+},
+{
+"id": "l134",
+"papel": "oops",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l135",
+"papel": "narrador",
+"texto": "One more gray block. Higher than all the others.",
+"pausa": 0.6
+},
+{
+"id": "l136",
+"papel": "day",
+"texto": "Death fifty!",
+"pausa": 0.3
+},
+{
+"id": "l137",
+"papel": "narrador",
+"texto": "The obby was so hard now, the sign changed color.",
+"pausa": 0.3
+},
+{
+"id": "l138",
+"papel": "narrador",
+"texto": "Difficulty: NIGHTMARE.",
+"pausa": 0.3
+},
+{
+"id": "l139",
+"papel": "narrador",
+"texto": "And then, a message in the chat.",
+"pausa": 0.3
+},
+{
+"id": "l140",
+"papel": "narrador",
+"texto": "Mom joined the game.",
+"pausa": 0.3
+},
+{
+"id": "l141",
+"papel": "mom",
+"texto": "Rewind. Phone. Down. NOW.",
+"pausa": 0.3
+},
+{
+"id": "l142",
+"papel": "rewind",
+"texto": "Mom! I'm in the middle of something!",
+"pausa": 0.3
+},
+{
+"id": "l143",
+"papel": "mom",
+"texto": "Five more minutes. Then bed.",
+"pausa": 0.3
+},
+{
+"id": "l144",
+"papel": "narrador",
+"texto": "A timer appeared. Five minutes.",
+"pausa": 0.3
+},
+{
+"id": "l145",
+"papel": "inverted",
+"texto": "Tick, tock, NOOB!",
+"pausa": 0.3
+},
+{
+"id": "l146",
+"papel": "narrador",
+"texto": "Now the blocks were tiny. As small as a coin.",
+"pausa": 0.3
+},
+{
+"id": "l147",
+"papel": "narrador",
+"texto": "And they moved. Left. Right. Left.",
+"pausa": 0.3
+},
+{
+"id": "l148",
+"papel": "mia",
+"texto": "I can't even SEE them!",
+"pausa": 0.3
+},
+{
+"id": "l149",
+"papel": "narrador",
+"texto": "Mia jumped. Missed.",
+"pausa": 0.3
+},
+{
+"id": "l150",
+"papel": "mia",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l151",
+"papel": "narrador",
+"texto": "Rewind jumped. Missed.",
+"pausa": 0.3
+},
+{
+"id": "l152",
+"papel": "rewind",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l153",
+"papel": "narrador",
+"texto": "Inverted jumped. Missed.",
+"pausa": 0.3
+},
+{
+"id": "l154",
+"papel": "inverted",
+"texto": "OOF! Hey! It's MY obby!",
+"pausa": 0.3
+},
+{
+"id": "l155",
+"papel": "glitch",
+"texto": "Not anymore, boss! Hehehe!",
+"pausa": 0.3
+},
+{
+"id": "l156",
+"papel": "narrador",
+"texto": "And Oops? Oops just walked into the lava.",
+"pausa": 0.3
+},
+{
+"id": "l157",
+"papel": "mia",
+"texto": "Oops! WHY?!",
+"pausa": 0.3
+},
+{
+"id": "l158",
+"papel": "oops",
+"texto": "I was tired of waiting!",
+"pausa": 0.3
+},
+{
+"id": "l159",
+"papel": "narrador",
+"texto": "Look at the lava now. Count the gray blocks.",
+"pausa": 0.5
+},
+{
+"id": "l160",
+"papel": "narrador",
+"texto": "They're not random. They make a line.",
+"pausa": 0.6
+},
+{
+"id": "l161",
+"papel": "narrador",
+"texto": "Deaths: seventy-five.",
+"pausa": 0.6
+},
+{
+"id": "l162",
+"papel": "day",
+"texto": "Death seventy-five!",
+"pausa": 0.3
+},
+{
+"id": "l163",
+"papel": "narrador",
+"texto": "The whole island shook.",
+"pausa": 0.3
+},
+{
+"id": "l164",
+"papel": "narrador",
+"texto": "Something huge climbed out of the lava.",
+"pausa": 0.3
+},
+{
+"id": "l165",
+"papel": "narrador",
+"texto": "A block. As big as a building. With angry red eyes.",
+"pausa": 0.3
+},
+{
+"id": "l166",
+"papel": "guardian",
+"texto": "I AM THE OBBY GUARDIAN!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l167",
+"papel": "guardian",
+"texto": "NOBODY... TOUCHES... MY BUTTON!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l168",
+"papel": "mia",
+"texto": "Okay. Nobody touch his button.",
+"pausa": 0.3
+},
+{
+"id": "l169",
+"papel": "oops",
+"texto": "Kevin, say hi.",
+"pausa": 0.3
+},
+{
+"id": "l170",
+"papel": "narrador",
+"texto": "Squeak.",
+"pausa": 0.3
+},
+{
+"id": "l171",
+"papel": "guardian",
+"texto": "...Hi.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l172",
+"papel": "narrador",
+"texto": "Then the Guardian punched the obby.",
+"pausa": 0.3
+},
+{
+"id": "l173",
+"papel": "narrador",
+"texto": "The jumps flew everywhere. Like popcorn.",
+"pausa": 0.3
+},
+{
+"id": "l174",
+"papel": "narrador",
+"texto": "Now there was no path. Just lava. And the button. Far, far away.",
+"pausa": 0.3
+},
+{
+"id": "l175",
+"papel": "rewind",
+"texto": "Three minutes left!",
+"pausa": 0.3
+},
+{
+"id": "l176",
+"papel": "narrador",
+"texto": "Rewind took his speed coil. He ran. He jumped the longest jump of his life.",
+"pausa": 0.3
+},
+{
+"id": "l177",
+"papel": "narrador",
+"texto": "And he landed... on the Guardian's nose.",
+"pausa": 0.3
+},
+{
+"id": "l178",
+"papel": "guardian",
+"texto": "Ah... ah... ACHOO!",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l179",
+"papel": "narrador",
+"texto": "He sneezed Rewind into the sky.",
+"pausa": 0.3
+},
+{
+"id": "l180",
+"papel": "rewind",
+"texto": "OOOOOF!",
+"pausa": 0.3
+},
+{
+"id": "l181",
+"papel": "narrador",
+"texto": "Inverted tried to talk to it.",
+"pausa": 0.3
+},
+{
+"id": "l182",
+"papel": "inverted",
+"texto": "Guardian! It's me! Your creator!",
+"pausa": 0.3
+},
+{
+"id": "l183",
+"papel": "guardian",
+"texto": "Who?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l184",
+"papel": "narrador",
+"texto": "BONK.",
+"pausa": 0.3
+},
+{
+"id": "l185",
+"papel": "inverted",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l186",
+"papel": "narrador",
+"texto": "Mia tried to sneak past it. On tiptoes.",
+"pausa": 0.3
+},
+{
+"id": "l187",
+"papel": "guardian",
+"texto": "I SEE YOU.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l188",
+"papel": "mia",
+"texto": "OOF.",
+"pausa": 0.3
+},
+{
+"id": "l189",
+"papel": "narrador",
+"texto": "Deaths: ninety-nine.",
+"pausa": 0.6
+},
+{
+"id": "l190",
+"papel": "day",
+"texto": "Death ninety-nine!",
+"pausa": 0.3
+},
+{
+"id": "l191",
+"papel": "narrador",
+"texto": "One minute left.",
+"pausa": 0.3
+},
+{
+"id": "l192",
+"papel": "narrador",
+"texto": "The button was one hundred blocks away. Over the lava.",
+"pausa": 0.3
+},
+{
+"id": "l193",
+"papel": "mia",
+"texto": "Nobody can jump that far. Nobody.",
+"pausa": 0.3
+},
+{
+"id": "l194",
+"papel": "rewind",
+"texto": "Then we lost. My name is Noob now.",
+"pausa": 0.3
+},
+{
+"id": "l195",
+"papel": "inverted",
+"texto": "Noob. Noob! I love it!",
+"pausa": 0.3
+},
+{
+"id": "l196",
+"papel": "narrador",
+"texto": "Oops sat down next to the lava. With Kevin.",
+"pausa": 0.3
+},
+{
+"id": "l197",
+"papel": "oops",
+"texto": "Sorry, guys. Every time, it's me.",
+"pausa": 0.3
+},
+{
+"id": "l198",
+"papel": "oops",
+"texto": "I die. It gets harder. It's all my fault.",
+"pausa": 0.3
+},
+{
+"id": "l199",
+"papel": "narrador",
+"texto": "Rewind looked at the lava. At all the gray blocks.",
+"pausa": 0.3
+},
+{
+"id": "l200",
+"papel": "narrador",
+"texto": "Every place where Oops had died. One block. Then another. Then another.",
+"pausa": 0.3
+},
+{
+"id": "l201",
+"papel": "rewind",
+"texto": "Wait. Oops. Where did you die the first time?",
+"pausa": 0.3
+},
+{
+"id": "l202",
+"papel": "oops",
+"texto": "At the start. On the first jump.",
+"pausa": 0.3
+},
+{
+"id": "l203",
+"papel": "rewind",
+"texto": "And the second time?",
+"pausa": 0.3
+},
+{
+"id": "l204",
+"papel": "oops",
+"texto": "A little further.",
+"pausa": 0.3
+},
+{
+"id": "l205",
+"papel": "rewind",
+"texto": "And the third? And the fourth?",
+"pausa": 0.3
+},
+{
+"id": "l206",
+"papel": "oops",
+"texto": "A little further. A little higher.",
+"pausa": 0.3
+},
+{
+"id": "l207",
+"papel": "narrador",
+"texto": "Rewind zoomed out.",
+"pausa": 0.4
+},
+{
+"id": "l208",
+"papel": "narrador",
+"texto": "Ninety-nine gray blocks. One after another.",
+"pausa": 0.3
+},
+{
+"id": "l209",
+"papel": "narrador",
+"texto": "Going up. Over the lava. All the way to the button.",
+"pausa": 0.3
+},
+{
+"id": "l210",
+"papel": "mia",
+"texto": "It's a STAIRCASE!",
+"pausa": 0.3
+},
+{
+"id": "l211",
+"papel": "rewind",
+"texto": "Oops! You didn't fail ninety-nine times!",
+"pausa": 0.3
+},
+{
+"id": "l212",
+"papel": "rewind",
+"texto": "You built us a BRIDGE!",
+"pausa": 0.3
+},
+{
+"id": "l213",
+"papel": "oops",
+"texto": "I... did?",
+"pausa": 0.3
+},
+{
+"id": "l214",
+"papel": "narrador",
+"texto": "But there was one gap. The very last step.",
+"pausa": 0.3
+},
+{
+"id": "l215",
+"papel": "narrador",
+"texto": "One block was missing. Right before the button.",
+"pausa": 0.3
+},
+{
+"id": "l216",
+"papel": "mia",
+"texto": "We need one more death.",
+"pausa": 0.3
+},
+{
+"id": "l217",
+"papel": "narrador",
+"texto": "Everybody looked at Oops.",
+"pausa": 0.3
+},
+{
+"id": "l218",
+"papel": "oops",
+"texto": "For the team. Kevin, you stay with Rewind.",
+"pausa": 0.6
+},
+{
+"id": "l219",
+"papel": "day",
+"texto": "Death one hundred!",
+"pausa": 0.3
+},
+{
+"id": "l220",
+"papel": "narrador",
+"texto": "Oops ran up the gray steps. Over the lava.",
+"pausa": 0.3
+},
+{
+"id": "l221",
+"papel": "narrador",
+"texto": "Thirty seconds left.",
+"pausa": 0.3
+},
+{
+"id": "l222",
+"papel": "guardian",
+"texto": "NOBODY... TOUCHES...",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l223",
+"papel": "narrador",
+"texto": "Rewind squeezed Kevin. Squeak!",
+"pausa": 0.3
+},
+{
+"id": "l224",
+"papel": "guardian",
+"texto": "Kevin?",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l225",
+"papel": "narrador",
+"texto": "The Guardian looked down. Just for one second.",
+"pausa": 0.3
+},
+{
+"id": "l226",
+"papel": "narrador",
+"texto": "And Oops jumped. Right into the gap.",
+"pausa": 0.3
+},
+{
+"id": "l227",
+"papel": "oops",
+"texto": "For the TEAAAM!",
+"pausa": 0.3
+},
+{
+"id": "l228",
+"papel": "oops",
+"texto": "OOF!",
+"pausa": 0.3
+},
+{
+"id": "l229",
+"papel": "narrador",
+"texto": "Ding. Death one hundred.",
+"pausa": 0.3
+},
+{
+"id": "l230",
+"papel": "narrador",
+"texto": "And the last gray block appeared. Right where it was missing.",
+"pausa": 0.3
+},
+{
+"id": "l231",
+"papel": "rewind",
+"texto": "Let me run that back!",
+"pausa": 0.3
+},
+{
+"id": "l232",
+"papel": "narrador",
+"texto": "Rewind ran. Up the steps. Ninety-eight. Ninety-nine. One hundred!",
+"pausa": 0.3
+},
+{
+"id": "l233",
+"papel": "narrador",
+"texto": "Ten seconds. Five. Three...",
+"pausa": 0.3
+},
+{
+"id": "l234",
+"papel": "narrador",
+"texto": "He jumped. And slapped the golden button.",
+"pausa": 0.3
+},
+{
+"id": "l235",
+"papel": "narrador",
+"texto": "Ding.",
+"pausa": 0.5
+},
+{
+"id": "l236",
+"papel": "narrador",
+"texto": "YOU WIN.",
+"pausa": 0.6
+},
+{
+"id": "l237",
+"papel": "narrador",
+"texto": "Fireworks. Confetti. Even the Guardian clapped.",
+"pausa": 0.3
+},
+{
+"id": "l238",
+"papel": "guardian",
+"texto": "Good job... tiny friend.",
+"pausa": 0.3,
+"filtro": "rubberband=pitch=0.62:tempo=0.82,aecho=0.8:0.7:70|140:0.4|0.25"
+},
+{
+"id": "l239",
+"papel": "narrador",
+"texto": "Oops respawned at the top. Kevin was waiting for him.",
+"pausa": 0.3
+},
+{
+"id": "l240",
+"papel": "oops",
+"texto": "We did it, Kevin!",
+"pausa": 0.3
+},
+{
+"id": "l241",
+"papel": "rewind",
+"texto": "No. YOU did it, Oops.",
+"pausa": 0.3
+},
+{
+"id": "l242",
+"papel": "narrador",
+"texto": "And Inverted had to keep his promise.",
+"pausa": 0.3
+},
+{
+"id": "l243",
+"papel": "narrador",
+"texto": "The pink shirt. I love Rewind.",
+"pausa": 0.3
+},
+{
+"id": "l244",
+"papel": "inverted",
+"texto": "This is the worst day of my life.",
+"pausa": 0.3
+},
+{
+"id": "l245",
+"papel": "mia",
+"texto": "It looks GREAT on you!",
+"pausa": 0.3
+},
+{
+"id": "l246",
+"papel": "glitch",
+"texto": "Hehehe! Screenshot!",
+"pausa": 0.3
+},
+{
+"id": "l247",
+"papel": "narrador",
+"texto": "Click.",
+"pausa": 0.3
+},
+{
+"id": "l248",
+"papel": "narrador",
+"texto": "Then Mom walked in.",
+"pausa": 0.3
+},
+{
+"id": "l249",
+"papel": "mom",
+"texto": "Time's up. Bed. NOW.",
+"pausa": 0.3
+},
+{
+"id": "l250",
+"papel": "rewind",
+"texto": "Yes, Mom.",
+"pausa": 0.3
+},
+{
+"id": "l251",
+"papel": "narrador",
+"texto": "Rewind looked at the sign one last time.",
+"pausa": 0.3
+},
+{
+"id": "l252",
+"papel": "narrador",
+"texto": "It had changed.",
+"pausa": 0.3
+},
+{
+"id": "l253",
+"papel": "mia",
+"texto": "Now it gets harder... every time you WIN.",
+"pausa": 0.3
+},
+{
+"id": "l254",
+"papel": "narrador",
+"texto": "The ground started to glow. Orange.",
+"pausa": 0.3
+},
+{
+"id": "l255",
+"papel": "rewind",
+"texto": "Oops...",
+"pausa": 0.3
+},
+{
+"id": "l256",
+"papel": "oops",
+"texto": "What? I didn't do anything!",
+"pausa": 0.3
+},
+{
+"id": "l257",
+"papel": "narrador",
+"texto": "Whatever you do... do NOT comment OOF.",
+"pausa": 0.3
+},
+{
+"id": "l258",
+"papel": "narrador",
+"texto": "Glitch is watching. And he still has the lever.",
+"pausa": 0.3
+}
+]

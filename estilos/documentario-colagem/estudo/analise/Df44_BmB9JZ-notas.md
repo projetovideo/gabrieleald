@@ -1,0 +1,42 @@
+# Df44_BmB9JZ (ovos Fabergé) — notas visuais 0-95 s
+- 0s apresentador (óculos escuros, fundo verde-azulado escuro, poster "DEATH VALLEY"), fala 1ª frase "Look at this egg." → corte 1s para objeto.
+- Fundo padrão: preto-amarronzado com vinheta forte, luz central quente (spot). Objeto recortado (sem fundo) no centro-alto, sombra suave.
+- Legenda: frase curta (2-5 palavras) em fonte sans bold pequena, centralizada ~62% da altura, com marca-texto amarelo atrás da palavra/frase.
+- Ovo: aparece, depois 2 ovos lado a lado (comparação de tamanho), zoom-in lento (2-5s), aproximação até ocupar quadro (26-29s).
+- 6s: foto (caixa de ovos) em faixa superior com bordas desfocadas → push-in.
+- 8-11s: ovos Fabergé foto com ovo branco em primeiro plano; afastamento revela coleção.
+- 12-13s: apresentador com TEXTO CINÉTICO sobreposto: "Worth" → "Worth tens of / *millions*" (sans branco + serifa itálica na palavra-chave).
+- 14-15s: desenho de linha branca se desenhando (contornos dos ovos) "Six are still missing".
+- 16-18s: foto P&B dessaturada (cozinha) com o ovo de ouro EM COR (único elemento colorido), push-in.
+- 19-22s: ovo branco + ovo dourado entra ao lado; número "$33,000,000" surge sob o ovo (texto contador).
+- 30s: retrato vintage com moldura oval/papel, desliza; 31-34s: fotos de arquivo inclinadas/paralaxe, linha branca curva desenhando.
+- 35-40s: ovo branco abre (tampa sobe) → gema dourada → galinha dourada: transformação passo a passo no mesmo plano.
+- 42-44s: foto arquivo P&B tela cheia + legenda secundária branca "Fabergé's workshop" sobre a foto (rótulo).
+- 46-50s: ovo colorido, giro/aproximação lenta.
+- 51s: retrato em moldura de papel; 52-56s: foto arquivo vitrine, depois insert de fotos (ovo) como cartões.
+- 57-60s: CONTADOR: ano pequeno (1886) + número grande (2) canto sup. esq.; grade de ovos preenchendo até 50 (1916). Contorno vazio de ovo = faltando.
+- 63-65s: foto família P&B; 66-71s: fotos de arquivo em faixa (letterbox) na metade superior, fundo escuro embaixo, legenda na área escura.
+- 72-75s: retrato P&B; 76-82s: MAPA sépia com linha branca animada traçando rota (Petrogrado→Riga→Lausanne), laço no fim.
+- 86-90s: objetos (ovos) com SOMBRAS de silhuetas de soldados projetadas na parede (sombras se movem).
+- 91s: foto arquivo com CÍRCULO destacando rosto + rótulo do nome ("Joseph Stalin").
+## 96-143 s
+- 96-97s: ETIQUETA de papel (cartão branco pequeno, texto serifado preto) sob o objeto: "It sold for a mere 8,000 rub ($4,000)". Recurso recorrente para preço/dado.
+- 98-99s apresentador: frase de virada ("That left / with only 10").
+- 100-103s: vídeo de arquivo (entrevista TV) em faixa superior; RÓTULO de nome em texto branco pequeno acima da legenda ("Malcolm Forbes") aparece digitando.
+- 104-105s: close de vídeo de arquivo (mãos com ovo), tela cheia.
+- 106-117s: PLACAR em duas fileiras: rótulo pequeno + número grande ("The Kremlin 10" em cima, "Malcolm Forbes 1→9" embaixo). Contornos vazios de ovos são preenchidos por ovos reais conforme o número sobe; círculo destaca o contorno restante ("one short").
+- 112-113s: coleção de ovos com etiquetas de preço de papel.
+- 122-125s: foto de notícia em faixa superior + rótulo do nome; cartão com destaque amarelo no número "$100 million".
+- 126-128s: vídeo macro do objeto (detalhe dourado).
+- 129-132s: contornos brancos de ovos se desenham e a câmera atravessa (zoom grande) — transição.
+- 133-134s: CALLBACK da cozinha dessaturada com rótulo "American Midwest".
+- 135-138s: foto colorida (ferro-velho) com o ovo dourado composto dentro, push-in.
+- 139-140s: ovo-relógio com etiqueta de papel de preço.
+- 141-142s: vídeo de fogo/ouro derretendo com o ovo composto caindo (ameaça).
+## 144-178 s
+- 145-146s: vídeo de fornalha com o ovo composto.
+- 147-148s: PASSAGEM DE TEMPO por objetos: celular flip "2004" → iPhone "2013", ao lado do ovo (anos em texto pequeno sob o objeto).
+- 151-164s: MOCKUP de notebook (foto real) com a tela mostrando Google → busca → artigo do Telegraph; o ovo composto ao lado do notebook; a tela rola; zoom no texto com destaque amarelo sobre a frase (163-164s).
+- 169-170s: foto P&B de fachada com moldura branca de papel (foto impressa).
+- 171-174s: FICHA do objeto empilhando texto sob o ovo: "1887" → "Third Imperial Egg / 1887" → "Sold, 2014" (rótulo pequeno + valor maior).
+- 176-178s: FECHAMENTO EM LAÇO: volta ao par ovo branco + ovo dourado e ao contador "$33,000,000" da abertura (19-22s). Termina seco, sem tela final.

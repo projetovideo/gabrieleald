@@ -1,0 +1,23 @@
+<template>
+<style>
+#p135 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="p135" data-composition-id="p135" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="p135-palco"><div class="pulo" id="p135-pulo"><div class="mov" id="p135-mov">
+<div class="fundo"><svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" class="cenario" style="width:100%;height:100%;display:block"><defs></defs><rect width="1920" height="1080" fill="#151632"/></svg></div>
+<div id="p135-obj1" class="clip peca" data-start="0.0" data-duration="1.63" data-track-index="1" style="z-index:8;left:590.0px;top:330px;width:340px;"><div id="p135-obj1-in" class="in"><svg viewBox="0 0 200 200" style="width:100%;height:100%;overflow:visible"><circle cx="100" cy="110" r="72" fill="#7FF3FF" stroke="#2B2340" stroke-width="8"/><path d="M70 50 L100 70 L130 50 L120 80 L80 80 Z" fill="#3FB34A" stroke="#2B2340" stroke-width="5"/><path d="M40 40 L60 80 L45 80 L65 120" fill="none" stroke="#FFF36B" stroke-width="8"/><path d="M160 60 L140 100 L155 100 L135 140" fill="none" stroke="#FFF36B" stroke-width="8"/></svg></div></div>
+<div id="p135-sfx2" class="clip peca" data-start="0.0" data-duration="0.6" data-track-index="2" style="z-index:55;left:1050px;top:180px;width:600px;height:240px;"><div id="p135-sfx2-in" class="in"><div class="sfx" style="color:#7FF3FF;font-size:130px;transform:rotate(-10deg)"><span class="sfx-estrela"></span>SHOCKED!</div></div></div>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#p135-mov",{scale:1,x:0},{scale:1.03,x:0,duration:1.63,ease:"none"},0);
+tl.fromTo("#p135-obj1-in",{opacity:0,scale:0.5,rotation:0},{opacity:1,scale:1,rotation:0,duration:0.18,ease:"back.out(2.4)"},0.0);
+tl.fromTo("#p135-sfx2-in",{opacity:0,scale:0.5},{opacity:1,scale:1,duration:0.15,ease:"back.out(3)"},0.0);
+tl.to("#p135-sfx2-in",{opacity:0,duration:0.1},0.5);
+window.__timelines = window.__timelines || {};
+window.__timelines["p135"] = tl;
+})();
+</script>
+</template>

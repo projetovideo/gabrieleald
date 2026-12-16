@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estúdio Guiado de Vídeo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Courier+Prime:wght@700&family=Figtree:wght@400;500;600;700;800&family=Montserrat:wght@900&family=Playfair+Display:ital,wght@1,900&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f9;--card:#fff;--ink:#14213d;--mut:#5d6b82;--line:#dde3ec;--side:#14213d;--sidei:#c9d3e6;--acc:#0b8f7e;--accs:#dff4f0;--hot:#c77d0a;--hots:#fcefd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1522;--card:#17213a;--ink:#e8edf7;--mut:#9aa8c2;--line:#2a3855;--side:#0a101c;--sidei:#aab8d4;--acc:#35c4b0;--accs:#12363a;--hot:#f0b34f;--hots:#3b2f14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1522;--card:#17213a;--ink:#e8edf7;--mut:#9aa8c2;--line:#2a3855;--side:#0a101c;--sidei:#aab8d4;--acc:#35c4b0;--accs:#12363a;--hot:#f0b34f;--hots:#3b2f14;color-scheme:dark}
+*{box-sizing:inherit}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;display:flex}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;margin:0;line-height:1.15}
+nav{width:250px;background:var(--side);color:var(--sidei);padding:22px 14px;display:flex;flex-direction:column;gap:4px;overflow:auto;flex:none}
+nav .logo{font:700 20px 'Bricolage Grotesque',sans-serif;color:#fff;padding:0 10px 16px}
+nav button{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;font-weight:500}
+nav button:hover{background:rgba(255,255,255,.07)}
+nav button:focus-visible,.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+nav button.on{background:var(--acc);color:#fff}
+nav button .n{width:24px;height:24px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font-size:12px;flex:none}
+nav button.done .n{background:var(--acc);border-color:var(--acc);color:#fff}
+nav button.on.done .n{background:#fff;color:var(--acc)}
+nav .sp{flex:1}
+main{flex:1;overflow:auto;padding:28px clamp(16px,4vw,48px) 110px}
+.wrap{max-width:900px;margin:0 auto}
+.tip{background:var(--accs);border-left:4px solid var(--acc);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0 22px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{all:unset;cursor:pointer;background:var(--acc);color:#fff;padding:10px 18px;border-radius:10px;font-weight:600}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+select,input[type=text],input[type=password],textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+textarea{min-height:230px;resize:vertical}
+.topic{display:grid;grid-template-columns:1fr auto;gap:6px 16px;cursor:pointer;border:1.5px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;background:var(--card)}
+.topic:hover{border-color:var(--acc)}.topic.sel{border-color:var(--acc);background:var(--accs)}
+.score{font:700 28px 'Bricolage Grotesque',sans-serif;color:var(--acc);grid-row:span 2;text-align:right}
+.bar{height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--acc)}.bar.o i{background:var(--hot)}
+.meta{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}.meta div{min-width:130px}
+.chip{display:inline-block;padding:2px 10px;border-radius:20px;font-size:13px;background:var(--hots);color:var(--hot);font-weight:600}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.opt:last-child{border:0}
+.opt input{margin-top:5px;accent-color:var(--acc)}
+.nav2{display:flex;justify-content:space-between;margin-top:22px;gap:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{font:700 26px 'Bricolage Grotesque',sans-serif}
+.ph{aspect-ratio:9/16;max-height:240px;background:linear-gradient(160deg,var(--side),var(--acc));border-radius:10px;display:grid;place-items:center;color:#fff;text-align:center;padding:10px;font-weight:600}
+#fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:5}
+#notes{position:fixed;right:18px;bottom:calc(70px + env(safe-area-inset-bottom,0px));width:min(360px,calc(100% - 36px));z-index:5;display:none;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+small,.mut{color:var(--mut)}
+@media(max-width:760px){body{flex-direction:column;height:auto}nav{width:100%;flex-direction:row;overflow-x:auto;padding:10px;gap:4px}nav .logo,nav .sp{display:none}nav button{white-space:nowrap}main{overflow:visible}}
+@media(prefers-reduced-motion:no-preference){.topic,.btn{transition:border-color .15s,filter .15s}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Etapas"></nav>
+<main><div class="wrap" id="view"></div></main>
+<div class="card" id="notes">
+  <strong>Minhas ideias de melhoria</strong>
+  <textarea id="notesTxt" style="min-height:120px;margin:8px 0" placeholder="Ex.: quero um botão para escolher o idioma…"></textarea>
+  <small>Fica salvo neste navegador. Copie e cole no chat com o Claude para aplicarmos.</small>
+</div>
+<button class="btn" id="fab">Anotar melhoria</button>
+<div id="toast" role="alert" style="position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);max-width:min(520px,calc(100% - 32px));background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.3);z-index:20;display:none"></div>
+<div id="dlg" style="position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;place-items:center;padding:16px"><div class="card" role="dialog" aria-modal="true" aria-labelledby="dlgTxt" style="max-width:420px;width:100%;margin:0"><p id="dlgTxt" style="margin:0 0 16px"></p><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="dlgNao">Cancelar</button><button class="btn" id="dlgSim">Confirmar</button></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js"></script>
+<script src="recursos.js?v=5"></script>
+<script src="estudio-av.js?v=5"></script>
+<script src="colagem.js?v=5"></script>
+<script src="cenas.js?v=4"></script>
+<script>
+var STEPS=[
+["Oportunidades","Descubra o que as pessoas procuram e o que ainda tem pouco vídeo.","O melhor tema une muita procura com pouca oferta de bons vídeos. Aqui você escolhe com dados, não com palpite."],
+["Design","Escolha a cara do vídeo.","O design decide o formato, o ritmo e o jeito de contar. O roteiro, o título, a miniatura e o vídeo seguem o design escolhido."],
+["Roteiro","Transforme o tema em um roteiro com abertura forte.","Os primeiros segundos decidem se a pessoa continua. Todo roteiro aqui começa com o protagonista e o conflito na tela."],
+["Título e miniatura","Defina o que vai fazer o público clicar.","Título e miniatura geram o clique. Se você não consegue escrever um título curioso, o tema ainda não está pronto."],
+["Áudio","Escolha uma voz pronta ou use a sua.","Áudio ruim afasta mais gente que imagem ruim. A narração vem antes do vídeo porque cada cena dura o tempo da frase falada."],
+["Vídeo","O Claude monta o vídeo no design escolhido, no ritmo da narração.","Cada frase muda a imagem e a legenda troca junto com a fala. É isso que segura a pessoa até o fim."],
+["Publicar","Prepare título, descrição e hashtags e publique.","Antes de publicar, confira licenças e originalidade. Isso protege o seu canal."],
+["Resultados","Registre os números e veja o que melhorar.","Os números voltam para a etapa 1 e melhoram as próximas sugestões."]];
+var DATA={
+"Finanças pessoais":[["Como sair das dívidas do cartão em 90 dias",88,32,"subindo"],["Tesouro Direto para quem tem pouco dinheiro",81,44,"estável"],["Erros que fazem o salário sumir antes do dia 20",76,25,"subindo"],["Reserva de emergência: quanto guardar de verdade",72,58,"estável"]],
+"Tecnologia e IA":[["IA para pequenos negócios vender mais",92,41,"subindo"],["Automatizar tarefas do dia a dia sem programar",84,30,"subindo"],["Melhores apps gratuitos de edição de vídeo",70,66,"estável"],["Como proteger sua conta de golpes no WhatsApp",79,38,"subindo"]],
+"Curiosidades":[["Fatos sobre o oceano que ninguém explica",74,70,"estável"],["Invenções brasileiras que o mundo usa",69,22,"subindo"],["Cidades abandonadas e o que aconteceu com elas",77,55,"estável"],["Como era a vida há 100 anos no Brasil",64,28,"subindo"]],
+"Saúde e bem-estar":[["Hábitos de sono que melhoram a energia",83,60,"estável"],["Alimentação barata para a semana toda",80,35,"subindo"],["Exercícios em casa para quem tem pouco tempo",78,62,"estável"],["Como reduzir a ansiedade no trabalho",85,48,"subindo"]]};
+function fresh(){return {v:3,step:0,nicho:"Finanças pessoais",topic:null,design:null,ia:null,script:"",title:null,formats:{"9:16":1},tpl:"Design",rendered:0,dur:"curto",voz:{id:"pt_BR-faber-medium"},aid:Math.random().toString(36).slice(2,10),plat:{YouTube:1},when:"agora",done:{},pid:null,uid:null}}
+var S=fresh();
+// projetos de antes da etapa Design (7 etapas): empurra as etapas 2 em diante uma casa para a frente
+function migra(o){if(o&&!o.v){if(o.step>=1)o.step++;var d={};Object.keys(o.done||{}).forEach(function(k){d[k>=1?+k+1:k]=1});o.done=d;o.v=2}
+// v3: a etapa Áudio (6ª) passou para antes do Vídeo (5ª)
+if(o&&o.v===2){var tr={4:5,5:4};if(tr[o.step]!=null)o.step=tr[o.step];var d2={};Object.keys(o.done||{}).forEach(function(k){d2[tr[k]!=null?tr[k]:k]=1});o.done=d2;o.v=3}return o}
+try{var sv=localStorage.getItem("estudio");if(sv)Object.assign(S,migra(JSON.parse(sv)))}catch(e){}
+function loc(){try{localStorage.setItem("estudio",JSON.stringify(S))}catch(e){}}
+function save(){loc();cloudSoon()}
+var SB_URL="https://heajmqffdwvhmjgptadq.supabase.co",SB_KEY="sb_publishable_CE9f6P9aAHkh6cUMQS57Dw_C8V3nCG7";
+var SB=null,USER=null,CRED=null,tmr=null,saving=false;
+function cloudSoon(){if(!SB||!USER)return;clearTimeout(tmr);tmr=setTimeout(cloudSave,1200)}
+async function cloudSave(){
+if(!SB||!USER||saving||(!S.topic&&!S.pid))return;
+saving=true;
+try{
+var nome=(S.topic&&S.topic[0])||"Sem título";
+var dados=JSON.parse(JSON.stringify(S));delete dados.pid;delete dados.uid;
+if(S.pid){await SB.from("projetos").update({nome:nome,dados:dados,updated_at:new Date().toISOString()}).eq("id",S.pid)}
+else{var r=await SB.from("projetos").insert({nome:nome,dados:dados}).select("id").single();if(r.data){S.pid=r.data.id;loc()}}
+}catch(e){console.error(e)}
+saving=false}
+function traduz(m){m=String(m||"");
+if(/Invalid login/i.test(m))return"E-mail ou senha incorretos.";
+if(/not confirmed/i.test(m))return"Confirme o seu e-mail antes de entrar. Procure a mensagem na caixa de entrada.";
+if(/already registered/i.test(m))return"Este e-mail já tem conta. Use Entrar.";
+if(/at least/i.test(m))return"A senha precisa ter pelo menos 6 caracteres.";
+if(/valid email|invalid format/i.test(m))return"Digite um e-mail válido.";
+if(/rate limit/i.test(m))return"Muitas tentativas. Aguarde alguns minutos.";
+return m||"Algo deu errado. Tente de novo."}
+function authScreen(msg,ok){
+document.getElementById("nav").innerHTML="";
+document.getElementById("view").innerHTML='<div class="card" style="max-width:420px;margin:6vh auto 0"><h1>Estúdio Guiado</h1><p class="mut" style="margin:6px 0 18px">Entre para criar e salvar os seus vídeos.</p><div style="margin-bottom:12px"><label for="em"><strong>E-mail</strong></label><input id="em" type="text" autocomplete="email" inputmode="email"></div><div style="margin-bottom:14px"><label for="pw"><strong>Senha</strong></label><input id="pw" type="password" autocomplete="current-password"></div>'+(msg?'<div role="alert" class="tip" style="'+(ok?'':'background:var(--hots);border-color:var(--hot);')+'margin:0 0 14px">'+esc(msg)+'</div>':'')+'<div class="row"><button class="btn" id="bin" onclick="entrar()">Entrar</button><button class="btn ghost" id="bcr" onclick="criar()">Criar conta</button></div><p><small>Novas contas recebem 5 créditos de teste.</small></p></div>';
+var pw=document.getElementById("pw");if(pw)pw.addEventListener("keydown",function(e){if(e.key==="Enter")entrar()})}
+function cred(){return{email:document.getElementById("em").value.trim(),password:document.getElementById("pw").value}}
+async function entrar(){var c=cred();if(!c.email||!c.password)return authScreen("Preencha o e-mail e a senha.");
+var r=await SB.auth.signInWithPassword(c);if(r.error)return authScreen(traduz(r.error.message));await afterLogin(r.data.user)}
+async function criar(){var c=cred();if(!c.email||!c.password)return authScreen("Preencha o e-mail e a senha.");
+var r=await SB.auth.signUp(c);if(r.error)return authScreen(traduz(r.error.message));
+if(r.data.session)await afterLogin(r.data.user);else authScreen("Conta criada. Enviamos uma mensagem de confirmação para o seu e-mail. Confirme e depois clique em Entrar.",true)}
+async function loadCred(){try{var r=await SB.from("profiles").select("creditos").single();CRED=r.data?r.data.creditos:null}catch(e){CRED=null}}
+async function afterLogin(u){USER=u;if(S.uid!==u.id){S=fresh();S.uid=u.id;loc()}await loadCred();draw()}
+async function sair(){try{await SB.auth.signOut()}catch(e){}USER=null;CRED=null;VIDEOS={};esquecerArquivos();S=fresh();loc();authScreen()}
+async function boot(){
+if(!window.supabase){draw();return}
+SB=window.supabase.createClient(SB_URL,SB_KEY);
+var r=await SB.auth.getSession();
+if(r.data&&r.data.session)await afterLogin(r.data.session.user);else authScreen()}
+function novo(){VIDEOS={};esquecerArquivos();var u=S.uid;S=fresh();S.uid=u;loc();draw()}
+async function showProjects(){
+if(!SB||!USER)return;
+var r=await SB.from("projetos").select("id,nome,updated_at").order("updated_at",{ascending:false});
+var h='<h1>Meus projetos</h1><p class="mut" style="margin:6px 0 16px">Cada vídeo é salvo automaticamente.</p>';
+if(!r.data||!r.data.length)h+='<div class="card">Nenhum projeto ainda. Escolha um tema na etapa 1 e ele aparece aqui.</div>';
+else r.data.forEach(function(p){h+='<div class="card row" style="justify-content:space-between"><div><strong>'+esc(p.nome)+'</strong><br><small>'+new Date(p.updated_at).toLocaleString("pt-BR")+'</small></div><div class="row"><button class="btn" onclick="abrir(\''+p.id+'\')">Abrir</button><button class="btn ghost" onclick="apagar(\''+p.id+'\')">Apagar</button></div></div>'});
+h+='<button class="btn" onclick="novo()">Novo vídeo</button>';
+document.getElementById("view").innerHTML=h}
+async function abrir(id){var r=await SB.from("projetos").select("dados").eq("id",id).single();if(!r.data)return;
+VIDEOS={};esquecerArquivos();S=Object.assign(fresh(),migra(r.data.dados));S.pid=id;S.uid=USER.id;loc();draw()}
+async function apagar(id){if(!await perguntar("Apagar este projeto? Não dá para desfazer."))return;
+await SB.from("projetos").delete().eq("id",id);
+if(S.pid===id){var u=S.uid;S=fresh();S.uid=u;loc()}
+showProjects()}
+function opp(t){return Math.round(t[1]*.6+(100-t[2])*.4)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function go(i){S.step=i;save();draw()}
+function mark(i){S.done[i]=1}
+function drawNav(){var h='<div class="logo">Estúdio Guiado</div>';STEPS.forEach(function(s,i){h+='<button class="'+(S.step==i?'on ':'')+(S.done[i]?'done':'')+'" onclick="go('+i+')"><span class="n">'+(S.done[i]?'✓':i+1)+'</span>'+s[0]+'</button>'});h+='<div class="sp"></div>';if(USER){h+='<div style="padding:4px 10px 8px;font-size:13px">Créditos: <strong>'+(CRED===null?'…':CRED)+'</strong><div style="opacity:.75;word-break:break-all">'+esc(USER.email)+'</div></div><button onclick="showProjects()"><span class="n">☰</span>Meus projetos</button>'}h+='<button onclick="reset()"><span class="n">+</span>Novo vídeo</button>';if(USER)h+='<button onclick="sair()"><span class="n">⎋</span>Sair</button>';document.getElementById("nav").innerHTML=h}
+async function reset(){if(await perguntar("Começar um novo vídeo? O atual continua salvo em Meus projetos.")){novo()}}
+function pick(i){S.topic=lista()[i];S.script="";S.title=null;S.ia=null;usarTema()}
+function setNicho(v){S.nicho=v;S.topic=null;save();draw()}
+function mkScript(t){var d=designAtual(),partes=d?d.estrutura:["GANCHO: o protagonista e o conflito na primeira frase","DESENVOLVIMENTO: 3 blocos que aumentam a aposta","VIRADA: o detalhe que surpreende","CTA: pergunta para comentar ligada ao tema","LOOP: a última frase chama a primeira"];
+return "Tema: "+t+"\n\n"+partes.map(function(p){var i=p.indexOf(":");return "## "+(i>0?p.slice(0,i):p)+"\n"+(i>0?"("+p.slice(i+1).trim()+")\n":"")+"Escreva aqui a narração. [o que aparece na tela]"}).join("\n\n")}
+async function gerarRoteiro(){
+var b=document.getElementById("bgr"),m=document.getElementById("gmsg"),sc=document.getElementById("sc");
+if(sc)S.script=sc.value;
+if(S.script.trim()&&!await perguntar("Gerar um roteiro novo? O texto atual da caixa será substituído."))return;
+b.disabled=true;m.textContent=S.dur==="longo"?"O Claude está escrevendo o roteiro longo (8 a 10 minutos), os títulos e a miniatura… leva de 2 a 4 minutos.":"O Claude está escrevendo o roteiro, os títulos e a miniatura… leva de 30 segundos a 1 minuto.";
+try{
+if(!SB)throw new Error("Entre na sua conta para gerar roteiros.");
+var ses=await SB.auth.getSession();if(!ses.data.session)throw new Error("Sua sessão expirou. Entre de novo.");
+var r=await fetch("/api/roteiro",{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+ses.data.session.access_token},body:JSON.stringify({tema:S.topic[0],nicho:S.nicho,design:S.design,duracao:S.dur||"curto",dados:{fonte:S.topic[3],procura:S.topic[1],oferta:S.topic[2]}})});
+var d=await r.json().catch(function(){return{}});
+if(!r.ok||!d.roteiro)throw new Error(d.erro||"Erro ao gerar o roteiro.");
+S.script=d.roteiro;S.ia={titulos:d.titulos||[],miniatura:d.miniatura||{},design:d.design,formato:formatoVideo(),dur:S.dur};S.title=null;if(S.thumb)S.thumb.txt="";
+if(typeof d.creditos==="number")CRED=d.creditos;save();draw()
+}catch(e){
+b.disabled=false;
+if(!S.script.trim()){S.script=mkScript(S.topic[0]);save();document.getElementById("sc").value=S.script;m.textContent=(e.message||"Não foi possível gerar agora.")+" Coloquei a estrutura do design na caixa para você escrever."}
+else m.textContent=(e.message||"Não foi possível gerar agora.")+" O texto da caixa não foi alterado."}}
+function titles(t){if(S.ia&&S.ia.titulos&&S.ia.titulos.length)return S.ia.titulos;return [t[0].replace(/^./,function(c){return c.toUpperCase()}),"O que ninguém conta sobre: "+t[0].toLowerCase(),"Faça isso hoje: "+t[0].toLowerCase(),"5 erros ao tentar: "+t[0].toLowerCase(),"Guia completo (sem enrolação): "+t[0].toLowerCase()]}
+function nav2(){return '<div class="nav2"><button class="btn ghost" onclick="go('+Math.max(0,S.step-1)+')"'+(S.step==0?' disabled':'')+'>Voltar</button>'+(S.step<7?'<button class="btn" onclick="next()">Concluir etapa e avançar</button>':'')+'</div>'}
+function aviso(m){var t=document.getElementById("toast");t.textContent=m;t.style.display="block";clearTimeout(aviso.t);aviso.t=setTimeout(function(){t.style.display="none"},5000)}
+function perguntar(m){var d=document.getElementById("dlg");document.getElementById("dlgTxt").textContent=m;d.style.display="grid";document.getElementById("dlgSim").focus();
+return new Promise(function(ok){function fim(v){d.style.display="none";document.removeEventListener("keydown",esc_);ok(v)}function esc_(e){if(e.key==="Escape")fim(false)}
+document.getElementById("dlgSim").onclick=function(){fim(true)};document.getElementById("dlgNao").onclick=function(){fim(false)};document.addEventListener("keydown",esc_)})}
+function need(c,m){if(!c){aviso(m);return 0}return 1}
+function next(){var s=S.step;
+if(s==0&&!need(S.topic,"Escolha um tema para continuar."))return;
+if(s==1&&!need(S.design,"Escolha um design para continuar."))return;
+if(s==2){S.script=document.getElementById("sc").value;if(!need(S.script.trim(),"Gere ou escreva o roteiro."))return}
+if(s==3&&!need(S.title,"Escolha um título."))return;
+if(s==4&&!need(narracaoValida(),"Faça a narração com uma voz pronta ou com a sua voz."))return;
+if(s==5&&!need(S.rendered&&VIDEO_FINAL,"Crie o vídeo primeiro."))return;
+mark(s);go(s+1)}
+function draw(){drawNav();var st=STEPS[S.step],h='<h1>'+(S.step+1)+'. '+st[0]+'</h1><p class="mut" style="margin:6px 0 0">'+st[1]+'</p><div class="tip"><strong>Por que isso importa:</strong> '+st[2]+'</div>',t=S.topic,i;
+if(S.step==0)h+=passo0();
+if(S.step==1)h+=passoDesign();
+if(S.step==2){if(!t)h+='<div class="card">Volte à etapa 1 e escolha um tema.</div>';else{h+=briefing(t);var dz=designAtual(),col=S.design==="documentario-colagem";h+='<div class="card"><strong>Tipo de vídeo</strong>'+[["curto","<strong>Short vertical (9:16)</strong>: 35 a 60 segundos, para Shorts, Reels e TikTok",0],["longo","<strong>Vídeo longo horizontal (16:9)</strong>: 8 a 10 minutos, para o YouTube"+(col?" (o design de colagem só existe na vertical)":""),col],["completo","<strong>No padrão do design</strong>"+(dz?": "+esc(dz.formato+", "+dz.duracao):""),0]].map(function(o){return '<label class="opt"'+(o[2]?' style="opacity:.5"':'')+'><input type="radio" name="dur" '+((S.dur||"curto")==o[0]?"checked":"")+(o[2]?" disabled":"")+' value="'+o[0]+'" onchange="setDur(this.value)"> <span>'+o[1]+'</span></label>'}).join("")+'<small class="mut">O formato vale para o título, a miniatura e o vídeo. Se mudar depois de gerar, gere o roteiro de novo.</small></div>';h+='<div class="row" style="margin-bottom:10px"><button class="btn" id="bgr" onclick="gerarRoteiro()">'+(S.ia?'Gerar outro roteiro com o Claude':'Gerar roteiro com o Claude')+'</button><small id="gmsg">O Claude escreve o roteiro no design escolhido, com 5 títulos e o texto da miniatura. Usa 1 crédito. Você pode editar tudo depois.</small></div><textarea id="sc" aria-label="Roteiro" style="min-height:420px" oninput="S.script=this.value;save()">'+esc(S.script)+'</textarea>'}}
+if(S.step==3)h+=passo2();
+if(S.step==4)h+=passoAudio();
+if(S.step==5)h+=passoVideo();
+if(S.step==6)h+=passo5();
+if(S.step==7)h+=passo6();
+if(S.step<7)h+=nav2();document.getElementById("view").innerHTML=h;posDraw()}
+document.getElementById("fab").onclick=function(){var n=document.getElementById("notes");n.style.display=n.style.display=="block"?"none":"block"};
+(function(){var t=document.getElementById("notesTxt");try{t.value=localStorage.getItem("estudio_notas")||""}catch(e){}t.oninput=function(){try{localStorage.setItem("estudio_notas",t.value)}catch(e){}}})();
+boot();
+</script>
+</body>
+</html>

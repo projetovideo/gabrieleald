@@ -1,0 +1,23 @@
+<template>
+<style>
+#g2 { position:absolute; inset:0; overflow:hidden; }
+</style>
+<div id="g2" data-composition-id="g2" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="g2-palco"><div class="pulo" id="g2-pulo"><div class="mov" id="g2-mov">
+<div class="fundo"><svg viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice" class="cenario"><defs></defs><rect width="1080" height="1920" fill="url(#ca)"/><g transform="translate(60 300) scale(1.6)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(640 180) scale(1.2)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(300 1300) scale(2.0)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(760 1500) scale(1.4)"><path d="M0 40 Q 0 0 40 6 Q 60 -20 96 0 Q 136 -6 136 30 Q 160 34 156 56 L 0 56 Q -20 56 0 40 Z" fill="#fff" stroke="#2B2340" stroke-width="6" stroke-linejoin="round"/></g></svg></div>
+<video id="g2-v3" class="clip" src="assets/3d/granny.mp4" muted playsinline data-start="0" data-duration="2.659" data-track-index="9" data-media-start="4.11" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2"></video>
+</div></div></div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#g2-mov",{scale:1,x:0},{scale:1.0,x:0,duration:2.659,ease:"none"},0);
+tl.fromTo("#g2-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},1.3);tl.to("#g2-pulo",{scale:1,duration:0.25,ease:"power2.out"},1.4);
+tl.fromTo("#g2-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},0.68);tl.to("#g2-pulo",{scale:1,duration:0.25,ease:"power2.out"},0.78);
+tl.fromTo("#g2-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},1.68);tl.to("#g2-pulo",{scale:1,duration:0.25,ease:"power2.out"},1.78);
+tl.fromTo("#g2-pulo",{scale:1},{scale:1.07,duration:0.1,ease:"power2.out"},2.169);tl.to("#g2-pulo",{scale:1,duration:0.25,ease:"power2.out"},2.27);
+window.__timelines = window.__timelines || {};
+window.__timelines["g2"] = tl;
+})();
+</script>
+</template>

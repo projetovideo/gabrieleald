@@ -1,0 +1,1560 @@
+[
+ {
+  "id": "l001",
+  "papel": "narrador",
+  "texto": "You join an obby and touch one red brick. Oof.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l002",
+  "papel": "narrador",
+  "texto": "You open an egg, and you get... a rock.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l003",
+  "papel": "narrador",
+  "texto": "You finally beat a boss, and the server shuts down.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l004",
+  "papel": "narrador",
+  "texto": "Now imagine fighting every boss in Roblox.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l005",
+  "papel": "narrador",
+  "texto": "Level one... to level one hundred.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l006",
+  "papel": "narrador",
+  "texto": "With zero Robux. No sword.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l007",
+  "papel": "narrador",
+  "texto": "And one old sock.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l008",
+  "papel": "narrador",
+  "texto": "Ten thousand players tried.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l009",
+  "papel": "narrador",
+  "texto": "Nobody made it to the top.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l010",
+  "papel": "narrador",
+  "texto": "Except the worst player on the server.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l011",
+  "papel": "narrador",
+  "texto": "This is Rewind. Usually.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l012",
+  "papel": "narrador",
+  "texto": "Today, he's a noob.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l013",
+  "papel": "rewind",
+  "texto": "Oops! What did you press?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l014",
+  "papel": "oops",
+  "texto": "The big red button. It said DON'T.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l015",
+  "papel": "narrador",
+  "texto": "Reset account. Everything gone.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l016",
+  "papel": "narrador",
+  "texto": "His skins. His pets. His nine thousand Robux.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l017",
+  "papel": "narrador",
+  "texto": "All that was left was a yellow face.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l018",
+  "papel": "rewind",
+  "texto": "I look like a banana.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l019",
+  "papel": "narrador",
+  "texto": "So Rewind did the only thing a noob can do.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l020",
+  "papel": "narrador",
+  "texto": "He joined a random game.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l021",
+  "papel": "narrador",
+  "texto": "Boss Tower.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l022",
+  "papel": "narrador",
+  "texto": "One hundred levels. Eight bosses.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l023",
+  "papel": "narrador",
+  "texto": "And one rule on the door.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l024",
+  "papel": "narrador",
+  "texto": "Beat a boss, and you keep what it drops.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l025",
+  "papel": "glitch",
+  "texto": "Noob spotted! Free kill!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l026",
+  "papel": "narrador",
+  "texto": "Pros everywhere. Diamond swords. Golden wings.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l027",
+  "papel": "narrador",
+  "texto": "Rewind checked his inventory.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l028",
+  "papel": "narrador",
+  "texto": "One slot.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l029",
+  "papel": "narrador",
+  "texto": "One item.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l030",
+  "papel": "narrador",
+  "texto": "Old Sock. Rarity: common. Damage: zero.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l031",
+  "papel": "glitch",
+  "texto": "Ha! Zero damage! Useless!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l032",
+  "papel": "rewind",
+  "texto": "He's not useless.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l033",
+  "papel": "rewind",
+  "texto": "His name is Steve.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l034",
+  "papel": "narrador",
+  "texto": "Steve did not say anything. Steve is a sock.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l035",
+  "papel": "day",
+  "texto": "Level one!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l036",
+  "papel": "narrador",
+  "texto": "The first boss was a slime.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l037",
+  "papel": "narrador",
+  "texto": "Small. Green. Very wobbly.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l038",
+  "papel": "narrador",
+  "texto": "Ten pros jumped in at the same time.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l039",
+  "papel": "narrador",
+  "texto": "Swords. Lasers. Fireballs.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l040",
+  "papel": "narrador",
+  "texto": "The slime split in two.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l041",
+  "papel": "narrador",
+  "texto": "Then four.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l042",
+  "papel": "narrador",
+  "texto": "Then sixty-four.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l043",
+  "papel": "glitch",
+  "texto": "Why are there MORE of them?!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l044",
+  "papel": "narrador",
+  "texto": "Every hit made more slimes.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l045",
+  "papel": "narrador",
+  "texto": "Rewind couldn't hit anything.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l046",
+  "papel": "narrador",
+  "texto": "So he didn't.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l047",
+  "papel": "narrador",
+  "texto": "He just sat down. Next to the slime. With Steve.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l048",
+  "papel": "narrador",
+  "texto": "And the slime stopped.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l049",
+  "papel": "narrador",
+  "texto": "It wasn't angry.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l050",
+  "papel": "narrador",
+  "texto": "It was cold.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l051",
+  "papel": "narrador",
+  "texto": "Rewind put the sock on it, like a tiny hat.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l052",
+  "papel": "rewind",
+  "texto": "Better?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l053",
+  "papel": "narrador",
+  "texto": "The slime purred.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l054",
+  "papel": "narrador",
+  "texto": "All sixty-four slimes jumped back into one.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l055",
+  "papel": "narrador",
+  "texto": "And it gave up.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l056",
+  "papel": "narrador",
+  "texto": "Boss defeated. One out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l057",
+  "papel": "narrador",
+  "texto": "Drop: Bouncy Boots.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l058",
+  "papel": "day",
+  "texto": "Level ten!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l059",
+  "papel": "narrador",
+  "texto": "Level ten was Speedy.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l060",
+  "papel": "speedy",
+  "texto": "Catch me if you can, noob!",
+  "pausa": 0.3,
+  "filtro": "rubberband=tempo=1.08"
+ },
+ {
+  "id": "l061",
+  "papel": "narrador",
+  "texto": "Speed: nine hundred ninety-nine.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l062",
+  "papel": "narrador",
+  "texto": "He ran around the whole map. In one second.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l063",
+  "papel": "narrador",
+  "texto": "The pros chased him.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l064",
+  "papel": "narrador",
+  "texto": "Nobody touched him.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l065",
+  "papel": "narrador",
+  "texto": "Rewind didn't chase.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l066",
+  "papel": "narrador",
+  "texto": "He put Steve on the floor.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l067",
+  "papel": "narrador",
+  "texto": "Right in the middle of the track.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l068",
+  "papel": "glitch",
+  "texto": "What is that going to do?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l069",
+  "papel": "narrador",
+  "texto": "Speedy came around the corner at full speed.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l070",
+  "papel": "narrador",
+  "texto": "Saw a sock.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l071",
+  "papel": "speedy",
+  "texto": "Is that a SOCK?",
+  "pausa": 0.3,
+  "filtro": "rubberband=tempo=1.08"
+ },
+ {
+  "id": "l072",
+  "papel": "narrador",
+  "texto": "Slipped.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l073",
+  "papel": "narrador",
+  "texto": "Spun.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l074",
+  "papel": "narrador",
+  "texto": "And flew right off the edge of the map.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l075",
+  "papel": "narrador",
+  "texto": "Into the void.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l076",
+  "papel": "narrador",
+  "texto": "Boss defeated. Two out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l077",
+  "papel": "narrador",
+  "texto": "Drop: Speed Coil.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l078",
+  "papel": "rewind",
+  "texto": "Good job, Steve.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l079",
+  "papel": "glitch",
+  "texto": "It's just a sock! That was luck!",
+  "pausa": 0.9
+ },
+ {
+  "id": "l080",
+  "papel": "day",
+  "texto": "Level twenty-five!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l081",
+  "papel": "narrador",
+  "texto": "The floor is lava.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l082",
+  "papel": "narrador",
+  "texto": "Not the game. The actual floor.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l083",
+  "papel": "narrador",
+  "texto": "And standing in it, the Lava Golem.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l084",
+  "papel": "golem",
+  "texto": "Nobody. Touches. My. Floor.",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.9"
+ },
+ {
+  "id": "l085",
+  "papel": "narrador",
+  "texto": "Every ten seconds, the lava rose.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l086",
+  "papel": "narrador",
+  "texto": "The pros climbed on chairs. On tables. On each other.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l087",
+  "papel": "narrador",
+  "texto": "Rewind had Bouncy Boots.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l088",
+  "papel": "narrador",
+  "texto": "Boing. Boing. Boing.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l089",
+  "papel": "narrador",
+  "texto": "He bounced from couch, to lamp, to bookshelf.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l090",
+  "papel": "narrador",
+  "texto": "But the Golem was too hot to touch.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l091",
+  "papel": "narrador",
+  "texto": "Swords melted. Shields melted.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l092",
+  "papel": "glitch",
+  "texto": "My diamond sword! It cost four thousand Robux!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l093",
+  "papel": "narrador",
+  "texto": "Then Rewind noticed something.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l094",
+  "papel": "narrador",
+  "texto": "The Golem was crying.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l095",
+  "papel": "narrador",
+  "texto": "Lava tears.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l096",
+  "papel": "golem",
+  "texto": "Everybody steps on my floor... and nobody says hi.",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.9"
+ },
+ {
+  "id": "l097",
+  "papel": "narrador",
+  "texto": "Rewind bounced down. Right next to him.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l098",
+  "papel": "rewind",
+  "texto": "Hi!",
+  "pausa": 0.3,
+  "seed": 21
+ },
+ {
+  "id": "l099",
+  "papel": "narrador",
+  "texto": "Steve waved. Well, Steve flopped. Close enough.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l100",
+  "papel": "narrador",
+  "texto": "The lava cooled into a nice, warm floor.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l101",
+  "papel": "narrador",
+  "texto": "Boss defeated. Three out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l102",
+  "papel": "narrador",
+  "texto": "Drop: Gravity Coil.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l103",
+  "papel": "day",
+  "texto": "Level fifty!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l104",
+  "papel": "narrador",
+  "texto": "The Tycoon King had everything.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l105",
+  "papel": "narrador",
+  "texto": "A thousand droppers. A golden castle.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l106",
+  "papel": "narrador",
+  "texto": "And a pile of Robux taller than the tower.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l107",
+  "papel": "king",
+  "texto": "Kneel, noob! I'm the richest player in Roblox!",
+  "pausa": 0.3,
+  "filtro": "anull"
+ },
+ {
+  "id": "l108",
+  "papel": "narrador",
+  "texto": "He threw Robux at the pros. Bonk. Bonk.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l109",
+  "papel": "narrador",
+  "texto": "Every coin knocked someone out.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l110",
+  "papel": "narrador",
+  "texto": "Pros started selling him their swords.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l111",
+  "papel": "narrador",
+  "texto": "Then their wings.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l112",
+  "papel": "narrador",
+  "texto": "Then their usernames.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l113",
+  "papel": "glitch",
+  "texto": "I'm now called Player nine nine seven two!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l114",
+  "papel": "narrador",
+  "texto": "The King looked at Rewind.",
+  "pausa": 0.3,
+  "seed": 5
+ },
+ {
+  "id": "l115",
+  "papel": "king",
+  "texto": "And what will YOU sell me?",
+  "pausa": 0.3,
+  "filtro": "anull"
+ },
+ {
+  "id": "l116",
+  "papel": "narrador",
+  "texto": "Rewind held up Steve.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l117",
+  "papel": "king",
+  "texto": "A sock? Ha! What's it worth?",
+  "pausa": 0.3,
+  "filtro": "anull"
+ },
+ {
+  "id": "l118",
+  "papel": "narrador",
+  "texto": "Rewind checked the price tag.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l119",
+  "papel": "narrador",
+  "texto": "Zero Robux.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l120",
+  "papel": "narrador",
+  "texto": "The King laughed so hard he pressed BUY.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l121",
+  "papel": "narrador",
+  "texto": "And the moment he did...",
+  "pausa": 0.3
+ },
+ {
+  "id": "l122",
+  "papel": "narrador",
+  "texto": "his inventory was full.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l123",
+  "papel": "narrador",
+  "texto": "One million items. Plus one sock.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l124",
+  "papel": "narrador",
+  "texto": "The castle couldn't hold it.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l125",
+  "papel": "narrador",
+  "texto": "The droppers overflowed.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l126",
+  "papel": "narrador",
+  "texto": "Robux everywhere.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l127",
+  "papel": "narrador",
+  "texto": "The King was buried in his own money.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l128",
+  "papel": "king",
+  "texto": "Help! Too... rich!",
+  "pausa": 0.3,
+  "filtro": "anull"
+ },
+ {
+  "id": "l129",
+  "papel": "narrador",
+  "texto": "Rewind pulled him out. And asked for one thing back.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l130",
+  "papel": "rewind",
+  "texto": "Can I have my sock?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l131",
+  "papel": "narrador",
+  "texto": "Boss defeated. Four out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l132",
+  "papel": "narrador",
+  "texto": "Drop: one Robux. The King was very generous.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l133",
+  "papel": "day",
+  "texto": "Level seventy-five!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l134",
+  "papel": "narrador",
+  "texto": "Level seventy-five was... loading.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l135",
+  "papel": "narrador",
+  "texto": "Still loading.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l136",
+  "papel": "narrador",
+  "texto": "The Lag Monster.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l137",
+  "papel": "lag",
+  "texto": "Your ping... is mine.",
+  "pausa": 0.3,
+  "filtro": "aecho=0.8:0.6:30:0.4"
+ },
+ {
+  "id": "l138",
+  "papel": "narrador",
+  "texto": "FPS sixty. Thirty. Two.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l139",
+  "papel": "narrador",
+  "texto": "Everything froze.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l140",
+  "papel": "narrador",
+  "texto": "The pros teleported backward every time they moved.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l141",
+  "papel": "glitch",
+  "texto": "I pressed jump ten minutes ago!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l142",
+  "papel": "narrador",
+  "texto": "By the way, if this video is lagging right now...",
+  "pausa": 0.3
+ },
+ {
+  "id": "l143",
+  "papel": "narrador",
+  "texto": "it's not your internet. It's him.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l144",
+  "papel": "narrador",
+  "texto": "Rewind had one secret move left.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l145",
+  "papel": "narrador",
+  "texto": "The thing he was named after.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l146",
+  "papel": "narrador",
+  "texto": "The Rewind button.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l147",
+  "papel": "narrador",
+  "texto": "Three seconds back in time. Once.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l148",
+  "papel": "narrador",
+  "texto": "He pressed it.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l149",
+  "papel": "narrador",
+  "texto": "Three seconds back. Before the Lag Monster loaded.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l150",
+  "papel": "narrador",
+  "texto": "Rewind unplugged the router.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l151",
+  "papel": "lag",
+  "texto": "No connection... no... me...",
+  "pausa": 0.3,
+  "filtro": "aecho=0.8:0.6:30:0.4"
+ },
+ {
+  "id": "l152",
+  "papel": "narrador",
+  "texto": "The Lag Monster was gone.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l153",
+  "papel": "narrador",
+  "texto": "Boss defeated. Five out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l154",
+  "papel": "narrador",
+  "texto": "But the Rewind button was cracked.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l155",
+  "papel": "narrador",
+  "texto": "Rewinds left: zero.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l156",
+  "papel": "rewind",
+  "texto": "Okay. No more do-overs.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l157",
+  "papel": "day",
+  "texto": "Level ninety!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l158",
+  "papel": "narrador",
+  "texto": "The Chat Ghost lived inside the chat filter.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l159",
+  "papel": "ghost",
+  "texto": "Say anything. I dare you.",
+  "pausa": 0.3,
+  "filtro": "aecho=0.8:0.5:20:0.4"
+ },
+ {
+  "id": "l160",
+  "papel": "narrador",
+  "texto": "Every word turned into hashtags.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l161",
+  "papel": "glitch",
+  "texto": "Guys, attack on three! One, two...",
+  "pausa": 0.3
+ },
+ {
+  "id": "l162",
+  "papel": "narrador",
+  "texto": "Hashtag, hashtag, hashtag.",
+  "pausa": 0.3,
+  "seed": 5
+ },
+ {
+  "id": "l163",
+  "papel": "narrador",
+  "texto": "Nobody could make a plan.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l164",
+  "papel": "narrador",
+  "texto": "Nobody could ask for help.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l165",
+  "papel": "narrador",
+  "texto": "Two pros attacked each other by accident.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l166",
+  "papel": "narrador",
+  "texto": "Rewind didn't type.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l167",
+  "papel": "narrador",
+  "texto": "He did an emote.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l168",
+  "papel": "narrador",
+  "texto": "Wave.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l169",
+  "papel": "narrador",
+  "texto": "Point.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l170",
+  "papel": "narrador",
+  "texto": "Dance.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l171",
+  "papel": "narrador",
+  "texto": "Everyone copied him.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l172",
+  "papel": "narrador",
+  "texto": "Fifty players, dancing in the same direction.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l173",
+  "papel": "narrador",
+  "texto": "Right at the Ghost.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l174",
+  "papel": "ghost",
+  "texto": "No words? I can't filter dancing!",
+  "pausa": 0.3,
+  "filtro": "aecho=0.8:0.5:20:0.4"
+ },
+ {
+  "id": "l175",
+  "papel": "narrador",
+  "texto": "Boss defeated. Six out of eight.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l176",
+  "papel": "narrador",
+  "texto": "Drop: Emote Pack.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l177",
+  "papel": "day",
+  "texto": "Level ninety-nine!",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l178",
+  "papel": "narrador",
+  "texto": "Level ninety-nine looked familiar.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l179",
+  "papel": "inverted",
+  "texto": "Hello, little noob.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l180",
+  "papel": "narrador",
+  "texto": "Inverted Rewind. Rewind's evil copy.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l181",
+  "papel": "narrador",
+  "texto": "He copies every move you make. But better.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l182",
+  "papel": "narrador",
+  "texto": "Rewind jumped. Inverted jumped higher.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l183",
+  "papel": "narrador",
+  "texto": "Rewind threw the Speed Coil. Inverted threw it back.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l184",
+  "papel": "narrador",
+  "texto": "Rewind danced. Inverted danced better.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l185",
+  "papel": "inverted",
+  "texto": "I can copy anything you do!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l186",
+  "papel": "narrador",
+  "texto": "So Rewind did nothing.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l187",
+  "papel": "narrador",
+  "texto": "Nothing at all.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l188",
+  "papel": "narrador",
+  "texto": "And Inverted did nothing better.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l189",
+  "papel": "narrador",
+  "texto": "Five minutes.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l190",
+  "papel": "narrador",
+  "texto": "Ten minutes.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l191",
+  "papel": "narrador",
+  "texto": "Nineteen minutes.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l192",
+  "papel": "inverted",
+  "texto": "Why are we waiting?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l193",
+  "papel": "narrador",
+  "texto": "Twenty minutes.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l194",
+  "papel": "narrador",
+  "texto": "You have been idle for twenty minutes. Disconnected.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l195",
+  "papel": "narrador",
+  "texto": "Inverted got AFK kicked.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l196",
+  "papel": "narrador",
+  "texto": "Rewind wiggled one finger. Just in time.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l197",
+  "papel": "narrador",
+  "texto": "Boss defeated. Seven out of eight.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l198",
+  "papel": "day",
+  "texto": "Level one hundred.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l199",
+  "papel": "narrador",
+  "texto": "The top of the tower.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l200",
+  "papel": "narrador",
+  "texto": "And standing there, the biggest admin bot ever made.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l201",
+  "papel": "narrador",
+  "texto": "Banhammer.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l202",
+  "papel": "banhammer",
+  "texto": "Rule one. Anyone who does damage... gets banned.",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.88,aecho=0.8:0.6:12:0.5"
+ },
+ {
+  "id": "l203",
+  "papel": "narrador",
+  "texto": "The last pros charged.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l204",
+  "papel": "narrador",
+  "texto": "Diamond sword. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l205",
+  "papel": "narrador",
+  "texto": "Golden wings. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l206",
+  "papel": "narrador",
+  "texto": "Fireball. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l207",
+  "papel": "glitch",
+  "texto": "I didn't even hit him yet!",
+  "pausa": 0.3
+ },
+ {
+  "id": "l208",
+  "papel": "narrador",
+  "texto": "Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l209",
+  "papel": "narrador",
+  "texto": "Then Banhammer turned to Rewind.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l210",
+  "papel": "narrador",
+  "texto": "Bouncy Boots. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l211",
+  "papel": "narrador",
+  "texto": "Speed Coil. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l212",
+  "papel": "narrador",
+  "texto": "Gravity Coil. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l213",
+  "papel": "narrador",
+  "texto": "One Robux. Banned.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l214",
+  "papel": "narrador",
+  "texto": "Rewind button. Already broken.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l215",
+  "papel": "banhammer",
+  "texto": "Items: none. Plan: none. Way out: none.",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.88,aecho=0.8:0.6:12:0.5"
+ },
+ {
+  "id": "l216",
+  "papel": "narrador",
+  "texto": "Rewind looked at his hand.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l217",
+  "papel": "narrador",
+  "texto": "One item left.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l218",
+  "papel": "narrador",
+  "texto": "Steve.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l219",
+  "papel": "banhammer",
+  "texto": "Scanning. Old Sock. Damage...",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.88,aecho=0.8:0.6:12:0.5"
+ },
+ {
+  "id": "l220",
+  "papel": "narrador",
+  "texto": "Zero!",
+  "pausa": 0.3,
+  "seed": 5
+ },
+ {
+  "id": "l221",
+  "papel": "banhammer",
+  "texto": "Error. Cannot ban. Target is not dangerous.",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.88,aecho=0.8:0.6:12:0.5"
+ },
+ {
+  "id": "l222",
+  "papel": "narrador",
+  "texto": "Steve hopped forward.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l223",
+  "papel": "narrador",
+  "texto": "One hop.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l224",
+  "papel": "narrador",
+  "texto": "Two hops.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l225",
+  "papel": "narrador",
+  "texto": "Nobody stopped him. Steve wasn't dangerous.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l226",
+  "papel": "narrador",
+  "texto": "He hopped up Banhammer's arm.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l227",
+  "papel": "narrador",
+  "texto": "Onto the control panel.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l228",
+  "papel": "narrador",
+  "texto": "And landed on one big red button.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l229",
+  "papel": "narrador",
+  "texto": "Unban all.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l230",
+  "papel": "banhammer",
+  "texto": "No, no, NOOO!",
+  "pausa": 0.3,
+  "filtro": "rubberband=pitch=0.88,aecho=0.8:0.6:12:0.5",
+  "seed": 5
+ },
+ {
+  "id": "l231",
+  "papel": "narrador",
+  "texto": "Swords came back. Wings came back. Players came back.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l232",
+  "papel": "narrador",
+  "texto": "Every boss Rewind beat.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l233",
+  "papel": "narrador",
+  "texto": "All of them, standing behind one noob.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l234",
+  "papel": "narrador",
+  "texto": "And one sock.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l235",
+  "papel": "narrador",
+  "texto": "Boss defeated. Eight out of eight.",
+  "pausa": 0.9
+ },
+ {
+  "id": "l236",
+  "papel": "narrador",
+  "texto": "Ten thousand players tried Boss Tower.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l237",
+  "papel": "narrador",
+  "texto": "One noob finished it.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l238",
+  "papel": "narrador",
+  "texto": "Rewind got everything back. His skins. His pets. His Robux.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l239",
+  "papel": "narrador",
+  "texto": "But he stayed a noob. Just for today.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l240",
+  "papel": "narrador",
+  "texto": "The Slime got a real hat.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l241",
+  "papel": "narrador",
+  "texto": "Speedy got a sock-proof track.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l242",
+  "papel": "narrador",
+  "texto": "The Golem got friends who say hi.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l243",
+  "papel": "narrador",
+  "texto": "The King opened a shop where everything costs zero.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l244",
+  "papel": "narrador",
+  "texto": "Even Glitch said sorry.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l245",
+  "papel": "glitch",
+  "texto": "Fine. Steve is not useless.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l246",
+  "papel": "narrador",
+  "texto": "That night, Rewind got home.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l247",
+  "papel": "granny",
+  "texto": "Has anybody seen my sock?",
+  "pausa": 0.3
+ },
+ {
+  "id": "l248",
+  "papel": "narrador",
+  "texto": "Rewind stared at Steve.",
+  "pausa": 0.3,
+  "seed": 5
+ },
+ {
+  "id": "l249",
+  "papel": "narrador",
+  "texto": "Steve looked at Rewind.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l250",
+  "papel": "rewind",
+  "texto": "Nope.",
+  "pausa": 0.3,
+  "seed": 11
+ },
+ {
+  "id": "l251",
+  "papel": "narrador",
+  "texto": "Whatever you do, do not comment STEVE.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l252",
+  "papel": "narrador",
+  "texto": "He'll get a big head.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l253",
+  "papel": "rewind",
+  "texto": "He doesn't have a head.",
+  "pausa": 0.3
+ },
+ {
+  "id": "l254",
+  "papel": "narrador",
+  "texto": "Comment it anyway.",
+  "pausa": 0.3
+ }
+]

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Fatos sobre o oceano que ninguém explica</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#191411; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; }
+#fundo { position:absolute; inset:0; background: radial-gradient(ellipse 62% 42% at 50% 40%, #463B32 0%, #352C25 38%, #231C17 72%, #17120E 100%); }
+#luz { position:absolute; inset:0; background: radial-gradient(circle at 50% 30%, rgba(255,236,200,.10) 0%, rgba(255,236,200,0) 45%); }
+#vinheta { position:absolute; inset:0; background: radial-gradient(ellipse 80% 70% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); z-index:50; pointer-events:none; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="95.1" data-width="1080" data-height="1920">
+<div id="fundo"></div><div id="luz"></div>
+<div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="11.441" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="titulo" data-composition-id="titulo" data-composition-src="compositions/titulo.html" data-start="11.441" data-duration="4.012" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="mapeamento" data-composition-id="mapeamento" data-composition-src="compositions/mapeamento.html" data-start="15.453" data-duration="6.942" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="marleite" data-composition-id="marleite" data-composition-src="compositions/marleite.html" data-start="22.395" data-duration="14.013" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="bacterias" data-composition-id="bacterias" data-composition-src="compositions/bacterias.html" data-start="36.408" data-duration="6.238" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="upsweep" data-composition-id="upsweep" data-composition-src="compositions/upsweep.html" data-start="42.646" data-duration="11.509" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="bloop" data-composition-id="bloop" data-composition-src="compositions/bloop.html" data-start="54.155" data-duration="8.225" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="onda" data-composition-id="onda" data-composition-src="compositions/onda.html" data-start="62.38" data-duration="9.843" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="oxigenio" data-composition-id="oxigenio" data-composition-src="compositions/oxigenio.html" data-start="72.223" data-duration="14.056" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="final" data-composition-id="final" data-composition-src="compositions/final.html" data-start="86.279" data-duration="8.821" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+<div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html" data-start="0" data-duration="95.1" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:40"></div>
+<div id="vinheta"></div>
+<audio id="narracao" src="assets/voice/narracao.mp3" data-start="0" data-duration="95.1" data-track-index="3" data-volume="1"></audio>
+<audio id="musica" src="assets/audio/musica.mp3" data-start="0" data-duration="95.1" data-track-index="4" data-timeline-role="music" data-volume="0.16"></audio>
+<audio id="efeitos" src="assets/audio/efeitos.mp3" data-start="0" data-duration="95.1" data-track-index="5" data-volume="0.6"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = gsap.timeline({ paused: true });
+</script>
+</body>
+</html>

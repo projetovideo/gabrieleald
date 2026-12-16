@@ -1,0 +1,26 @@
+# bG_8wxuBloc
+
+- ` 0.00– 2.38` What if your mom started playing Roblox?
+- ` 2.88– 5.26` What's so special about this blocky game?
+- ` 6.22– 6.78` Give me that.
+- ` 7.44– 7.92` Day one.
+- ` 8.32–12.22` She spawns as a noob and walks into a wall for ten minutes.
+- `13.22–14.66` Which button is jump?
+- `15.30–15.94` Day two.
+- `16.32–19.58` She beats the hardest obby in the game while folding laundry.
+- `20.06–20.54` Day three.
+- `20.84–22.04` The noob king spawns.
+- `22.44–24.50` Mom takes off her slipper, critical hit.
+- `25.02–25.82` Day four.
+- `26.14–28.10` She's number one on every leaderboard.
+- `28.10–29.98` They call her the slipper queen.
+- `30.30–30.94` Day five.
+- `31.36–32.18` It's 3 a .m.
+- `32.68–33.98` Mom, ten seconds.
+- `34.32–35.60` Then you go to bed.
+- `36.16–37.70` Just one more round.
+- `38.38–40.42` Did you spend my Robux?
+- `40.88–42.32` It was for a pet.
+- `42.68–44.12` For you, sweetie.
+- `44.52–46.70` And then grandma logged in.
+- `47.10–50.02` Come on, Gigi, if your mom would destroy you at Roblox.

@@ -1,0 +1,71 @@
+<template>
+<style>
+#vital { position:absolute; inset:0; overflow:hidden; }
+#vital .palco { position:absolute; inset:0; }
+#vital .peca { position:absolute; }
+#vital .in { width:100%; height:100%; }
+#vital .cartao { position:relative; background:#F4EFE6; padding:14px; box-shadow:0 22px 50px rgba(0,0,0,.55); }
+#vital .cartao img { display:block; width:100%; height:auto; }
+#vital .cartao img.cinza { position:absolute; left:14px; top:14px; width:calc(100% - 28px); opacity:0; }
+#vital .foto-leg { margin-top:14px; font:400 30px/1.2 "IBM Plex Mono"; color:#E9DCC3; text-align:center; letter-spacing:.02em; }
+#vital .disco { border-radius:50%; background:#E6D6B8; padding:22px; box-shadow:0 22px 50px rgba(0,0,0,.5); }
+#vital .disco img { width:100%; height:100%; object-fit:cover; border-radius:50%; border:8px solid #F4EFE6; box-sizing:border-box; }
+#vital svg { width:100%; height:100%; overflow:visible; }
+#vital .ln { fill:none; stroke:var(--cor); stroke-width:var(--larg); stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1 1; stroke-dashoffset:0; }
+#vital .etq { background:#EFE6D2; color:#1C1712; font-family:"IBM Plex Mono"; font-weight:700; padding:10px 22px; white-space:nowrap; box-shadow:0 8px 20px rgba(0,0,0,.45); text-transform:uppercase; letter-spacing:.04em; }
+#vital .dado-p { font:700 40px/1 "IBM Plex Mono"; color:#E9DCC3; letter-spacing:.06em; }
+#vital .dado-g { font:900 150px/1 "Inter"; color:#F8DC00; letter-spacing:-.03em; margin-top:6px; text-shadow:0 6px 24px rgba(0,0,0,.6); }
+#vital .cin { text-align:center; line-height:1.12; color:#FFFFFF; text-shadow:0 6px 30px rgba(0,0,0,.7); }
+#vital .cin .kn { font-family:"Inter"; font-weight:700; display:inline-block; }
+#vital .cin .kw { font-family:"Playfair Display"; font-style:italic; font-weight:700; color:#F8DC00; font-size:1.18em; display:inline-block; }
+#vital .carimbo { font:900 64px/1 "Inter"; border:8px solid; padding:12px 26px; letter-spacing:.06em; background:rgba(244,239,230,.08); }
+#vital .doc { background:#F1E9D8; padding:40px 44px; box-shadow:0 22px 50px rgba(0,0,0,.55); color:#2B241D; font-family:"EB Garamond"; }
+#vital .doc-t { font-weight:700; font-size:46px; text-align:center; margin-bottom:24px; letter-spacing:.04em; }
+#vital .doc-l { font-size:34px; line-height:1.5; }
+</style>
+<div id="vital" data-composition-id="vital" data-width="1080" data-height="1920" data-layout-allow-overflow data-layout-allow-overlap>
+<div class="palco" id="vital-palco">
+<div id="vital-ades1" class="clip peca" data-start="0" data-duration="1.56" data-track-index="1" style="z-index:6;left:280.0px;top:440.0px;width:520px;height:520px;" ><div id="vital-ades1-in" class="in"><div class="disco" style="width:520px;height:520px"><img src="assets/img/vital.jpg"></div></div></div>
+<div id="vital-etq2" class="clip peca" data-start="0.15" data-duration="1.41" data-track-index="2" style="z-index:8;left:360px;top:1010px;" ><div id="vital-etq2-in" class="in"><div class="etq" style="font-size:52px">Vital Brazil</div></div></div>
+<div id="vital-foto3" class="clip peca" data-start="1.52" data-duration="2.98" data-track-index="3" style="z-index:5;left:100.0px;top:360px;width:880px;" ><div id="vital-foto3-in" class="in"><div class="cartao"><img src="assets/img/butantan.jpg"></div><div class="foto-leg">SERPENTÁRIO DO BUTANTAN</div></div></div>
+<div id="vital-lin4" class="clip peca" data-start="2.22" data-duration="2.28" data-track-index="4" style="z-index:8;left:170.0px;top:780.0px;width:300px;height:300px;--cor:#F3EBDD;--larg:8;" ><div id="vital-lin4-in" class="in"><svg viewBox="0 0 400 400"><path class="ln" pathLength="1" d="M40 330 C 120 380, 200 300, 160 240 C 120 180, 220 120, 290 170 C 330 200, 360 150, 340 110"/>
+<path class="ln" pathLength="1" d="M340 110 L360 80"/><path class="ln" pathLength="1" d="M340 110 L370 104"/></svg></div></div>
+<div id="vital-lin5" class="clip peca" data-start="3.48" data-duration="1.02" data-track-index="5" style="z-index:8;left:590.0px;top:770.0px;width:300px;height:300px;--cor:#F3EBDD;--larg:8;" ><div id="vital-lin5-in" class="in"><svg viewBox="0 0 400 400">
+<path class="ln" pathLength="1" d="M170 40 L230 40 L230 70 L220 70 L220 130 L280 330 C 290 370, 110 370, 120 330 L180 130 L180 70 L170 70 Z"/>
+<path class="ln" pathLength="1" d="M140 270 L260 270"/><line class="ln" pathLength="1" x1="200" y1="292" x2="200" y2="340"/><line class="ln" pathLength="1" x1="176" y1="316" x2="224" y2="316"/>
+</svg></div></div>
+<div id="vital-etq6" class="clip peca" data-start="2.46" data-duration="2.04" data-track-index="6" style="z-index:8;left:120px;top:1050px;" ><div id="vital-etq6-in" class="in"><div class="etq" style="font-size:44px">1 veneno → 1 soro</div></div></div>
+<div id="vital-lin7" class="clip peca" data-start="4.5" data-duration="2.23" data-track-index="7" style="z-index:6;left:260.0px;top:420.0px;width:560px;height:560px;--cor:#F3EBDD;--larg:6;" ><div id="vital-lin7-in" class="in"><svg viewBox="0 0 400 400">
+<circle class="ln" pathLength="1" cx="200" cy="200" r="150"/><ellipse class="ln" pathLength="1" cx="200" cy="200" rx="70" ry="150"/><line class="ln" pathLength="1" x1="200" y1="50" x2="200" y2="350"/>
+<line class="ln" pathLength="1" x1="50" y1="200" x2="350" y2="200"/><path class="ln" pathLength="1" d="M70 130 Q 200 160, 330 130"/><path class="ln" pathLength="1" d="M70 270 Q 200 240, 330 270"/>
+</svg></div></div>
+<div id="vital-etq8" class="clip peca" data-start="5.0" data-duration="1.73" data-track-index="8" style="z-index:8;left:110px;top:1060px;" ><div id="vital-etq8-in" class="in"><div class="etq" style="font-size:30px">soro específico: usado no mundo todo</div></div></div>
+</div>
+</div>
+<script>
+(function(){
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#vital-palco",{scale:1},{scale:1.035,duration:6.73,ease:"none"},0);
+tl.fromTo("#vital-ades1-in",{opacity:0,scale:0.86,y:40,rotation:0,filter:"blur(10px)"},{opacity:1,scale:1,y:0,rotation:0,filter:"blur(0px)",duration:0.4,ease:"expo.out"},0);
+tl.fromTo("#vital-ades1",{scale:1,x:0},{scale:1.05,x:0,duration:1.56,ease:"none"},0);
+tl.fromTo("#vital-etq2-in",{rotation:-2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(12)"},0.15);
+tl.fromTo("#vital-etq2-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},0.4);
+tl.fromTo("#vital-foto3-in",{opacity:0,scale:1.1,rotation:6},{opacity:1,scale:1,rotation:-2,duration:0.25,ease:"power3.out"},1.52);
+tl.fromTo("#vital-foto3",{scale:1,x:0},{scale:1.04,x:0,duration:2.98,ease:"none"},1.52);
+tl.fromTo("#vital-lin4-in",{opacity:0},{opacity:1,duration:0.05},2.22);
+tl.fromTo("#vital-lin4 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.5,stagger:0.04,ease:"power2.out"},2.22);
+tl.fromTo("#vital-lin4",{scale:1,x:0},{scale:1.03,x:0,duration:2.28,ease:"none"},2.22);
+tl.fromTo("#vital-lin5-in",{opacity:0},{opacity:1,duration:0.05},3.48);
+tl.fromTo("#vital-lin5 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.5,stagger:0.04,ease:"power2.out"},3.48);
+tl.fromTo("#vital-lin5",{scale:1,x:0},{scale:1.03,x:0,duration:1.02,ease:"none"},3.48);
+tl.fromTo("#vital-etq6-in",{rotation:2,clipPath:"inset(0% 100% 0% 0%)"},{rotation:2,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(17)"},2.46);
+tl.fromTo("#vital-etq6-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},2.71);
+tl.fromTo("#vital-lin7-in",{opacity:0},{opacity:1,duration:0.05},4.5);
+tl.fromTo("#vital-lin7 .ln",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,stagger:0.04,ease:"power2.out"},4.5);
+tl.fromTo("#vital-lin7",{scale:1,x:0},{scale:1.03,x:0,duration:2.23,ease:"none"},4.5);
+tl.fromTo("#vital-etq8-in",{rotation:-1,clipPath:"inset(0% 100% 0% 0%)"},{rotation:-1,clipPath:"inset(0% 0% 0% 0%)",duration:0.25,ease:"steps(36)"},5.0);
+tl.fromTo("#vital-etq8-in",{y:-6},{y:0,duration:0.1,ease:"power2.out"},5.25);
+window.__timelines["vital"] = tl;
+})();
+</script>
+</template>

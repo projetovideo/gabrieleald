@@ -1,0 +1,246 @@
+let estadoCena = () => {}, sobreCena = () => {};
+const camPadrao = (t, a) => aplicarCamera(camera, W, H, a);
+
+// ================================================================ o obby que fica mais difícil a cada morte
+// Mundo único: ilha de partida em x=0, 10 pulos ao longo de +x subindo, plataforma do botão em x=48 (y=9.5).
+// Escada de OOF blocks (onde o Oops morreu) ao lado, em z=-2.4: bloco k em P(k), do chão até a plataforma do botão.
+ELENCO.mom = { pele: '#E8B88F', camisa: '#2E4A7A', calca: '#1F2A44', cabelo: '#3B2618', tipo: 'rabo', oculos: true, nome: 'Mom' };
+const LAVA_Y = -2.6;
+const P = k => [4.6 + k * 0.434, LAVA_Y - 0.1 + k * 0.125, 2.2];        // topo do bloco k = P(k)[1] + 0.28
+const BOT = [48, 9.5, -1.2];
+const cinzaTex = canvasTex(256, 256, (g) => {
+  g.fillStyle = '#A3A3B8'; g.fillRect(0, 0, 256, 256); g.fillStyle = 'rgba(0,0,0,.08)'; g.fillRect(0, 200, 256, 56);
+  g.lineCap = 'round'; g.strokeStyle = DS.contorno; g.lineWidth = 12;
+  [[84, 1], [172, -1]].forEach(([x, s]) => { g.fillStyle = DS.contorno; g.beginPath(); g.arc(x, 112, 16, 0, 6.3); g.fill(); g.beginPath(); g.moveTo(x - 30 * s, 70); g.lineTo(x + 18 * s, 84); g.stroke(); });
+  g.beginPath(); g.moveTo(92, 176); g.quadraticCurveTo(128, 140, 164, 176); g.stroke();
+  g.fillStyle = '#7FD3FF'; g.beginPath(); g.ellipse(196, 150, 9, 16, 0, 0, 6.3); g.fill();
+  g.font = '44px "Luckiest Guy"'; g.textAlign = 'center'; g.fillStyle = '#fff'; g.lineWidth = 8; g.strokeText('OOPS', 128, 236); g.fillText('OOPS', 128, 236);
+}, { repetir: false });
+const cinzaLiso = fosco('#A3A3B8'), cinzaFr = fosco('#A3A3B8').clone(); cinzaFr.map = cinzaTex;
+function oof(k, s = 0.56) { const m = new THREE.Mesh(new THREE.BoxGeometry(s, s, s), [cinzaLiso, cinzaLiso, cinzaLiso, cinzaLiso, cinzaFr, cinzaLiso]); const g = comContorno(m, 0.03); g.position.set(...P(k)); scene.add(g); return g; }
+function escada(n, t, t0 = -99, esc = 1) { const bs = []; for (let k = 1; k <= n; k++) bs.push(oof(k)); return bs; }
+const lavaTex = canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#FF6A1A'; g.fillRect(0, 0, w, h); const r = mulberry32(3); for (let i = 0; i < 40; i++) { g.fillStyle = r() < 0.5 ? '#FFB02E' : '#E8401A'; g.beginPath(); g.arc(r() * w, r() * h, 6 + r() * 14, 0, 6.3); g.fill(); } });
+lavaTex.repeat.set(40, 40);
+const lavaMat = new THREE.MeshStandardMaterial({ map: lavaTex, emissiveMap: lavaTex, emissive: '#FFFFFF', emissiveIntensity: 0.35, roughness: 0.6, transparent: true });
+const lava = new THREE.Mesh(new THREE.PlaneGeometry(500, 500), lavaMat); lava.rotation.x = -Math.PI / 2; lava.position.y = LAVA_Y; scene.add(lava);
+chao.position.y = LAVA_Y - 0.05; scene.add(chao);
+function ilha(x, y, z, w, d, topo = '#62C24A') {
+  const g = new THREE.Group(); g.position.set(x, y, z);
+  g.add(caixa(w, 1, d, topo, 0, -0.5, 0, 0.06), caixa(w * 0.86, 1.6, d * 0.86, '#8A5A33', 0, -1.8, 0, 0.05), caixa(w * 0.55, 1.8, d * 0.55, '#6E4426', 0, -3.4, 0, 0.05));
+  scene.add(g); return g;
+}
+function blocoRosto(w, h, d, pele, exprs = ['raiva', 'feliz', 'espanto']) {
+  const tex = Object.fromEntries(exprs.map(e => [e, rostoTex(pele, e)]));
+  const liso = fosco(pele), fr = fosco(pele).clone(); fr.map = tex[exprs[0]];
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [liso, liso, liso, liso, fr, liso]);
+  const g = comContorno(m, 0.06); g.rosto = e => { if (fr.map !== tex[e]) { fr.map = tex[e]; fr.needsUpdate = true; } }; return g;
+}
+const CORES = ['#FF5D5D', '#36C8FF', '#FFD21F', '#7CD957', '#FF8FC8', '#B58CE8'];
+const PULOS = Array.from({ length: 10 }, (_, i) => [6 + i * 4, i * 0.9, 0]);
+function curso({ pulos = true, botao = true, placa = true } = {}) {
+  ilha(0, 0, 0, 9, 7);
+  const ps = pulos ? PULOS.map(([x, y, z], i) => { const b = caixa(2, 0.6, 2, CORES[i % 6], x, y - 0.3, z, 0.05); scene.add(b); return b; }) : [];
+  ilha(BOT[0], BOT[1], BOT[2], 7, 6, '#FFD21F');
+  const btn = botao ? caixa(1.6, 0.5, 1.6, ouro, BOT[0], BOT[1] + 0.25, BOT[2], 0.04) : null; if (btn) scene.add(btn);
+  let pl = null;
+  if (placa) { const tx = canvasTex(512, 256, (g, w, h) => { g.fillStyle = '#FFF1C2'; g.fillRect(0, 0, w, h); g.strokeStyle = DS.contorno; g.lineWidth = 16; g.strokeRect(8, 8, w - 16, h - 16); g.font = '58px "Luckiest Guy"'; g.textAlign = 'center'; g.fillStyle = '#2B2340'; g.fillText('THIS OBBY GETS', w / 2, 92); g.fillStyle = '#E8403A'; g.fillText('HARDER', w / 2, 152); g.fillStyle = '#2B2340'; g.font = '44px "Luckiest Guy"'; g.fillText('EVERY TIME YOU DIE', w / 2, 210); }, { repetir: false });
+    pl = new THREE.Group(); pl.add(caixa(0.25, 2.6, 0.25, '#8A5A33', 0, 1.3, 0, 0.03)); const fr = fosco('#FFF1C2').clone(); fr.map = tx; const m = new THREE.Mesh(new THREE.BoxGeometry(3.4, 1.7, 0.16), [fosco('#FFF1C2'), fosco('#FFF1C2'), fosco('#FFF1C2'), fosco('#FFF1C2'), fr, fosco('#FFF1C2')]); m.position.y = 3.0; pl.add(comContorno(m, 0.04));
+    pl.position.set(-2.6, 0, -2.2); pl.rotation.y = 0.35; scene.add(pl); }
+  // a alavanca do Glitch ao lado do botão
+  const alav = new THREE.Group(); alav.add(caixa(0.9, 0.5, 0.9, '#3A4256', 0, 0.25, 0, 0.03)); const haste = new THREE.Group(); haste.add(caixa(0.16, 1.4, 0.16, '#C9C9D9', 0, 0.7, 0, 0.02), caixa(0.4, 0.4, 0.4, '#E8403A', 0, 1.45, 0, 0.03)); haste.position.y = 0.5; alav.add(haste); alav.position.set(BOT[0] + 2.2, BOT[1], BOT[2] + 1.2); scene.add(alav);
+  return { ps, btn, pl, haste };
+}
+// interface: o contador de mortes do canto
+function mortes(ctx, n) { painel(ctx, 'DEATHS', String(n)); }
+function oofTxt(ctx, p, t, t0, tam = 90) { const k = seg(t, t0, 0.9); if (k <= 0 || k >= 1) return; const q = naTela(camera, W, H, p); txt(ctx, 'OOF!', q.x, q.y - k * 90 * S, { tam: tam * (0.7 + 0.5 * outBack(Math.min(k * 4, 1))), lw: 14, cor: '#FFFFFF', alfa: 1 - ss(k, 0.7, 1) }); }
+const cai = (t, t0, d = 0.8) => { const k = seg(t, t0, d); return -k * k * 6; };
+
+if (CENA === 'obby') {
+  // apresenta o obby: turma na partida, a câmera voa pelos pulos até o botão dourado e o Glitch na alavanca
+  const C = curso(); lavaMat.opacity = 0; lava.visible = false;
+  const tm = ['rewind', 'mia', 'oops', 'inverted'].map((q, i) => ({ b: boneco(q), x: -1.6 + i * 1.3, z: 1.4 + (i % 2) * 0.5 }));
+  const gl = boneco('glitch'); const frango = caixa(0.3, 0.5, 0.25, '#FFD21F', 0, 0, 0, 0.02); scene.add(frango);
+  estadoCena = t => {
+    tm.forEach(({ b, x, z }, i) => pose(b, { x, z, rumo: 0.2 - i * 0.1, t, ...(i === 2 ? festa(t, 0.3) : { bE: 0.2 + respira(t), bD: 0.2, rosto: i === 3 ? 'foco' : 'feliz' }) }));
+    frango.position.set(tm[2].b.g.position.x + 0.7, 1.2 + tm[2].b.g.position.y, tm[2].z + 0.3);
+    pose(gl, { x: BOT[0] + 3.2, y: BOT[1], z: BOT[2] + 1.6, rumo: -0.5, t, bE: 2.2, bD: 0.4, rosto: 'festa' });
+    C.haste.rotation.z = Math.sin(t * 2) * 0.2; C.btn.rotation.y = t * 0.8;
+    const v = inOut(seg(t, 1.4, 5.0));
+    camPadrao(t, { az: mix(10, 30, v), el: mix(8, 20, v), dist: mix(11, 16, v), alvo: [mix(0, 46, v), mix(2, 10.5, v), 0], fov: 46 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, 0);
+    const q = naTela(camera, W, H, [BOT[0], BOT[1] + 2.6, BOT[2]]); if (t > 4.5) txt(ctx, 'WIN', q.x, q.y, { tam: 70, lw: 12, cor: '#FFD21F' });
+    faixa(ctx, '10 EASY JUMPS', outBack(seg(t, 0.4, 0.4), 1.8), { y: 900, cor: '#7CFF6B', borda: '#0F4A1A', tam: 100 });
+  };
+}
+
+if (CENA === 'cai') {
+  // o Oops dá um passo com o cadarço solto e cai do primeiro pulo; nasce o 1º OOF block; a grama vira lava
+  const C = curso({ placa: true }); const b1 = oof(1); const tm = ['rewind', 'mia', 'inverted'].map((q, i) => ({ b: boneco(q), x: -2.4 + i * 1.3, z: 0.6 }));
+  const op = boneco('oops'); const frango = caixa(0.3, 0.5, 0.25, '#FFD21F', 0, 0, 0, 0.02); scene.add(frango);
+  const T = { passo: 1.0, borda: 1.9, oof: 2.7, bloco: 3.0, lava: 4.4 };
+  estadoCena = t => {
+    const lv = ss(t, T.lava, T.lava + 1.4); lava.visible = lv > 0; lavaMat.opacity = lv; chao.visible = lv < 1;
+    tm.forEach(({ b, x, z }, i) => pose(b, { x, z, rumo: 0.5, t, bE: t > T.oof ? 2.2 : 0.2, bD: t > T.oof ? 2.2 : 0.2, rosto: t > T.oof ? 'espanto' : 'feliz' }));
+    const x = mix(1.4, 4.3, ss(t, T.passo, T.borda)), cair = t > T.borda;
+    pose(op, { x: cair ? mix(4.3, P(1)[0], seg(t, T.borda, 0.8)) : x, y: cair ? Math.max(cai(t, T.borda, 0.8) * 1.2, P(1)[1]) : 0, z: cair ? mix(0.6, P(1)[2], seg(t, T.borda, 0.8)) : 0.6, rumo: Math.PI / 2, t, ...(t < T.borda ? corre(t, 8) : { bE: 2.6, bD: 2.6, rosto: 'espanto', inclina: 0.6 }) });
+    op.g.visible = t < T.oof + 0.1; frango.visible = t < T.oof;
+    frango.position.set(op.g.position.x + 0.3, op.g.position.y + 1.2, op.g.position.z + 0.6);
+    b1.visible = t > T.bloco; b1.scale.setScalar(Math.max(pop(t, T.bloco), 0.001));
+    const qd = ss(t, 1.9, 2.8), lv2 = ss(t, 4.2, 6.2); camPadrao(t, { az: mix(18, 26, qd), el: mix(14, 34, qd) - 8 * lv2, dist: mix(10, 11, qd) + 5 * lv2, alvo: [mix(2.6, 5.2, qd), mix(0.4, -1.6, qd) + 1.2 * lv2, mix(-0.6, 1.8, qd)], fov: 44 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, t > T.oof ? 1 : 0); oofTxt(ctx, P(1), t, T.oof);
+    if (t > T.bloco + 0.3 && t < T.lava) { const q = naTela(camera, W, H, [P(1)[0], P(1)[1] + 0.9, P(1)[2]]); txt(ctx, '?', q.x, q.y, { tam: 70, lw: 12, cor: '#FFD21F' }); }
+    faixa(ctx, 'THE FLOOR IS LAVA', outBack(seg(t, T.lava + 1.0, 0.4), 1.8), { y: 900, cor: '#FF8A1F', borda: '#5B1A0A', tam: 100 });
+  };
+}
+
+if (CENA === 'barra') {
+  // a barra que gira: a Mia passa, o Rewind leva BONK e voa, o Oops abraça a barra, roda e cai na lava
+  lava.visible = true; chao.visible = false; escada(6);
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(7, 7, 1, 48), fosco('#7CD957')); base.position.y = -0.5; scene.add(comContorno(base, 0.06));
+  scene.add(caixa(1.2, 1.4, 1.2, '#3A4256', 0, 0.7, 0, 0.04));
+  const barra = new THREE.Group(); barra.add(caixa(13, 0.6, 0.6, '#E8403A', 0, 0, 0, 0.05)); for (let i = -6; i <= 6; i += 2) barra.add(caixa(0.62, 0.62, 0.62, '#FFFFFF', i, 0, 0, 0.02)); barra.position.y = 1.0; scene.add(barra);
+  const mi = boneco('mia'), rw = boneco('rewind'), op = boneco('oops');
+  const T = { bonk: 3.3, abraca: 4.3, solta: 6.7, oof: 7.3 };
+  estadoCena = t => {
+    const ang = t * 1.6; barra.rotation.y = ang;
+    pose(mi, { x: mix(-8, 8.5, ss(t, 0.5, 2.0)), z: 3, rumo: Math.PI / 2, t, ...(t < 2 ? corre(t, 14) : festa(t, 2)) });
+    const voa = seg(t, T.bonk, 1.6);
+    pose(rw, { x: t < T.bonk ? mix(-8, -3.6, ss(t, 2.2, T.bonk)) : -3.6 - voa * 14, y: t < T.bonk ? 0 : 7 * Math.sin(Math.PI * voa) , z: t < T.bonk ? 2 : 2 + voa * 6, rumo: Math.PI / 2, t, ...(t < T.bonk ? corre(t, 12) : { bE: 2.6, bD: 2.6, pE: 1, pD: -1, rosto: 'espanto' }) });
+    if (t > T.bonk) rw.g.rotation.z = (t - T.bonk) * 9;
+    const preso = t > T.abraca && t < T.solta, a = ang + 0.0;
+    if (t < T.abraca) pose(op, { x: mix(-9, -4.6, ss(t, 3.2, T.abraca)) * 1, z: -1.2, rumo: Math.PI / 2, t, ...corre(t, 9), rosto: 'feliz' });
+    else if (preso) { const r = 4.6; pose(op, { x: Math.cos(-a) * r * Math.cos(0) , y: 0.2, z: Math.sin(-a) * r, rumo: a + Math.PI, t, bE: 2.4, bD: 2.4, rosto: 'festa' }); op.g.position.set(Math.cos(a) * r, 0.3, -Math.sin(a) * r); op.g.rotation.y = a; }
+    else { const k = seg(t, T.solta, 0.8), p0 = [Math.cos(ang) * 4.6, 0.3, -Math.sin(ang) * 4.6]; pose(op, { x: p0[0] + k * 6, y: p0[1] + 3 * Math.sin(Math.PI * Math.min(k * 1.4, 1)) + cai(t, T.solta + 0.5, 0.6), z: p0[2] + k * 6, rumo: t * 10, t, bE: 2.6, bD: 2.6, rosto: 'espanto' }); }
+    camPadrao(t, { az: mix(8, 24, inOut(t / DUR)), el: 24, dist: 19, alvo: [0, 0.6, 1], fov: 46 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, t > T.oof ? 10 : 5);
+    if (t > T.bonk && t < T.bonk + 0.8) { const q = naTela(camera, W, H, [-3.6, 3.2, 2]); txt(ctx, 'BONK!', q.x, q.y, { tam: 96, lw: 14, cor: '#FFD21F' }); }
+    if (t > 2.0 && t < 3.0) { const q = naTela(camera, W, H, [8.5, 3.4, 3]); txt(ctx, 'SAFE!', q.x, q.y, { tam: 64, lw: 10, cor: '#7CFF6B' }); }
+    oofTxt(ctx, [op.g.position.x, 2.4, op.g.position.z], t, T.oof - 0.4);
+  };
+}
+
+if (CENA === 'vidro') {
+  // fileira de blocos de vidro: o Rewind pula, eles quebram atrás; o LAG congela tudo e ele já está na lava
+  lava.visible = true; chao.visible = false; ilha(-3, 0, 0, 5, 5); escada(14);
+  const vid = new THREE.MeshStandardMaterial({ color: '#9FE8FF', roughness: 0.15, metalness: 0.1, transparent: true, opacity: 0.6 });
+  const BL = Array.from({ length: 6 }, (_, i) => { const b = caixa(1.8, 0.4, 1.8, vid, 1.6 + i * 3, -0.2, 0, 0.04); scene.add(b); return b; });
+  const rw = boneco('rewind'); const T = { lag: 4.3, volta: 6.3 };
+  const tr = t => t < T.lag ? t : t < T.volta ? T.lag : t - (T.volta - T.lag);   // o tempo "do jogo" para durante o lag
+  estadoCena = t => {
+    const g = tr(t), i = Math.min(5, Math.floor(Math.max(0, g - 0.4) / 0.7)), k = ss(g, 0.4 + i * 0.7, 0.4 + i * 0.7 + 0.45);
+    BL.forEach((b, j) => { const q = seg(g, 0.4 + (j + 1) * 0.7 + 0.25, 0.2); b.visible = q < 1; b.scale.setScalar(Math.max(1 - q, 0.001)); });
+    const A = i === 0 ? [-1.5, 0, 0] : [1.6 + (i - 1) * 3, 0, 0], B = [1.6 + i * 3, 0, 0];
+    let p = arco(A, B, k, 1.8);
+    if (t > T.volta) p = [B[0] + 0.5, cai(t, T.volta, 0.7) * 0.6, 0];
+    pose(rw, { x: p[0], y: Math.max(p[1], LAVA_Y), z: p[2], rumo: Math.PI / 2, t: g, ...(t > T.volta ? { bE: 2.6, bD: 2.6, rosto: 'espanto' } : k > 0 && k < 1 ? { bE: 2.2, bD: 2.2, pE: 0.6, pD: -0.4, rosto: 'foco' } : { rosto: 'feliz' }) });
+    camPadrao(t, { az: 22, el: 16, dist: 13, alvo: [rw.g.position.x - 1, 0.4, 0], fov: 44 });
+    window.__cinza = t > T.lag && t < T.volta ? 1 : 0;
+  };
+  sobreCena = (ctx, t) => {
+    if (window.__cinza) { ctx.fillStyle = 'rgba(40,40,60,.35)'; ctx.fillRect(0, 0, W, H); faixa(ctx, 'LAG...', 1, { y: 520, cor: '#FFFFFF', borda: '#1E2A5A', tam: 150 }); painel(ctx, 'PING', '9,000'); }
+    else mortes(ctx, t > T.volta + 0.6 ? 11 : 10);
+    oofTxt(ctx, [rw.g.position.x, 1, 0], t, T.volta + 0.5);
+  };
+}
+
+if (CENA === 'sobe') {
+  // torre de plataformas e a lava subindo; o Inverted sobe devagar (slow coil) e a lava pega o sapato dele
+  lava.visible = true; chao.visible = false; escada(30);
+  const PL = Array.from({ length: 9 }, (_, i) => [(i % 2 ? 2.2 : -2.2), i * 1.6, (i % 3) - 1]);
+  PL.forEach(([x, y, z], i) => scene.add(caixa(2.4, 0.5, 2.2, CORES[i % 6], x, y + LAVA_Y + 1.4, z, 0.05)));
+  const iv = boneco('inverted'), rw = boneco('rewind');
+  const T = { pega: 5.4 };
+  estadoCena = t => {
+    lava.position.y = LAVA_Y + mix(0, 7.4, ss(t, 0, 6.4));
+    const s = cl(t * 0.62, 0, 4), i = Math.floor(s), k = s - i; const A = PL[Math.min(i, 8)], B = PL[Math.min(i + 1, 8)];
+    const p = arco([A[0], A[1] + LAVA_Y + 1.65, A[2]], [B[0], B[1] + LAVA_Y + 1.65, B[2]], ss(k, 0.3, 1), 0.8);
+    pose(iv, { x: p[0], y: Math.max(p[1], lava.position.y - 1.2), z: p[2], rumo: B[0] > A[0] ? Math.PI / 2 : -Math.PI / 2, t, ...corre(t, 3), rosto: t > T.pega ? 'espanto' : 'raiva' });
+    pose(rw, { x: -2.2, y: Math.max(LAVA_Y + 1.65, lava.position.y - 1.4), z: -1, rumo: 0.4, t, bE: 2.3, bD: 2.3, rosto: 'espanto' }); rw.g.visible = t < 3.6;
+    camPadrao(t, { az: 12, el: 10, dist: 15, alvo: [0, mix(LAVA_Y + 3, LAVA_Y + 7, ss(t, 0, 6)), 0], fov: 46 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, t > T.pega + 0.3 ? 26 : 25);
+    const q = naTela(camera, W, H, [iv.g.position.x, iv.g.position.y + 3.4, iv.g.position.z]); if (t < T.pega) txt(ctx, 'SLOW COIL  🐌', q.x, q.y - 40 * S, { tam: 44, lw: 9, cor: '#B58CE8' });
+    oofTxt(ctx, [iv.g.position.x, iv.g.position.y + 2.4, iv.g.position.z], t, T.pega + 0.2);
+    faixa(ctx, 'THE LAVA RISES', outBack(seg(t, 0.3, 0.4), 1.8), { y: 900, cor: '#FF8A1F', borda: '#5B1A0A', tam: 100 });
+  };
+}
+
+if (CENA === 'guardiao') {
+  // o Guardião sobe da lava, ruge e dá um soco no obby: os pulos voam como pipoca
+  lava.visible = true; chao.visible = false; const C = curso({ placa: false }); escada(75);
+  const gd = blocoRosto(9, 8, 6, '#8E9DAD', ['raiva', 'espanto']); scene.add(gd);
+  const bE = caixa(2.6, 6, 2.6, '#6B7A8A', 0, 0, 0, 0.06), bD = caixa(2.6, 6, 2.6, '#6B7A8A', 0, 0, 0, 0.06); scene.add(bE, bD);
+  const olhos = [new THREE.PointLight('#FF2A2A', 0, 12), new THREE.PointLight('#FF2A2A', 0, 12)]; olhos.forEach(o => scene.add(o));
+  const tm = ['rewind', 'mia', 'oops'].map((q, i) => ({ b: boneco(q), x: -1.6 + i * 1.4 }));
+  const T = { sobe: 0.4, ruge: 3.0, soco: 5.0 };
+  const voo = PULOS.map((p, i) => { const r = mulberry32(i + 3); return [r() * 2 - 1, 0.6 + r(), r() * 2 - 1]; });
+  estadoCena = t => {
+    const s = outCubic(seg(t, T.sobe, 2.4)), X = 24, Z = -10;
+    gd.position.set(X, mix(LAVA_Y - 6, 9 + LAVA_Y + 4, s) + baque(t, T.ruge, 0.4, 6, 5), Z); gd.rosto(t > T.ruge ? 'raiva' : 'espanto'); gd.rotation.x = 0.05;
+    const soco = ss(t, T.soco - 0.4, T.soco);
+    bE.position.set(X - 6, gd.position.y - 2, Z + 1); bE.rotation.z = 0.3;
+    bD.position.set(mix(X + 6, X - 4, soco), gd.position.y - 1 + mix(0, -4, soco), mix(Z + 1, -2, soco)); bD.rotation.x = soco * -1.2;
+    C.ps.forEach((b, i) => { const k = seg(t, T.soco + i * 0.04, 1.8), v = voo[i]; b.position.set(PULOS[i][0] + v[0] * k * 18, PULOS[i][1] - 0.3 + k * 16 * v[1] - k * k * 10, v[2] * k * 14); b.rotation.set(k * 6 * v[0], k * 5, k * 4 * v[2]); });
+    tm.forEach(({ b, x }, i) => pose(b, { x, z: 1.5, rumo: 0.6, t, bE: 2.3 + Math.sin(t * 12 + i) * 0.2, bD: 2.3, rosto: 'espanto' }));
+    camPadrao(t, { az: mix(-8, 4, inOut(t / DUR)), el: mix(10, 16, s), dist: 34, alvo: [16, mix(2, 6, s), -3], fov: 50 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, 75);
+    const q = naTela(camera, W, H, [gd.position.x, gd.position.y + 5.4, -10]); if (t > T.sobe + 1.6) txt(ctx, 'OBBY GUARDIAN', q.x, q.y, { tam: 60, lw: 12, cor: '#FF6B6B' });
+    if (t > T.ruge && t < T.ruge + 1.2) faixa(ctx, 'ROOOAR!', outBack(seg(t, T.ruge, 0.3), 1.8), { y: 900, cor: '#FFFFFF', borda: '#5B1A0A', tam: 130 });
+    if (t > T.soco) faixa(ctx, 'POP! POP! POP!', outBack(seg(t, T.soco + 0.2, 0.3), 1.8), { y: 900, cor: '#FFD21F', tam: 110 });
+  };
+}
+
+if (CENA === 'escada') {
+  // a revelação: a câmera sai do Rewind e mostra os 99 OOF blocks subindo sobre a lava até o botão, com um buraco no fim
+  lava.visible = true; chao.visible = false; const C = curso({ pulos: false, placa: false }); const bs = escada(99);
+  const rw = boneco('rewind'), op = boneco('oops');
+    estadoCena = t => {
+    pose(rw, { x: 1.6, z: -1.2, rumo: Math.PI * 0.8, t, rosto: t > 2 ? 'espanto' : 'foco', bE: t > 4 ? 2.3 : 0.2, bD: t > 4 ? 2.3 : 0.2 });
+    pose(op, { x: -0.6, y: -0.5, z: 0.4, rumo: 0.4, t, pE: -1.4, pD: -1.4, rosto: t > 5 ? 'espanto' : 'foco' });
+    bs.forEach((b, k) => { const on = seg(t, 1.6 + k * 0.03, 0.2); b.scale.setScalar(1 + 0.35 * on * (1 - seg(t, 1.8 + k * 0.03, 0.3))); });
+    const v = inOut(seg(t, 0.8, 4.6));
+    camPadrao(t, { az: mix(150, 205, v), el: mix(6, 18, v), dist: mix(6, 34, v), alvo: [mix(1.6, 28, v), mix(2.2, 3.5, v), mix(-1.2, -2, v)], fov: 46 });
+  };
+  sobreCena = (ctx, t) => {
+    mortes(ctx, 99);
+    if (t > 4.4) { const q = naTela(camera, W, H, [P(100)[0], P(100)[1] + 1.5, P(100)[2]]); txt(ctx, '?', q.x, q.y, { tam: 90, lw: 14, cor: '#FF6B6B' }); }
+    faixa(ctx, '99 OOF BLOCKS', outBack(seg(t, 4.8, 0.4), 1.8), { y: 900, cor: '#E8E8F4', borda: '#2B2340', tam: 110 });
+  };
+}
+
+if (CENA === 'final') {
+  // o Oops sobe a escada e pula no buraco (morte 100), nasce o último bloco; o Rewind sobe correndo e bate no botão
+  lava.visible = true; chao.visible = false; const C = curso({ pulos: false, placa: false }); const bs = escada(100);
+  const op = boneco('oops'), rw = boneco('rewind');
+  const T = { pula: 3.0, oof: 3.5, bloco: 3.7, botao: 7.0 };
+  const naEscada = (k, dy = 0.28) => { const q = P(Math.max(1, Math.min(100, k))); return [q[0], q[1] + dy, q[2]]; };
+  estadoCena = t => {
+    bs[99].visible = t > T.bloco; bs[99].scale.setScalar(Math.max(pop(t, T.bloco), 0.001));
+    const ko = mix(70, 99, ss(t, 0, T.pula)); let p = naEscada(ko);
+    if (t > T.pula) { const k = seg(t, T.pula, 0.5); p = arco(naEscada(99), naEscada(100, -0.2), k, 1.2); }
+    pose(op, { x: p[0], y: p[1], z: p[2], rumo: Math.PI / 2, t, ...(t < T.pula ? corre(t, 13) : { bE: 2.6, bD: 2.6, rosto: 'festa' }) }); op.g.visible = t < T.oof;
+    const kr = mix(60, 100, ss(t, T.bloco - 0.2, T.botao - 0.5)); let q = naEscada(kr);
+    if (t > T.botao - 0.5) { const k = seg(t, T.botao - 0.5, 0.5); q = arco(naEscada(100), [BOT[0], BOT[1] + 0.5, BOT[2]], k, 1.6); }
+    const fe = t > T.botao + 0.2 ? festa(t, T.botao) : null; pose(rw, { ...(fe || {}), x: q[0], y: q[1] + (fe ? fe.y : 0), z: q[2], rumo: Math.PI / 2, t, ...(t < T.botao - 0.5 ? corre(t, 15) : !fe ? { bE: 0.2, bD: 2.8, rosto: 'foco' } : {}) });
+    if (C.btn) C.btn.position.y = BOT[1] + 0.25 - (t > T.botao ? 0.2 : 0);
+    const alvo = t < T.oof + 0.3 ? op.g.position : rw.g.position;
+    camPadrao(t, { az: 22, el: 14, dist: 15, alvo: [alvo.x, alvo.y + 1.4, -1.5], fov: 46 });
+    window.__flash = t >= T.botao ? Math.exp(-(t - T.botao) * 4) : 0;
+  };
+  sobreCena = (ctx, t) => {
+    const f = window.__flash || 0; if (f > 0.01) { ctx.fillStyle = `rgba(255,250,220,${0.7 * f})`; ctx.fillRect(0, 0, W, H); }
+    mortes(ctx, t > T.oof ? 100 : 99); oofTxt(ctx, naEscada(100, 1.6), t, T.oof - 0.1, 110);
+    if (t > T.botao) { const q = naTela(camera, W, H, [BOT[0], BOT[1] + 2, BOT[2]]); brilhos(ctx, q.x, q.y, t, T.botao, 22, 420, 4); brilhos(ctx, q.x - 300 * S, q.y - 100 * S, t, T.botao + 0.3, 14, 260, 9); }
+    faixa(ctx, 'YOU WIN!', outBack(seg(t, T.botao + 0.1, 0.4), 1.8), { y: 300, cor: '#FFD21F', tam: 160 });
+  };
+}
+

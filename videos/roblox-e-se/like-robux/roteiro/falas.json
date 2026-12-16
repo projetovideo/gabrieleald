@@ -1,0 +1,185 @@
+[
+{
+"id": "l01",
+"papel": "narrador",
+"texto": "What if every video you LIKED gave you one ROBUX?",
+"pausa": 0.38
+},
+{
+"id": "l02",
+"papel": "crianca",
+"texto": "One robux? That's NOTHING!",
+"pausa": 0.38
+},
+{
+"id": "l03",
+"papel": "mae",
+"texto": "Ten seconds. Then you go to bed.",
+"pausa": 0.43
+},
+{
+"id": "l04",
+"papel": "day",
+"texto": "Day one!",
+"pausa": 0.33
+},
+{
+"id": "l05",
+"papel": "narrador",
+"texto": "You like five hundred videos on the bus.",
+"pausa": 0.33
+},
+{
+"id": "l06",
+"papel": "cta",
+"texto": "Five hundred robux!",
+"pausa": 0.43
+},
+{
+"id": "l07",
+"papel": "day",
+"texto": "Day two!",
+"pausa": 0.33
+},
+{
+"id": "l08",
+"papel": "narrador",
+"texto": "Your thumb goes so fast, it catches FIRE.",
+"pausa": 0.33
+},
+{
+"id": "l09",
+"papel": "crianca",
+"texto": "Ow, ow, OW!",
+"pausa": 0.43,
+"seed": 3
+},
+{
+"id": "l09b",
+"papel": "narrador",
+"texto": "So you start liking with your NOSE.",
+"pausa": 0.38
+},
+{
+"id": "l10",
+"papel": "day",
+"texto": "Day three!",
+"pausa": 0.33
+},
+{
+"id": "l11",
+"papel": "narrador",
+"texto": "You build a like machine with thirty phones.",
+"pausa": 0.33
+},
+{
+"id": "l12",
+"papel": "cta",
+"texto": "A MILLION robux!",
+"pausa": 0.43
+},
+{
+"id": "l13",
+"papel": "day",
+"texto": "Day four!",
+"pausa": 0.33
+},
+{
+"id": "l14",
+"papel": "narrador",
+"texto": "You buy the WHOLE server.",
+"pausa": 0.33
+},
+{
+"id": "l15",
+"papel": "narrador",
+"texto": "Even the Noob King works for you now.",
+"pausa": 0.48
+},
+{
+"id": "l16",
+"papel": "day",
+"texto": "Day five!",
+"pausa": 0.38,
+"seed": 11
+},
+{
+"id": "l17",
+"papel": "sistema",
+"texto": "Suspicious liking detected.",
+"pausa": 0.38
+},
+{
+"id": "l17b",
+"papel": "narrador",
+"texto": "The admins find your thirty phones.",
+"pausa": 0.38
+},
+{
+"id": "l18",
+"papel": "narrador",
+"texto": "Your account freezes.",
+"pausa": 0.33
+},
+{
+"id": "l19",
+"papel": "crianca",
+"texto": "NOOO! My robux!",
+"pausa": 0.45,
+"seed": 5
+},
+{
+"id": "l19b",
+"papel": "mae",
+"texto": "Phones down. Bed. NOW.",
+"pausa": 0.38
+},
+{
+"id": "l20",
+"papel": "narrador",
+"texto": "Then Dad likes ONE video.",
+"pausa": 0.38
+},
+{
+"id": "l21",
+"papel": "autoridade",
+"texto": "Huh. Free robux.",
+"pausa": 0.38
+},
+{
+"id": "l21b",
+"papel": "sistema",
+"texto": "First like EVER! Bonus: a million robux!",
+"pausa": 0.38
+},
+{
+"id": "l22",
+"papel": "narrador",
+"texto": "Now Dad is the richest player in the game.",
+"pausa": 0.38
+},
+{
+"id": "l22b",
+"papel": "crianca",
+"texto": "That's not FAIR!",
+"pausa": 0.38
+},
+{
+"id": "l23",
+"papel": "autoridade",
+"texto": "Ten seconds, kiddo. Then you go to bed.",
+"pausa": 0.48
+},
+{
+"id": "l24",
+"papel": "cta",
+"texto": "Comment LIKE if you'd farm robux too!",
+"pausa": 0.43
+},
+{
+"id": "l25",
+"papel": "crianca",
+"texto": "Okay… just ONE more like.",
+"pausa": 0.28
+}
+]
