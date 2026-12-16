@@ -56,3 +56,6 @@ snap*/
 ferramentas/ClaudeAnimationBase/docs/*.webp
 ferramentas/ClaudeAnimationBase/docs/*.png
 ferramentas/ClaudeAnimationBase/docs/*.jpg
+
+# exceção: timbre sintético do elenco (voz do canal), base para os vídeos novos
+!videos/roblox-longo/lava-botao/roteiro/ref/*.wav

@@ -2,6 +2,8 @@
 
 Plataforma web que conduz a criação de vídeos em 8 etapas: Oportunidades, Design, Roteiro, Título e miniatura, Áudio, Vídeo, Publicar e Resultados.
 
+**Computador novo?** Siga o [CONFIGURAR.md](CONFIGURAR.md) para instalar tudo e deixar o projeto funcionando como no computador original.
+
 ## Como está hoje
 
 | Etapa | Estado |
